@@ -4,6 +4,19 @@ Hier stehen die Änderungen der öffentlich verfügbaren FinanzDesk-Versionen.
 Lokale Testversionen und Änderungen an der Dokumentation verändern den
 signierten Updatekanal nicht.
 
+## 0.61.2
+
+- **Sicherungen:** Datenbank-Schnellsicherung und automatische Komplettbackups
+  haben getrennte Intervalle. Bei bestehenden Projekten bleibt der bisherige
+  Abstand zunächst für beide erhalten.
+- Die deutschsprachige Anzeige unterscheidet die Speicherorte: Manuelle
+  Komplettbackups landen im Projekt und zusätzlich im eingerichteten
+  Zweitordner, automatische ausschließlich im Zweitordner.
+- Mehr Kontexthilfe und ausführlichere Handbuchkapitel zu den Einstellungen,
+  unter anderem zu Sicherungen, Updates, Dokumentenerkennung,
+  E-Rechnungsprüfung und Synchronisation.
+- Kein neues Datenbankschema.
+
 ## 0.61.1
 
 - Reine Rechnungsentwürfe lassen sich aus der Detailansicht oder beim

@@ -20,6 +20,8 @@ Ein Beispiel: Eine Rechnung über 119 € weist 19 € Umsatzsteuer aus. [Wo Bel
 | Projekt sichern und auf mehreren Rechnern nutzen | [Sicherung und Synchronisation](bedienung/sicherung-und-synchronisation.md) |
 | Zugriff freigeben, Belegerkennung nutzen, Darstellung ändern | [Assistenz und Darstellung](bedienung/assistenz-und-darstellung.md) |
 
+**Einstellungen im Überblick:** [Updates und Programmstand](bedienung/erste-schritte.md#updates) · [Projekt und Excel](bedienung/erste-schritte.md#projektstruktur) · [Backups und Mehrgerätebetrieb](bedienung/sicherung-und-synchronisation.md#komplettbackup) · [Assistenz und Dokumentenerkennung](bedienung/assistenz-und-darstellung.md#assistenz) · [Designprofile](bedienung/assistenz-und-darstellung.md#darstellung) · [E-Rechnungsprüfung](bedienung/rechnungen.md#entwurf) · [Absender und Versand](bedienung/rechnungen.md#versand-und-archiv)
+
 <a id="steuerliche-einordnung"></a>
 
 ## Teil 2 · Steuerliche Einordnung

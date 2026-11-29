@@ -24,6 +24,14 @@ Kanal übersteuern. Wenn eine Aktualisierung fehlschlägt, schließe alle
 FinanzDesk-Fenster und starte das aktuelle offizielle Setup im ursprünglichen
 Installationsordner. Lösche weder das Projekt noch seinen Sicherungsordner.
 
+Die Startprüfung ist nur eine Suche. Du kannst sie unter **Einstellungen →
+Updates → Signierte Updatequelle und erweiterte Einstellungen** abschalten;
+**Jetzt nach Updates suchen** bleibt verfügbar. Falls die eingebaute Suche
+unerwartet eine ältere Version meldet, prüfe zuerst, ob ein lokaler Pfad
+oder eine alternative Adresse als Updatequelle eingetragen ist. Entferne
+eine absichtliche administrierte Vorgabe nur in Absprache mit der zuständigen
+Person.
+
 <a id="projektstruktur"></a>
 
 ## Projekt, Personen und Buchhaltungsbereiche
@@ -46,6 +54,19 @@ Zahlungskonto macht daraus nicht automatisch einen gemeinsamen Betrieb.
 Die Person, für die ein Beleg ausgestellt ist, und der Bereich, dem die
 Buchung zugeordnet wird, sind zwei unterschiedliche Angaben. Mehr dazu in
 [Buchungen und Belege](buchungen-und-belege.md#partner-und-rollen).
+
+### Speicherort und Excel-Ausgabe
+
+Unter **Einstellungen → Projektordner** siehst du den tatsächlich geöffneten
+Ordner, unter **Projekte** änderst du die Struktur. Ein freigegebener
+Projektordner kann Finanz-, Adress- und Steuerdaten enthalten. Verwende
+keinen öffentlichen Freigabelink und gib nur den benötigten Personen Zugriff.
+
+**Einstellungen → Excel-Datei** zeigt die verknüpfte Datei. Die automatische
+Aktualisierung schreibt aus dem Projekt nach Excel. Eine Änderung in Excel
+ändert weder Buchungen noch Prüfstatus in FinanzDesk. Wenn du eigene
+Berechnungen außerhalb von FinanzDesk behalten willst, arbeite mit einer
+separaten Kopie der Excel-Datei.
 
 <a id="steuerkennzeichen"></a>
 

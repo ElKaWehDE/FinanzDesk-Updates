@@ -12,6 +12,19 @@ Ein Entwurf, eine ausgestellte Rechnung und ein Zahlungseingang sind in FinanzDe
 
 Ab Version 0.61.1 kannst du einen reinen Entwurf in der Detailansicht oder beim Bearbeiten über **Entwurf löschen …** entfernen. FinanzDesk fragt vorher nach. Positionen und Anlagenverknüpfungen gehören zum Entwurf; die Quelldateien der Anlagen bleiben erhalten. Sobald eine Versanddatei vorbereitet oder eine Buchung verknüpft wurde, steht das Löschen nicht zur Verfügung.
 
+### Strukturierte Rechnungen lokal prüfen
+
+Unter **Einstellungen → Offizielle E-Rechnungsprüfung** installierst du
+die Prüfprogramme und Regelpakete. FinanzDesk nutzt den KoSIT-Validator
+für XRechnung und das Factur-X-Schematron für ZUGFeRD. Die Installation
+lädt Werkzeuge; deine Rechnung bleibt für die Prüfung auf dem Rechner.
+Ohne bestandene Vollprüfung wird eine strukturierte Rechnung nicht zum
+Versand freigegeben. Prüfe bei einem Fehler zuerst, ob das benötigte Paket
+einsatzbereit ist, und dann die Meldungen zu den betroffenen Feldern.
+Ein positives Prüfergebnis bestätigt das Format, nicht die Richtigkeit
+der Leistung, der Anschrift oder des USt-Falls. Siehe auch die
+[steuerlichen Rechnungsanforderungen](../steuerliche-einordnung/umsatzsteuer.md#rechnungsanforderungen).
+
 **Steuerliche Einordnung:** [Rechnungsaussteller und Steuerangaben bestimmen](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#entwurf).
 
 <a id="versand-und-archiv"></a>
@@ -19,6 +32,14 @@ Ab Version 0.61.1 kannst du einen reinen Entwurf in der Detailansicht oder beim 
 ## Dateiformat, Kopie und Korrektur
 
 Wähle das vereinbarte und zulässige Format: gewöhnliche PDF, ZUGFeRD (PDF mit eingebetteten strukturierten Daten) oder XRechnung (strukturierte Rechnung). Nutze die Validierung für strukturierte Rechnungen und kontrolliere den Inhalt vor dem Versand. Eine separate Rechnungskopie ersetzt weder das Projektoriginal noch das [Projektbackup](sicherung-und-synchronisation.md#komplettbackup).
+
+Unter **Einstellungen → Lokale E-Mail-Einstellung** kannst du für
+Rechnungsentwürfe eine Absenderadresse auswählen. Das Konto muss im
+E-Mail-Programm bereits eingerichtet sein. Bei einem leeren Feld
+verwendet das Mailprogramm sein Standardkonto. Kontrolliere Absender,
+Empfänger und Anhang im Entwurf. Allein das Speichern der Einstellung
+versendet keine Nachricht, und das Absenderkonto ändert nicht die
+Ausstellerangaben auf der Rechnung.
 
 Ist eine ausgestellte Rechnung zu korrigieren, verwende den Korrektur- oder Stornoablauf mit Bezug zum Original. Beispiel: Zu ursprünglich 300 € kommen 50 € hinzu. Bewahre die zusammengehörigen Dokumente auf und ordne die weitere Zahlung über 50 € zu, sobald sie belegt ist. Erfasse nicht zusätzlich einen zweiten vollständigen Erlös über 350 €.
 

@@ -12,12 +12,31 @@ Kopie auf einem unabhängigen Laufwerk oder an einem getrennten Sicherungsort
 auf. Ein synchronisierter Ordner schützt nicht allein vor einem Fehler, der
 auf alle Geräte synchronisiert wird.
 
-Wähle den Sicherungsabstand danach, wie viel Arbeit seit dem letzten
-Wiederherstellungspunkt verloren gehen dürfte. Mehr aufbewahrte Stände
-helfen, wenn ein Fehler erst später auffällt. Kontrolliere, ob der
-zweite Sicherungsort erreichbar ist und die Sicherung abgeschlossen wurde.
-Ein Standort außerhalb des synchronisierten Projektordners schützt
-besser gegen versehentliche Änderungen im Projekt.
+| Option unter Einstellungen → Sicherungen | Was sie sichert | Wann und wohin |
+| --- | --- | --- |
+| Datenbank jetzt sichern | Die Datenbank, keine Beleg- und Rechnungsdateien | Sofort, am eingerichteten Sicherungsort |
+| Fällige Datenbank-Sicherung beim App-Start | Die Datenbank | Beim Start, abhängig vom Datenbank-Sicherungsintervall |
+| Komplettbackup erstellen | Das Projekt mit Datenbank und Projektdateien | Sofort im Projektordner und zusätzlich im eingerichteten Zweitordner |
+| Komplettbackups automatisch im Zweitordner erstellen und prüfen | Das Projekt mit Datenbank und Projektdateien | Nur im Zweitordner dieses PCs, nach dem eigenen Komplettbackup-Intervall |
+| Lokale Wiederherstellungskopie erstellen | Nur den verfügbaren Stand dieses Geräts | Sofort im Zweitordner, ohne auf die Synchronisation zu warten |
+
+Richte den Zweitordner auf einem unabhängigen Laufwerk oder in einem
+getrennten Cloud-Speicher ein. Er wird pro Windows-Gerät eingestellt, nicht
+über das Projekt verteilt. Erst danach kannst du die Automatik aktivieren.
+Sie läuft nur, wenn FinanzDesk mit dem geöffneten Projekt läuft; es ist
+kein Windows-Hintergrunddienst. Die beiden Intervalle lassen sich
+unabhängig einstellen. So kannst du beispielsweise täglich die Datenbank
+sichern und ein Komplettbackup alle sieben Tage prüfen lassen. Sieh
+nach dem ersten Lauf unter **Letztes geprüftes automatisches Backup** nach,
+ob das aktuelle Ziel einen geprüften Stand enthält.
+
+Bei nicht abgeschlossener Synchronisation kann eine lokale
+Wiederherstellungskopie den erreichbaren Stand schützen. Es können
+Änderungen anderer Geräte fehlen. Sie zählt deshalb weder als vollständige
+Sicherung noch als erfolgreicher automatischer Lauf. Mehr aufbewahrte
+Komplettbackup-Stände helfen, wenn ein Fehler erst später auffällt.
+Das Aufbewahrungslimit betrifft Wiederherstellungspunkte. Identische
+Dateien werden über mehrere Stände hinweg nicht mehrfach gespeichert.
 
 Prüfe auch, ob Belege auf externe Ordner verweisen. Eine außerhalb des
 Projekts liegende Originaldatei oder Rechnungskopie ist nicht automatisch
@@ -46,5 +65,27 @@ weiteren PC das vorgesehene gemeinsame Projekt und kontrolliere unter
 vorliegen. Halte die Programmstände der beteiligten Rechner kompatibel.
 Teste die Wiederverbindung nach Änderungen ohne Internet zunächst mit
 einem Wegwerfprojekt, bevor du dich im Alltag darauf verlässt.
+
+Unter **Einstellungen → Dieses Gerät** zeigt FinanzDesk die eigene Version,
+die für das Projekt erforderliche Mindestversion und den lokalen Zweitordner.
+Die **Lokale Arbeitsdatenbank** zeigt den letzten Abgleich dieses Rechners
+und offene Konflikte. Bei Konflikten zuerst **Synchronisation** öffnen und
+prüfen, welcher Stand übernommen wurde. Ein neuerer Programmstand lässt sich
+installieren, ohne den Projektordner zu ersetzen.
+
+## Technische Diagnose und Datenbankwechsel
+
+**Integrität jetzt prüfen** kontrolliert die Datenbank, Verknüpfungen,
+aufgeteilte Beträge und Belegpfade. Ein fehlender Belegpfad ist etwas
+anderes als eine fehlerhafte Datenbank: Eine verschobene Datei lässt sich
+gegebenenfalls neu zuordnen. **Zentrale Auswertungsschicht** vergleicht
+abgeleitete Ansichten mit den Quelldaten. Beide Prüfungen bewerten nicht,
+ob der Inhalt eines Belegs steuerlich richtig eingeordnet wurde.
+
+Der **Migrationsverlauf** zeigt Änderungen an der Datenbankstruktur,
+zeitlich getrennt von Änderungen an Buchungen. Wenn eine andere
+Installation das Projektschema nicht öffnen kann, aktualisiere das
+Programm auf diesem Rechner. Bei einem Fehler die vorhandenen Daten
+und Sicherungen unangetastet lassen und den Prüfbericht prüfen.
 
 [Zum Handbuch](../README.md) · [Zum Changelog](../../CHANGELOG.md)

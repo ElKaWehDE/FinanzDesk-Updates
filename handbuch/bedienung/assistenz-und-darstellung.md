@@ -61,12 +61,26 @@ tatsächlich unterstützte Felder vorbereiten soll. Prüfe vorgeschlagene
 ist keine eigenständige steuerliche Prüfung. Schließe die Freigabe
 nach Gebrauch, insbesondere auf einem gemeinsam genutzten Rechner.
 
-## Lokale Dokumentenerkennung
+### Lokale Dokumentenerkennung
 
 Die optionale KI für Belege ist unabhängig von der Assistenz-Schnittstelle.
 Derartige Erkennungsvorschläge werden im Programm angezeigt und sollten
 mit Dokument und Zahlung abgeglichen werden. Ein automatisch ausgewählter
 Wert ersetzt keine manuelle Kontrolle.
+
+Öffne **Einstellungen → Dokumentenerkennung** und richte auf diesem Gerät
+ein Modell ein. Der Download lädt Modell und Laufzeit, keine Beleginhalte.
+Die **Modellgröße** bestimmt Speicherbedarf und die für diesen Rechner
+nutzbare Modellstufe. Beginne mit **Automatisch**. Ist für das bevorzugte
+Modell nicht genug freier Arbeitsspeicher verfügbar, kann FinanzDesk auf
+ein installiertes kleineres Modell ausweichen.
+
+Mit **Rechenleistung während der Analyse** wählst du, wie viel Rechenzeit
+die Erkennung beanspruchen darf. Wenn du währenddessen weiterbuchst und
+der Rechner schlecht reagiert, reduziere den Wert; das ist auch während
+einer Analyse möglich. Wenn du neue Belege vor der Analyse erst sichten
+willst, schalte **Neue Dokumente nach dem Import automatisch lokal
+analysieren** aus und starte die Erkennung bei Bedarf manuell.
 
 Vergleiche auch bei guter Erkennung Rechnungsempfänger, Währung und
 Steuerart. Das Ergebnis einer Texterkennung ist keine Kopie des Originals.
@@ -87,5 +101,14 @@ Speichere erst, wenn Text, Hinweise und Bedienelemente in der Live-Vorschau
 gut zu erkennen sind. Ein anderes Windows-Konto benötigt sein eigenes
 Profil. Die Darstellung ändert keine fachliche Bedeutung: Ein farblich
 hervorgehobener Prüfhinweis bleibt offen, bis du ihn tatsächlich bearbeitest.
+
+1. Wähle unter **Designprofile** ein bestehendes Profil zum Bearbeiten
+   oder **Neues Profil**.
+2. Gib ihm einen eindeutigen Namen. Jede Palette hat eigene Farben;
+   **Hell ansehen** und **Dunkel ansehen** wechseln nur die Vorschau.
+3. Wähle **Speichern und verwenden**, wenn beide Paletten gut lesbar sind.
+   Unter **Gespeicherte Designs** aktiviert **Verwenden** ein anderes Profil,
+   ohne seine Farben zu bearbeiten. **FinanzDesk-Standard** stellt die
+   normalen Farben wieder her.
 
 [Zum Handbuch](../README.md) · [Zum Changelog](../../CHANGELOG.md)
