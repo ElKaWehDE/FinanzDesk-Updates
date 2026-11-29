@@ -4,6 +4,16 @@ Hier stehen die Änderungen der öffentlich verfügbaren FinanzDesk-Versionen.
 Lokale Testversionen und Änderungen an der Dokumentation verändern den
 signierten Updatekanal nicht.
 
+## 0.61.1
+
+- Reine Rechnungsentwürfe lassen sich aus der Detailansicht oder beim
+  Bearbeiten löschen. FinanzDesk fragt vorher nach. Quelldateien und
+  bereits für den Versand vorbereitete oder gebuchte Rechnungen bleiben
+  unverändert.
+- Tooltips verlinken direkt in die Handbuchordner **Bedienung** und
+  **Steuerliche Einordnung**. Die bisherigen Links bleiben erreichbar.
+- Kein neues Datenbankschema.
+
 ## 0.61.0
 
 - Das Handbuch hat zwei miteinander verlinkte Teile: **FinanzDesk

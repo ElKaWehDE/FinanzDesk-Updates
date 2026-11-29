@@ -10,6 +10,8 @@ Ein Entwurf, eine ausgestellte Rechnung und ein Zahlungseingang sind in FinanzDe
 2. Ergänze Positionen, Währung, Rechnungsdatum, Leistungszeitpunkt und Zahlungsziel. Setze den USt-Fall erst fest, wenn er geklärt ist.
 3. Kontrolliere Rechnungsnummer, Anschriften, Summen und Hinweise in der Vorschau. Die Vorschau versendet nichts. Ordne den Bankumsatz erst zu, wenn die Zahlung tatsächlich eingeht.
 
+Ab Version 0.61.1 kannst du einen reinen Entwurf in der Detailansicht oder beim Bearbeiten über **Entwurf löschen …** entfernen. FinanzDesk fragt vorher nach. Positionen und Anlagenverknüpfungen gehören zum Entwurf; die Quelldateien der Anlagen bleiben erhalten. Sobald eine Versanddatei vorbereitet oder eine Buchung verknüpft wurde, steht das Löschen nicht zur Verfügung.
+
 **Steuerliche Einordnung:** [Rechnungsaussteller und Steuerangaben bestimmen](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#entwurf).
 
 <a id="versand-und-archiv"></a>
