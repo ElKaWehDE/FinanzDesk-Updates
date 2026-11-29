@@ -1,8 +1,18 @@
-# Änderungsprotokoll
+# Changelog
 
 Hier stehen die Änderungen der öffentlich verfügbaren FinanzDesk-Versionen.
 Lokale Testversionen und Änderungen an der Dokumentation verändern den
 signierten Updatekanal nicht.
+
+## 0.54.2
+
+- Tooltips bleiben beim Wechsel mit der Maus zur Erklärung geöffnet.
+  Links sind anklickbar und mit Tab erreichbar; sie können direkt im
+  Text zu unterschiedlichen Handbuchabschnitten führen.
+- Das Handbuch erklärt typische Buchungs- und Steuerfälle mit Beispielen,
+  Nachweisen und amtlichen Quellen. Eigene Kapitel behandeln Umsatzsteuer
+  und steuerlich relevante private Zahlungen.
+- Kein neues Datenbankschema. Die Steuerübertragung bleibt manuell.
 
 ## [0.54.1] — 29.11.2026
 

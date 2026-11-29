@@ -1,5 +1,10 @@
 # Erste Schritte
 
+Für die laufende Arbeit ist es sinnvoll, die Programmdateien und den
+Projektordner auseinanderzuhalten. Die reguläre Installation kümmert sich
+um die Programmdateien. Belege, Buchungen und Projektbackups bleiben
+eigenständige Daten.
+
 <a id="updates"></a>
 
 ## Installieren und aktuell halten
@@ -42,4 +47,26 @@ Die Person, für die ein Beleg ausgestellt ist, und der Bereich, dem die
 Buchung zugeordnet wird, sind zwei unterschiedliche Angaben. Mehr dazu in
 [Buchungen und Belege](buchungen-und-belege.md#partner-und-rollen).
 
-[Zum Handbuch](user-guide.md) · [Zum Änderungsprotokoll](../CHANGELOG.md)
+<a id="steuerkennzeichen"></a>
+
+## Persönliche IdNr., Steuernummer und USt-IdNr.
+
+- Die **persönliche IdNr.** hat elf Ziffern, bleibt dauerhaft gültig und
+  gehört zur jeweiligen Person; gegebenenfalls auch zur zugeordneten
+  Person eines Kindes.
+- Die **Steuernummer** kommt vom zuständigen Finanzamt. Verwende den
+  zutreffenden Bescheid bzw. den zuständigen Steuerfall. Sie ist nicht
+  mit der IdNr. gleichzusetzen.
+- Die **USt-IdNr.** dient insbesondere zur Identifizierung von Unternehmen
+  bei EU-Umsätzen. Sie ist weder ein Beleg für den Kleinunternehmerstatus
+  noch allein eine Aussage zum Leistungsort.
+
+Trage nur belegte Nummern in die dafür vorgesehenen Felder ein. Verwende
+keine Steuerkennzeichen in Projekt- oder Dateinamen. Eine fehlende Nummer
+kann man für die Vorbereitung offenlassen; vor Rechnung oder Abgabe die
+jeweils benötigten Angaben prüfen.
+
+Grundlagen: [BZSt zur IdNr.](https://bzst.de/DE/Privatpersonen/SteuerlicheIdentifikationsnummer/steuerlicheidentifikationsnummer.html),
+[§ 27a UStG](https://www.gesetze-im-internet.de/ustg_1980/__27a.html).
+
+[Zum Handbuch](user-guide.md) · [Zum Changelog](../CHANGELOG.md)
