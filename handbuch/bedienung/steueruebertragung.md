@@ -29,6 +29,20 @@ Bei der Prüfung einer regelmäßig wiederkehrenden Behördenzahlung am Jahreswe
 
 ## Werte nach ELSTER oder WISO übertragen
 
+Wähle zuerst **Steuerjahr** und **Zielprogramm**. Unter **Was möchtest du
+vorbereiten?** wählst du aus, welche Erklärungen, Anlagen und
+Gewinnermittlungen zur Projektstruktur passen. Die Auswahl erzeugt keine
+zusätzlichen Buchungen und sendet nichts an das Finanzamt. Prüfe zuerst
+die offenen Punkte und nutze deren Links, um die fehlende Angabe direkt
+an der Quelle zu ergänzen. Ein leerer oder ungeklärter Betrag ist keine
+Bestätigung von 0,00 €.
+
+Öffne anschließend die Eingabevorlage und vergleiche Steuerjahr, Person
+oder Bereich sowie das Zielfeld. Markiere eine Position erst dann als
+übernommen, wenn du sie außerhalb von FinanzDesk tatsächlich eingetragen
+und kontrolliert hast. Wenn sich die Grundlage danach ändert, vergleiche
+den Wert erneut.
+
 Öffne **Steuerübertragung**, wähle Jahr, Erklärung und passende Anlagen. Trenne **übernahmebereite Werte**, **Vergleichswerte** und **offene Prüfungen**. In der Vorbereitung für 2026 führen Prüfhinweise zur Buchung, USt-Periode oder zum Jahresnachweis. Über **Zurück zur Steuerübertragung 2026** kehrst du zur Auswahl zurück. Die Belegprüfung und die Abdeckung der Kontoauszüge haben eigene Zugänge.
 
 Gleiche im Zielprogramm bereits übernommene oder vorausgefüllte Beträge ab. Übernimm geprüfte Werte von Hand und markiere nur tatsächlich übernommene Positionen. Fehlt ein bestätigtes Zielfeld für das gewählte Jahr, verwende nicht ersatzweise die Zeile des Vorjahres. Abgabe und Abschlussprüfung erfolgen im Zielprogramm.
@@ -62,6 +76,14 @@ Wähle die Veranlagungsart der Einkommensteuer für das betreffende Jahr. Kontro
 <a id="geteilte-kosten-und-arbeitszimmer"></a>
 
 ## Wohnflächen und gemeinsame Kosten festhalten
+
+Bei geteilten Kosten bleiben der Gesamtbetrag und der Zahlungsweg beim
+einmal erfassten Original. Wähle unter **Bereichs- und Personenanteile**,
+wie du den Betrag intern verteilst. Ein gespeicherter Schlüssel kann die
+Eingabe erleichtern, belegt aber nicht den steuerlichen Abzug. Halte etwa
+bei gemeinsam genutzter Ausstattung Zahlende, Nutzende und belegten
+steuerlichen Anteil getrennt fest. Prüfe Arbeitszimmerangaben anschließend
+im passenden Steuerjahr.
 
 Hinterlege unter **Wohnen** Gesamtfläche und Raumfläche. Halte Nutzungszeiträume und die tatsächliche Kostentragung je Person getrennt fest. 15 m² von 100 m² ergeben einen Flächenanteil von 15 %; verteile diesen nicht ungeprüft auf zwei Personen. Gleiche am Ende Buchungen, Jahresnachweise und Pauschalen ab, damit derselbe Aufwand nicht doppelt auftaucht.
 

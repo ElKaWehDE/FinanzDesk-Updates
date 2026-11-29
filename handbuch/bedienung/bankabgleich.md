@@ -19,6 +19,20 @@ Zahlungsnachweis dient.
 
 ## Eine oder mehrere Zahlungen zuordnen
 
+Wenn ein Bankumsatz mehrere Rechnungen bezahlt, öffne **Sammelzahlung
+zuordnen**. Suche die vorhandenen Rechnungen oder Buchungen, wähle sie aus
+und verteile den EUR-Zahlbetrag. Beispiel: Eine Gutschrift über 350 € deckt
+eine Rechnung über 200 € und eine über 150 €. Ordne einmal 200 € und einmal
+150 € zu; der Kontoauszug enthält weiterhin genau eine Gutschrift. Wird
+eine der Rechnungen nur teilweise bezahlt, lass den Rest in der Rechnung
+offen. Vergleiche bei Fremdwährung den belegten EUR-Eingang mit der
+Abrechnung und dokumentiere den Grund der Aufteilung.
+
+Eine **Sammelzahlung** verteilt die Kontobewegung auf vorhandene Vorgänge.
+Bei **geteilten Kosten** verteilst du dagegen einen gemeinsamen
+Originalvorgang auf Bereiche oder Personen. Siehe die Anleitung zu
+[Wohnflächen und gemeinsamen Kosten](steueruebertragung.md#geteilte-kosten-und-arbeitszimmer).
+
 **Buchung vorhanden:** Verknüpfe den Umsatz mit ihr. **Buchung fehlt:** Lege aus dem Umsatz einen Entwurf an und prüfe ihn vor dem Speichern. **Mehrere Rechnungen:** Verteile die Zahlung auf die vorhandenen Buchungen. Bei einer Überweisung von 150 € für zwei Rechnungen über 100 € und 50 € muss danach kein Rest bleiben. Der Bankumsatz bleibt einmal erhalten.
 
 Bei Teilzahlungen verknüpfst du die tatsächlichen Eingänge nacheinander; bis zur vollständigen Zahlung bleibt ein Rest. Bei einer Erstattung suchst du die Ausgangsbuchung anhand von Beleg, Händler und Betrag. Ein fehlender Beleg ist kein Grund, eine sichere Zahlung noch einmal zu erfassen.
@@ -36,6 +50,14 @@ Verfolge die Bewegung zwischen den eigenen Konten, etwa vom Bankkonto auf ein ei
 <a id="plattformauszahlungen"></a>
 
 ## Plattformauszahlung mit der Abrechnung abgleichen
+
+Bei einer detaillierten Plattformabrechnung erfasse nachweisbare
+Einzelpositionen getrennt von der Auszahlung. Gibt es nur einen
+Auszahlungsbeleg, verwende diesen Modus und dokumentiere die belegte
+Auszahlung. Ergänze keine geschätzten Gebühren nur, um einen Unterschied
+zum erwarteten Umrechnungskurs zu erklären. Sobald eine bessere Abrechnung
+vorliegt, prüfe denselben Vorgang erneut statt eine zweite Einnahme
+anzulegen.
 
 Beispiel: Die Abrechnung zeigt Honorar 500 €, Gebühr 40 €, Auszahlung 460 €. Gleiche die 460 € mit dem Bankumsatz ab; buche sie nicht zusätzlich zum Honorar als weiteren Erlös. Prüfe Originalwährung und Verfügbarkeit des Guthabens. Fehlt die Abrechnung, dokumentiere die belegte Auszahlung und lass die unbekannte Aufteilung offen. Eine Differenz zum Referenzkurs ist kein Gebührennachweis.
 

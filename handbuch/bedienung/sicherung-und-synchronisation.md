@@ -73,6 +73,12 @@ und offene Konflikte. Bei Konflikten zuerst **Synchronisation** öffnen und
 prüfen, welcher Stand übernommen wurde. Ein neuerer Programmstand lässt sich
 installieren, ohne den Projektordner zu ersetzen.
 
+Unter **Widersprüchliche Änderungen** vergleichst du beide Fassungen
+feldweise. Öffne bei Bedarf die zugehörige Buchung oder den Beleg, bevor
+du eine Fassung auswählst. Die Konfliktlösung entscheidet darüber,
+welcher Datenstand weiterverwendet wird. Sie ersetzt weder eine
+Belegprüfung noch die Entscheidung über die steuerliche Zuordnung.
+
 ## Technische Diagnose und Datenbankwechsel
 
 **Integrität jetzt prüfen** kontrolliert die Datenbank, Verknüpfungen,

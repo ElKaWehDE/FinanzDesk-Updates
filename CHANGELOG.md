@@ -4,6 +4,19 @@ Hier stehen die Änderungen der öffentlich verfügbaren FinanzDesk-Versionen.
 Lokale Testversionen und Änderungen an der Dokumentation verändern den
 signierten Updatekanal nicht.
 
+## 0.61.3
+
+- Buchungsjournal, Dateieingang, Bankabgleich, Rechnungen, offene Prüfungen,
+  Steuerübertragung und weitere Bereiche haben zusätzliche Kontexthilfen
+  und konkrete Handbuchbeispiele. Bedienung und steuerliche Einordnung
+  sind dort, wo beides relevant ist, getrennt verlinkt.
+- Überschriften, Formularfelder und Aktionsleisten bleiben auch bei
+  schmalen Fenstern oder langen Texten lesbar. Das Rechnungsblatt kann
+  separat horizontal gescrollt werden; Speichern und Vorschau bleiben
+  erreichbar.
+- Die Jahrespakete in der Steueraufbereitung zeigen Status, Erläuterung
+  und Quelle übersichtlicher. Kein neues Datenbankschema.
+
 ## 0.61.2
 
 - **Sicherungen:** Datenbank-Schnellsicherung und automatische Komplettbackups

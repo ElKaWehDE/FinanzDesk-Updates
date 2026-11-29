@@ -15,4 +15,30 @@ Im privaten Jahresabgleich vergleichst du Geldflüsse, Nachweise und bereits erk
 
 **Steuerliche Einordnung:** [Welche Werte zählen bei Vorsorge, Familie, Schenkung und Depot?](../steuerliche-einordnung/private-steuerthemen.md#jahresnachweise).
 
+### Langfristige Angaben und Familienverhältnisse
+
+Unter **Weitere Bereiche** kannst du Angaben zu Wohnen, Versicherungen,
+Fahrzeugen oder Familie und Leistungen hinterlegen. Nutze Beginn und
+gegebenenfalls Ende, damit Verträge und Nutzungszeiträume auch in späteren
+Jahren nachvollziehbar bleiben. Bei einer Police können Vertragsinhaber
+und versicherte Personen auseinanderfallen. Wähle die Rollen getrennt und
+verknüpfe eine vorhandene Buchung nur, wenn sie wirklich dazugehört.
+Du kannst weiterhin ausschließlich über das Journal buchen.
+
+Unter **Projekte → Familienverhältnisse** hältst du die beteiligten
+Personen und die Gültigkeit der Beziehung fest. Das ersetzt weder die
+Auswahl der Veranlagungsart noch einen Nachweis, der für eine bestimmte
+Leistung, Betreuung oder Schenkung erforderlich sein kann.
+
+### Vermögensanlagen und Abrechnungen
+
+Öffne **Weitere Bereiche → Vermögensanlagen**. Wähle Person, Broker,
+Vorgangsart und Datum. Nutze die Abrechnung für Bruttobetrag, Gebühren,
+Steuereinbehalte und tatsächlich abgerechneten Betrag; trage einen
+unbekannten Einbehalt nicht als Null ein. Unter **Abrechnungs- und
+Bankkontrolle** kannst du passende Kontobewegungen vergleichen. Ein
+Brokertransfer und die Abrechnung der Anlage beschreiben unterschiedliche
+Vorgänge. Eine Bankgutschrift nach einem Verkauf allein belegt weder den
+Anschaffungswert noch den für die Erklärung maßgeblichen Gewinn.
+
 [Zum Handbuch](../README.md) · [Zum Changelog](../../CHANGELOG.md)

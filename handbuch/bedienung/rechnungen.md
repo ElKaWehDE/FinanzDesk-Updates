@@ -12,6 +12,12 @@ Ein Entwurf, eine ausgestellte Rechnung und ein Zahlungseingang sind in FinanzDe
 
 Ab Version 0.61.1 kannst du einen reinen Entwurf in der Detailansicht oder beim Bearbeiten über **Entwurf löschen …** entfernen. FinanzDesk fragt vorher nach. Positionen und Anlagenverknüpfungen gehören zum Entwurf; die Quelldateien der Anlagen bleiben erhalten. Sobald eine Versanddatei vorbereitet oder eine Buchung verknüpft wurde, steht das Löschen nicht zur Verfügung.
 
+Eine **Rechnungsvorlage** ist ein Ausgangspunkt für den aktuellen Entwurf,
+keine weitere Rechnung. Überprüfe nach dem Laden besonders Empfänger,
+Datum, Leistungszeitraum und Beträge. Wenn du eine bestehende Vorlage
+überschreibst, gilt die Änderung für die künftige Verwendung der Vorlage,
+nicht für zuvor ausgestellte Rechnungen.
+
 ### Strukturierte Rechnungen lokal prüfen
 
 Unter **Einstellungen → Offizielle E-Rechnungsprüfung** installierst du
@@ -30,6 +36,12 @@ der Leistung, der Anschrift oder des USt-Falls. Siehe auch die
 <a id="versand-und-archiv"></a>
 
 ## Dateiformat, Kopie und Korrektur
+
+Unter **Rechnungsanlagen** kannst du PDFs oder Bilder hinzufügen. Sie
+erscheinen als Folgeseiten und können für den Empfänger sichtbar sein.
+Kontrolliere in der Vorschau die Reihenfolge und ob wirklich alle
+Unterlagen mitgeschickt werden sollen. Eine entfernte Anlagenverknüpfung
+löscht die Quelldatei nicht.
 
 Wähle das vereinbarte und zulässige Format: gewöhnliche PDF, ZUGFeRD (PDF mit eingebetteten strukturierten Daten) oder XRechnung (strukturierte Rechnung). Nutze die Validierung für strukturierte Rechnungen und kontrolliere den Inhalt vor dem Versand. Eine separate Rechnungskopie ersetzt weder das Projektoriginal noch das [Projektbackup](sicherung-und-synchronisation.md#komplettbackup).
 

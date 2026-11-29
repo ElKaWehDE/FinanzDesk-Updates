@@ -22,6 +22,8 @@ Ein Beispiel: Eine Rechnung über 119 € weist 19 € Umsatzsteuer aus. [Wo Bel
 
 **Einstellungen im Überblick:** [Updates und Programmstand](bedienung/erste-schritte.md#updates) · [Projekt und Excel](bedienung/erste-schritte.md#projektstruktur) · [Backups und Mehrgerätebetrieb](bedienung/sicherung-und-synchronisation.md#komplettbackup) · [Assistenz und Dokumentenerkennung](bedienung/assistenz-und-darstellung.md#assistenz) · [Designprofile](bedienung/assistenz-und-darstellung.md#darstellung) · [E-Rechnungsprüfung](bedienung/rechnungen.md#entwurf) · [Absender und Versand](bedienung/rechnungen.md#versand-und-archiv)
 
+**Typische Arbeitsabläufe:** [Datei und Buchung zuordnen](bedienung/buchungen-und-belege.md#belege) · [Offene Prüfungen bearbeiten](bedienung/buchungen-und-belege.md#pruefliste) · [Sammelzahlungen prüfen](bedienung/bankabgleich.md#zuordnen) · [Steuerwerte übernehmen](bedienung/steueruebertragung.md#uebernahme) · [Familienangaben und Vermögensanlagen pflegen](bedienung/private-steuerthemen.md#jahresnachweise)
+
 <a id="steuerliche-einordnung"></a>
 
 ## Teil 2 · Steuerliche Einordnung

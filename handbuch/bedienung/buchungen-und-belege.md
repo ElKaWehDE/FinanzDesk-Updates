@@ -6,6 +6,14 @@ Beginne mit der Zahlung oder dem Originalbeleg. Prüfe zuerst, ob der Vorgang be
 
 ## Eine Zahlung einmal erfassen
 
+Das **Buchungsjournal** zeigt die erfassten Vorgänge, nicht jeden Kontoauszug
+und nicht jeden Rechnungsentwurf. Suche zuerst nach Datum, Name oder
+Belegnummer. Existiert die Buchung bereits, ergänze dort den Nachweis oder
+ordne den Bankumsatz zu. Lege keine zweite Buchung nur für die Datei oder
+dieselbe Kartenzahlung an. In der Ansicht **Geteilte Originalvorgänge** bleibt
+die ursprüngliche Zahlung nachvollziehbar, auch wenn ihre Anteile in
+verschiedenen Buchhaltungsbereichen stehen.
+
 Wähle im **Buchungsjournal** Einnahme oder Ausgabe, den Bereich und die private, betriebliche oder gemischte Nutzung. Ergänze Beschreibung und Kategorie so, dass du den Vorgang wiederfindest. Jahr-, Bereichs- und Statusfilter ändern nur die Ansicht.
 
 Bei einer gemischten Telefonrechnung über 40 € bleibt die Zahlung 40 €. Dokumentiere etwa einen belegten betrieblichen Anteil von 50 %; erst die Auswertung trennt die Anteile. Bei der Aufteilung eines gemeinsamen Belegs müssen Bereichsanteile zusammen den Originalbeleg ergeben; Personenanteile innerhalb eines Bereichs ergeben zusammen 100 %. Der Vorsteuerabzug wird separat geprüft.
@@ -40,6 +48,20 @@ Die optionale Notiz steht unter der Beschreibung. Notiere etwa „Telefon: beruf
 
 ## Dateien verknüpfen und Original prüfen
 
+### Dateieingang, Nachweise und Buchung unterscheiden
+
+| Situation | Nächster Schritt | Wirkung |
+| --- | --- | --- |
+| Die Datei ist neu, die Buchung existiert schon | Im Dateieingang die vorhandene Buchung suchen und den Beleg verknüpfen | Keine weitere Zahlung entsteht |
+| Für den Vorgang gibt es noch keine Buchung | Datei prüfen, Buchungsentwurf ergänzen und erst nach Kontrolle speichern | Die Buchung wird einmal erfasst |
+| Ein Bescheid oder eine Rechnung deckt mehrere Vorgänge ab | Als Nachweis verwalten und mit den passenden Vorgängen verknüpfen | Ein Nachweis, mehrere nachvollziehbare Bezüge |
+
+Prüfe bei automatischer Dokumentenerkennung insbesondere Empfänger,
+Zahlungsdatum, Betrag und USt-Behandlung im Original. Ein fehlender Wert
+darf offenbleiben, wenn er sich noch nicht belegen lässt. Bei einem rein
+privaten, steuerlich nicht relevanten Vorgang musst du keine Steuerbeträge
+aus einem fehlenden Beleg ableiten.
+
 Öffne den **Dateieingang**. Ordne das Dokument einem vorhandenen Vorgang zu oder erstelle bei tatsächlich fehlender Buchung einen Entwurf. Vergleiche erkannte Belegnummer, Datum, Währung und Betrag mit dem Original. Ein passender Betrag allein schließt eine Verwechslung nicht aus.
 
 Gehört ein Nachweis zu mehreren Zahlungen, verwende die vorhandene Datei; ein Beispiel sind elf Abschläge zu demselben Vertrag. Die [bestätigte Sammelbearbeitung](assistenz-und-darstellung.md#assistenz) zeigt die betroffenen Buchungen vor dem Speichern.
@@ -49,6 +71,13 @@ Gehört ein Nachweis zu mehreren Zahlungen, verwende die vorhandene Datei; ein B
 <a id="pruefliste"></a>
 
 ## Fehlende Angaben nachhalten
+
+**Offene Prüfungen** bündelt unterschiedliche Aufgaben. Eine ungeklärte
+Bankzuordnung, eine fehlende Rechnung und ein offener Steuerfall brauchen
+unterschiedliche Korrekturen. Öffne den Fall über seinen Link, ändere die
+betroffene Zuordnung und kehre zur Arbeitsliste zurück. **Vormerken**
+verschiebt die Aufgabe lediglich in **Später prüfen**. Es setzt die
+Buchung weder auf „geprüft“ noch gibt es sie für die Steuerübertragung frei.
 
 Suche unter **Offene Prüfungen** nach Partner, Belegnummer oder Prüfgrund und grenze die Treffer nach Jahr oder Fallart ein. Fehlt beispielsweise die Abrechnung zu einer Plattformauszahlung, notiere genau diese Rückfrage unter **Später prüfen**. Kontrolliere vor dem Abschluss Originalbetrag, Zahlung, Verwendung, Person und Nachweise. Ein abgeschlossener Journalfall ist keine Markierung für die Übernahme nach ELSTER oder WISO.
 

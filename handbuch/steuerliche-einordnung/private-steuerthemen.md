@@ -43,6 +43,15 @@ Grundlagen: [§ 10 EStG](https://www.gesetze-im-internet.de/estg/__10.html),
 
 ### Schenkungen und Vermögensanlagen
 
+Bei einem Verkauf unterscheiden sich drei Werte: der Erlös vor Abzügen,
+die tatsächlich abgerechnete Gutschrift und der ermittelte steuerliche
+Gewinn. Schon die Abrechnung kann unter anderem Gebühren oder
+Steuereinbehalte enthalten; der Gewinn hängt zusätzlich von den
+Anschaffungskosten und vom konkreten Steuerfall ab. Bewahre die
+Abrechnung und die Kostenbasis auf und vergleiche die einbehaltenen
+Beträge mit der Jahressteuerbescheinigung. Siehe auch
+[Erfassung in FinanzDesk](../bedienung/private-steuerthemen.md#jahresnachweise).
+
 Eine private Schenkung ist nicht allein wegen der Gutschrift ein
 betriebliches Honorar. Für die Schenkungsteuer können jedoch das Verhältnis
 zwischen Schenker und Empfänger, mehrere Zuwendungen derselben Person in
