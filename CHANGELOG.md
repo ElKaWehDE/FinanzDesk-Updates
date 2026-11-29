@@ -4,6 +4,27 @@ Hier stehen die Änderungen der öffentlich verfügbaren FinanzDesk-Versionen.
 Lokale Testversionen und Änderungen an der Dokumentation verändern den
 signierten Updatekanal nicht.
 
+## 0.61.0
+
+- Das Handbuch hat zwei miteinander verlinkte Teile: **FinanzDesk
+  bedienen** und **Steuerliche Einordnung**. Die Hilfe am Feld bietet
+  getrennte Links zur Anleitung und zur fachlichen Entscheidung.
+- Steuerübertragung 2026: Offene Punkte führen direkt zur Korrekturstelle;
+  weitere Zielfelder haben amtliche Fundstellen. Die Eingabe in ELSTER
+  oder WISO bleibt manuell. Die Regeln für 2025 bleiben unverändert.
+- Geprüfte gemeinsame Einkommensteuer-Vorauszahlungen fließen einmalig
+  in den Steuerblick ein. Der Solidaritätszuschlag bleibt getrennt.
+- Beleg-USt und geprüfte abziehbare Vorsteuer sind getrennt. Das Journal
+  zeigt auch eine bestätigte Entscheidung von 0,00 € nachvollziehbar an.
+  Vorhandene Prüfnotizen stehen als allgemeine Buchungsnotizen bereit.
+- Mit ausdrücklicher Freigabe kann die Assistenz Änderungen und einen
+  PDF- oder JPEG-Nachweis für bis zu 25 bestehende Buchungen gleichzeitig
+  vorschlagen. Vor dem Speichern zeigt FinanzDesk alle Änderungen.
+- Das Schließen des Fensters warnt bei ungespeicherten Eingaben.
+- Seit 0.54.2 neu: Datenbankschema 24. Beim Öffnen eines älteren
+  Projekts wird es nach einer Sicherung aktualisiert. Vor der weiteren
+  gemeinsamen Nutzung die anderen Rechner ebenfalls aktualisieren.
+
 ## 0.54.2
 
 - Tooltips bleiben beim Wechsel mit der Maus zur Erklärung geöffnet.

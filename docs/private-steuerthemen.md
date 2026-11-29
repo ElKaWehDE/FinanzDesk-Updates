@@ -1,22 +1,14 @@
-# Private Zahlungen und steuerliche Nachweise
+# Steuerliche Einordnung · Private Zahlungen und Jahresnachweise
 
-FinanzDesk kann Haushalt und einzelne Personen im selben Projekt abbilden.
-Eine Zahlung bleibt privat, auch wenn ihr Nachweis für eine
-Einkommensteuererklärung benötigt wird. Die Einordnung als relevant
-bedeutet nicht, dass der Betrag in voller Höhe abziehbar ist.
+Eine private Zahlung wird nicht zur Betriebsausgabe, nur weil sie in einer Steuererklärung eine Rolle spielt. Entscheidend sind die Art der Zahlung, die betroffene Person, das Steuerjahr und der passende Nachweis. [Zur Bedienung: privater Jahresabgleich](private-steuerthemen-bedienung.md#jahresnachweise).
 
 <a id="jahresnachweise"></a>
 
-## Von der Privatbuchung zur Steuerangabe
+## Bankbetrag, bescheinigten Wert und erklärten Betrag unterscheiden
 
-1. Erfasse den tatsächlichen Geldfluss einmal. Halte bei Bedarf fest,
-   welche Person zahlt, Versicherungsnehmer ist oder die Leistung erhält.
-2. Lege den Nachweis für die betreffende Person und das richtige Jahr ab:
-   etwa Jahresbescheinigung, Beitragsaufstellung, Vertrag, Rechnung oder
-   Bescheid. Prüfe, ob der Jahreswert Erstattungen bereits berücksichtigt.
-3. Gleiche Jahreswert und Einzelzahlungen ab. Übernimm nicht zusätzlich
-   die addierten Bankbewegungen, wenn derselbe Betrag in der Bescheinigung
-   oder bereits in den vorausgefüllten ELSTER-Daten steht. Kläre Abweichungen.
+Eine Überweisung belegt eine Zahlung. Was davon fürs Jahr bescheinigt wird, steht etwa in der Beitragsbescheinigung. Was in der abgegebenen Erklärung steht, lässt sich nur der Erklärung oder ihrem Protokoll entnehmen. Ein nicht bekannter Wert bleibt offen. Übernimm eine Erstattung nicht ein zweites Mal, wenn sie den bescheinigten Jahreswert bereits mindert. Vergleiche bereits vorausgefüllte Angaben mit dem Nachweis.
+
+**Bedienung in FinanzDesk:** [Nachweis und Quellenvergleich öffnen](private-steuerthemen-bedienung.md#jahresnachweise).
 
 ### Versicherungen und Vorsorge
 
@@ -42,7 +34,7 @@ auf und prüfe Rückzahlungen sowie das bescheinigte Jahr separat.
 Kinderbetreuungskosten können unter den gesetzlichen Voraussetzungen
 als Sonderausgaben berücksichtigt werden. Für 2025 und 2026 sind es
 80 % der berücksichtigungsfähigen Beträge, höchstens 4.800 € pro Kind;
-Rechnung und unbare Zahlung sind erforderlich. Verpflegung, Unterricht
+eine Rechnung und Zahlung auf das Konto des Leistungserbringers sind erforderlich. Das Kind muss zum Haushalt gehören und grundsätzlich unter 14 sein; für Kinder, die sich wegen einer vor Vollendung des 25. Lebensjahres eingetretenen Behinderung nicht selbst unterhalten können, gilt eine Ausnahme. Beispiel für 2026: Sind 3.000 € reine Betreuungskosten voll berücksichtigungsfähig, beträgt der rechnerische Abzug 2.400 €. Fragt das Zielformular nach den Aufwendungen, trage 3.000 € und nicht schon den gekürzten Betrag ein. Verpflegung, Unterricht
 oder Freizeitangebote nicht einfach als Betreuung übernehmen.
 
 Grundlagen: [§ 10 EStG](https://www.gesetze-im-internet.de/estg/__10.html),
@@ -63,11 +55,13 @@ und einbehaltene Steuer getrennt fest. Ein Verkaufszufluss ist nicht der
 steuerpflichtige Gewinn. Vergleiche Abrechnungen mit der
 Jahressteuerbescheinigung; bei ausländischen Brokern können Nachweise fehlen,
 die bei einer inländischen Stelle sonst zusammengefasst bereitgestellt werden.
-Prüfe je Steuerjahr, ob Angaben in die Anlage KAP oder eine andere
-Kapitalanlage gehören.
+Prüfe je Steuerjahr, ob und in welcher Anlage zur Einkommensteuererklärung
+die Kapitalerträge anzugeben sind, etwa in der Anlage KAP.
 
-Grundlagen: [§§ 14, 16 und 30 ErbStG](https://www.gesetze-im-internet.de/erbstg_1974/),
+Grundlagen: [§ 14 ErbStG: frühere Erwerbe](https://www.gesetze-im-internet.de/erbstg_1974/__14.html),
+[§ 16 ErbStG: Freibeträge](https://www.gesetze-im-internet.de/erbstg_1974/__16.html),
+[§ 30 ErbStG: Anzeige](https://www.gesetze-im-internet.de/erbstg_1974/__30.html),
 [§ 20 EStG](https://www.gesetze-im-internet.de/estg/__20.html),
 [ELSTER-Hilfe zur Einkommensteuer 2026](https://www.elster.de/elsterweb/helpGlobal?themaGlobal=help_est_ufa_10_2026).
 
-[Zum Handbuch](user-guide.md) · [Zur Steuerübertragung](steueruebertragung.md)
+[Zum Handbuch](user-guide.md) · [Zum Changelog](../CHANGELOG.md)

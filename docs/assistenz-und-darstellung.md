@@ -1,20 +1,52 @@
-# Assistenz, Datenschutz und Darstellung
+# Bedienung · Assistenz, Datenschutz und Darstellung
 
 <a id="assistenz"></a>
 
 ## Assistenz-Schnittstelle
 
-Unter **Einstellungen → Assistenz-Schnittstelle** legst du fest, was andere
-Programme unter demselben Windows-Konto lesen oder bearbeiten dürfen.
+Unter **Einstellungen → Assistenz-Schnittstelle** wählst du eine Freigabe
+direkt neben ihrer Beschreibung aus. Mit **Freigabe speichern** legst du
+fest, was andere Programme unter demselben Windows-Konto lesen oder
+bearbeiten dürfen.
 Standardmäßig ist der Zugriff aus. In der öffentlichen Version sind
 ausgewählte Felder des Einrichtungsentwurfs bearbeitbar; das Projekt legst
-du weiterhin selbst an. In 0.54.1 kannst du zusätzlich die Buchungsansichten
+du weiterhin selbst an. Du kannst zusätzlich die Buchungsansichten
 ausdrücklich freigeben. Dazu gehören sichtbare Werte im Journal, in der
 geöffneten Buchung und in der Prüfliste. Die Bearbeitungsfreigabe erlaubt
-das Vorausfüllen von Kategorie, Unterkategorie und Beschreibung. Speichern
-musst du selbst. Alte Freigaben werden nicht automatisch erweitert.
-Steuer-IDs, Geburtsdaten, persönliche Notizen und Belegdateien bleiben
-ausgeschlossen.
+das Vorausfüllen von Kategorie, Unterkategorie und Beschreibung. In diesem
+Modus speicherst du selbst. Steuer-IDs, Geburtsdaten, vorhandene persönliche
+Notizen und Belegdateien werden nicht ausgegeben.
+
+Mit **Buchungsänderungen nach Bestätigung speichern** (ab 0.56.0)
+kann die Assistenz für bestehende Buchungen außerdem USt-Typ und
+Prüfstatus vorschlagen, die Buchungsnotiz ergänzen oder einen Nachweis speichern und
+verknüpfen. Unterstützt werden PDF und ab 0.57.0 auch JPEG. Prüfe die
+konkreten Änderungen im FinanzDesk-Dialog. Ohne
+deine Bestätigung bleibt das Projekt unverändert. Dieselbe Datei wird
+nicht mehrfach angelegt, wenn sie zu mehreren Buchungen gehört. Beleg- und
+Zahlbeträge sowie Bankzuordnungen kann die Assistenz nicht ändern. Alte Freigaben werden
+nicht automatisch erweitert.
+
+Ab 0.60.0 kann die Assistenz nach Freigabe die [geprüfte abziehbare
+Vorsteuer](umsatzsteuer-bedienung.md#beleg-ust-und-vorsteuer) speichern und
+Buchungsnotizen ergänzen. Die Vorschau zeigt nur den neuen Notiztext (bis zu
+4.000 Zeichen), nicht die bisherige Notiz. Beide bleiben in der Buchung
+erhalten. [Wann ist Vorsteuer abziehbar?](umsatzsteuer.md#vorsteuer)
+
+Ab 0.58.0 kannst du bis zu 25 Buchungen in einer Sammelfreigabe prüfen.
+Die scrollbare Vorschau zeigt den Nachweis einmal und gliedert die
+Änderungen nach Buchung. Ab 0.58.1 stehen pro geändertem Feld „Bisher“
+und „Neu“ in getrennten Zeilen. Dadurch lassen sich auch längere Texte
+vergleichen.
+Ändert sich eine der Buchungen vor dem Speichern, wird die gesamte
+Freigabe abgebrochen und muss neu vorbereitet werden.
+
+Ab 0.57.0 kann die Assistenz auch eine bestehende gemeinsame
+Einkommensteuer-Vorauszahlung unter **Behördenzahlungen und Vorsorge**
+zuordnen. Prüfe die beiden Personen, das Bezugsjahr und die getrennten
+Beträge für Einkommensteuer und Solidaritätszuschlag. Beide Beträge müssen
+den bestätigten Zahlbetrag ergeben. Der Steuerblick übernimmt die fachliche
+Zuordnung einmalig; bestehende Schätzungen werden nicht addiert. [Welche Bestandteile einer Vorauszahlung zählen?](steuerliche-einordnung.md#vorauszahlungen)
 
 Die Verbindung zu FinanzDesk läuft auf dem Rechner. Das bedeutet nicht,
 dass ein angeschlossenes Programm ebenfalls rein lokal arbeitet. Ein

@@ -1,9 +1,6 @@
-# Umsatzsteuer: den Steuerfall richtig einordnen
+# Steuerliche Einordnung · Umsatzsteuer
 
-Diese Seite erklärt typische Fälle für Deutschland. Wähle in FinanzDesk
-den Betrieb und den zutreffenden Steuerzeitraum. Ein Bankumsatz oder ein
-Umsatzsteuerbetrag auf einer Rechnung allein bestimmt den Steuerfall nicht.
-Die Beispiele sind fiktiv. Jahresabhängige Angaben sind ausdrücklich datiert.
+Diese Seite behandelt typische Fälle in Deutschland. Beginne mit Leistung, Vertragspartner und Zeitraum; der Geldfluss allein bestimmt den Steuerfall nicht. [Zur Bedienung: Umsatzsteuer in FinanzDesk](umsatzsteuer-bedienung.md).
 
 <a id="ust-faelle"></a>
 
@@ -21,7 +18,19 @@ nicht allein anhand der Zahl null zuordnen.
 Kontrolliere zuerst, was geliefert oder geleistet wurde, wer Vertragspartner
 ist, wo die Leistung steuerlich ausgeführt wird und wer die Steuer schuldet.
 Wähle erst dann USt-Typ und Zeitraum. Im Zweifel den Steuerfall offenlassen,
-statt den Vorschlag in eine Voranmeldung zu kopieren.
+statt den Vorschlag in eine Voranmeldung zu kopieren. Ob ein Befreiungstatbestand greift, prüfst du etwa anhand von [§ 4 UStG](https://www.gesetze-im-internet.de/ustg_1980/__4.html).
+
+**Bedienung in FinanzDesk:** [USt-Typ und Steuerperiode auswählen](umsatzsteuer-bedienung.md#ust-faelle).
+
+<a id="beleg-ust-und-vorsteuer"></a>
+
+## Beleg-USt und geprüfte Vorsteuer
+
+**Belegsteuer** ist der ausgewiesene Betrag; **abziehbare Vorsteuer** ist der Betrag, den du nach eigener Prüfung tatsächlich geltend machen kannst. Ändere nicht den ursprünglichen Steuerbetrag, um den Abzug zu begrenzen. Bei einer Rechnung über 119 € brutto bleiben 19 € ausgewiesene USt und 19 % auf dem Beleg erhalten. Ist der Abzug nach Prüfung ausgeschlossen, ist der geprüfte Abzug 0 €. Ist er in voller Höhe zulässig, sind es 19 €. Ist nur ein Teil abziehbar, dokumentiere den Maßstab.
+
+Ein Hinweis auf eine OSS-Endkundenabrechnung oder ein sichtbarer Satz von 19 % allein rechtfertigt weder den Abzug noch seine endgültige Versagung. Kläre, wer die Leistung in welcher Eigenschaft bezogen hat und ob die Steuer in Deutschland gesetzlich geschuldet wird. Fehlt eine notwendige Rechnungskorrektur oder ist der Leistungsempfänger unklar, dokumentiere den offenen Grund. Eine bestätigte Null darf nicht bloß „noch unbekannt“ heißen. [Voraussetzungen nach § 15 UStG](https://www.gesetze-im-internet.de/ustg_1980/__15.html).
+
+**Bedienung in FinanzDesk:** [Beleg-USt behalten und den Abzugsbetrag eintragen](umsatzsteuer-bedienung.md#beleg-ust-und-vorsteuer).
 
 <a id="kleinunternehmer"></a>
 
@@ -29,20 +38,24 @@ statt den Vorschlag in eine Voranmeldung zu kopieren.
 
 Für inländische Unternehmer gilt seit 2025 grundsätzlich: Der maßgebliche
 Vorjahresumsatz darf 25.000 € nicht übersteigen und der Umsatz im laufenden
-Jahr 100.000 € nicht überschreiten. Bei Neugründung, Verzicht und
-Überschreiten der Grenzen gelten eigene Regeln. Die Grenzen beziehen sich
-auf den gesetzlich bestimmten Gesamtumsatz, nicht den Gewinn und nicht
-einfach auf alle Gutschriften eines Kontos.
+Jahr 100.000 € nicht überschreiten. Im Jahr der Aufnahme der unternehmerischen Tätigkeit gilt die Grenze von 25.000 €. Bereits der Umsatz, mit dem die maßgebliche Grenze im laufenden Jahr überschritten wird, fällt nicht mehr unter diese Befreiung. Prüfe außerdem, ob ein wirksamer Verzicht vorliegt. Die Grenzen beziehen sich
+auf den gesetzlich bestimmten Gesamtumsatz je Unternehmer, nicht auf den
+Gewinn oder alle Gutschriften eines Kontos. Mehrere Tätigkeiten desselben
+Unternehmers sind zusammen zu betrachten, auch wenn sie in FinanzDesk in
+getrennten Buchhaltungsbereichen stehen.
 
-Eine unter § 19 fallende Ausgangsrechnung weist keine Umsatzsteuer aus.
+Eine unter § 19 fallende Ausgangsrechnung weist keine Umsatzsteuer gesondert aus und benötigt den Hinweis auf die Kleinunternehmerbefreiung. [§ 34a UStDV](https://www.gesetze-im-internet.de/ustdv_1980/__34a.html) · [Finanzverwaltung: Umsatzgrenzen und Unternehmensgründung](https://finanzamt.hessen.de/steuern/umsatzsteuer-kleinunternehmer).
 Einkäufe, die diesen steuerfreien Umsätzen zuzurechnen sind, berechtigen
 grundsätzlich nicht zum Vorsteuerabzug. Prüfe dennoch besondere Pflichten,
 zum Beispiel [Reverse Charge bei bezogenen Leistungen](#reverse-charge).
 Pflege den für das jeweilige Jahr bestätigten Status des Betriebs; eine
 fehlende USt-IdNr. sagt über diesen Status nichts aus.
 
-Grundlagen: [§ 19 UStG](https://www.gesetze-im-internet.de/ustg_1980/__19.html),
+Grundlagen: [§ 2 UStG](https://www.gesetze-im-internet.de/ustg_1980/__2.html),
+[§ 19 UStG](https://www.gesetze-im-internet.de/ustg_1980/__19.html),
 [§ 15 UStG](https://www.gesetze-im-internet.de/ustg_1980/__15.html).
+
+**Bedienung in FinanzDesk:** [Jahresstatus prüfen](umsatzsteuer-bedienung.md#kleinunternehmer).
 
 <a id="leistungsort"></a>
 
@@ -66,6 +79,8 @@ Grundlagen: [§ 3a UStG](https://www.gesetze-im-internet.de/ustg_1980/__3a.html)
 [§ 14a UStG](https://www.gesetze-im-internet.de/ustg_1980/__14a.html),
 [§ 18a UStG](https://www.gesetze-im-internet.de/ustg_1980/__18a.html).
 
+**Bedienung in FinanzDesk:** [Eine Auslandsleistung dokumentieren](umsatzsteuer-bedienung.md#leistungsort).
+
 <a id="reverse-charge"></a>
 
 ## Reverse Charge: wenn der Empfänger die Steuer schuldet
@@ -86,6 +101,8 @@ vollem Abzug macht die beiden Angaben nicht entbehrlich.
 
 Grundlagen: [§ 13b UStG](https://www.gesetze-im-internet.de/ustg_1980/__13b.html),
 [§ 15 Abs. 1 Nr. 4 UStG](https://www.gesetze-im-internet.de/ustg_1980/__15.html).
+
+**Bedienung in FinanzDesk:** [Geschuldete Steuer und Vorsteuer getrennt erfassen](umsatzsteuer-bedienung.md#reverse-charge).
 
 <a id="vorsteuer"></a>
 
@@ -110,6 +127,8 @@ Bedarf eine berichtigte Rechnung an.
 
 Grundlage: [§ 15 UStG](https://www.gesetze-im-internet.de/ustg_1980/__15.html).
 
+**Bedienung in FinanzDesk:** [Vorsteuer für einen Einkauf prüfen](umsatzsteuer-bedienung.md#vorsteuer).
+
 <a id="rechnungsanforderungen"></a>
 
 ## Rechnungsanforderungen und fehlende Angaben
@@ -125,6 +144,8 @@ um Berichtigung und bewahre Original und Korrektur gemeinsam auf.
 
 Grundlagen: [§ 14 UStG](https://www.gesetze-im-internet.de/ustg_1980/__14.html)
 und [§ 14a UStG](https://www.gesetze-im-internet.de/ustg_1980/__14a.html).
+
+**Bedienung in FinanzDesk:** [Angaben am Original kontrollieren](umsatzsteuer-bedienung.md#rechnungsanforderungen).
 
 <a id="kleinbetragsrechnung"></a>
 
@@ -142,6 +163,8 @@ oder 13b UStG und sollte nicht aus Preis oder Steuersatz allein abgeleitet werde
 
 Grundlagen: [§ 33 UStDV](https://www.gesetze-im-internet.de/ustdv_1980/__33.html),
 [§ 35 UStDV](https://www.gesetze-im-internet.de/ustdv_1980/__35.html).
+
+**Bedienung in FinanzDesk:** [Einen Kleinbeleg erfassen](umsatzsteuer-bedienung.md#kleinbetragsrechnung).
 
 <a id="steuerzeitpunkt"></a>
 
@@ -166,6 +189,8 @@ Grundlagen: [§ 13 UStG](https://www.gesetze-im-internet.de/ustg_1980/__13.html)
 [§ 18 UStG](https://www.gesetze-im-internet.de/ustg_1980/__18.html),
 [§ 20 UStG](https://www.gesetze-im-internet.de/ustg_1980/__20.html).
 
+**Bedienung in FinanzDesk:** [Monatsposition bestätigen](umsatzsteuer-bedienung.md#steuerzeitpunkt).
+
 <a id="fremdwaehrung"></a>
 
 ## Fremdwährung für die Umsatzsteuer umrechnen
@@ -180,4 +205,8 @@ aber kein automatischer Ersatz für den umsatzsteuerlich benötigten Wert.
 
 Grundlage: [§ 16 Abs. 6 UStG](https://www.gesetze-im-internet.de/ustg_1980/__16.html).
 
-[Zum Handbuch](user-guide.md) · [Zur Steuerübertragung](steueruebertragung.md)
+Für Sonderverfahren wie OSS enthält § 16 Abs. 6 eigene Kursregeln. Prüfe deshalb zuerst, ob überhaupt die gewöhnliche Monatskursregel anwendbar ist.
+
+**Bedienung in FinanzDesk:** [Den steuerlichen Wechselkurs belegen](umsatzsteuer-bedienung.md#fremdwaehrung).
+
+[Zum Handbuch](user-guide.md) · [Zum Changelog](../CHANGELOG.md)

@@ -1,4 +1,4 @@
-# Erste Schritte
+# Bedienung · Erste Schritte
 
 Für die laufende Arbeit ist es sinnvoll, die Programmdateien und den
 Projektordner auseinanderzuhalten. Die reguläre Installation kümmert sich
@@ -49,24 +49,10 @@ Buchung zugeordnet wird, sind zwei unterschiedliche Angaben. Mehr dazu in
 
 <a id="steuerkennzeichen"></a>
 
-## Persönliche IdNr., Steuernummer und USt-IdNr.
+## Steuerkennzeichen in den Stammdaten eintragen
 
-- Die **persönliche IdNr.** hat elf Ziffern, bleibt dauerhaft gültig und
-  gehört zur jeweiligen Person; gegebenenfalls auch zur zugeordneten
-  Person eines Kindes.
-- Die **Steuernummer** kommt vom zuständigen Finanzamt. Verwende den
-  zutreffenden Bescheid bzw. den zuständigen Steuerfall. Sie ist nicht
-  mit der IdNr. gleichzusetzen.
-- Die **USt-IdNr.** dient insbesondere zur Identifizierung von Unternehmen
-  bei EU-Umsätzen. Sie ist weder ein Beleg für den Kleinunternehmerstatus
-  noch allein eine Aussage zum Leistungsort.
+Übernimm die persönliche IdNr. bei der jeweiligen Person. Prüfe für Steuernummer und USt-IdNr. die Angaben des zuständigen Betriebs bzw. Steuerfalls. Kopiere keine Nummer in ein anderes Feld, um eine Lücke zu schließen. Optionale Angaben können bis zur Klärung leer bleiben; verwende keine Steuerkennzeichen in Dateinamen.
 
-Trage nur belegte Nummern in die dafür vorgesehenen Felder ein. Verwende
-keine Steuerkennzeichen in Projekt- oder Dateinamen. Eine fehlende Nummer
-kann man für die Vorbereitung offenlassen; vor Rechnung oder Abgabe die
-jeweils benötigten Angaben prüfen.
-
-Grundlagen: [BZSt zur IdNr.](https://bzst.de/DE/Privatpersonen/SteuerlicheIdentifikationsnummer/steuerlicheidentifikationsnummer.html),
-[§ 27a UStG](https://www.gesetze-im-internet.de/ustg_1980/__27a.html).
+**Steuerliche Einordnung:** [Welche Nummer bezeichnet wen?](steuerliche-einordnung.md#steuerkennzeichen).
 
 [Zum Handbuch](user-guide.md) · [Zum Changelog](../CHANGELOG.md)
