@@ -1,91 +1,11 @@
 # Bedienung · Assistenz, Datenschutz und Darstellung
 
+Dieses Kapitel ist umgezogen. [Zum aktuellen Kapitel](../handbuch/bedienung/assistenz-und-darstellung.md).
+
 <a id="assistenz"></a>
 
-## Assistenz-Schnittstelle
-
-Unter **Einstellungen → Assistenz-Schnittstelle** wählst du eine Freigabe
-direkt neben ihrer Beschreibung aus. Mit **Freigabe speichern** legst du
-fest, was andere Programme unter demselben Windows-Konto lesen oder
-bearbeiten dürfen.
-Standardmäßig ist der Zugriff aus. In der öffentlichen Version sind
-ausgewählte Felder des Einrichtungsentwurfs bearbeitbar; das Projekt legst
-du weiterhin selbst an. Du kannst zusätzlich die Buchungsansichten
-ausdrücklich freigeben. Dazu gehören sichtbare Werte im Journal, in der
-geöffneten Buchung und in der Prüfliste. Die Bearbeitungsfreigabe erlaubt
-das Vorausfüllen von Kategorie, Unterkategorie und Beschreibung. In diesem
-Modus speicherst du selbst. Steuer-IDs, Geburtsdaten, vorhandene persönliche
-Notizen und Belegdateien werden nicht ausgegeben.
-
-Mit **Buchungsänderungen nach Bestätigung speichern** (ab 0.56.0)
-kann die Assistenz für bestehende Buchungen außerdem USt-Typ und
-Prüfstatus vorschlagen, die Buchungsnotiz ergänzen oder einen Nachweis speichern und
-verknüpfen. Unterstützt werden PDF und ab 0.57.0 auch JPEG. Prüfe die
-konkreten Änderungen im FinanzDesk-Dialog. Ohne
-deine Bestätigung bleibt das Projekt unverändert. Dieselbe Datei wird
-nicht mehrfach angelegt, wenn sie zu mehreren Buchungen gehört. Beleg- und
-Zahlbeträge sowie Bankzuordnungen kann die Assistenz nicht ändern. Alte Freigaben werden
-nicht automatisch erweitert.
-
-Ab 0.60.0 kann die Assistenz nach Freigabe die [geprüfte abziehbare
-Vorsteuer](umsatzsteuer-bedienung.md#beleg-ust-und-vorsteuer) speichern und
-Buchungsnotizen ergänzen. Die Vorschau zeigt nur den neuen Notiztext (bis zu
-4.000 Zeichen), nicht die bisherige Notiz. Beide bleiben in der Buchung
-erhalten. [Wann ist Vorsteuer abziehbar?](umsatzsteuer.md#vorsteuer)
-
-Ab 0.58.0 kannst du bis zu 25 Buchungen in einer Sammelfreigabe prüfen.
-Die scrollbare Vorschau zeigt den Nachweis einmal und gliedert die
-Änderungen nach Buchung. Ab 0.58.1 stehen pro geändertem Feld „Bisher“
-und „Neu“ in getrennten Zeilen. Dadurch lassen sich auch längere Texte
-vergleichen.
-Ändert sich eine der Buchungen vor dem Speichern, wird die gesamte
-Freigabe abgebrochen und muss neu vorbereitet werden.
-
-Ab 0.57.0 kann die Assistenz auch eine bestehende gemeinsame
-Einkommensteuer-Vorauszahlung unter **Behördenzahlungen und Vorsorge**
-zuordnen. Prüfe die beiden Personen, das Bezugsjahr und die getrennten
-Beträge für Einkommensteuer und Solidaritätszuschlag. Beide Beträge müssen
-den bestätigten Zahlbetrag ergeben. Der Steuerblick übernimmt die fachliche
-Zuordnung einmalig; bestehende Schätzungen werden nicht addiert. [Welche Bestandteile einer Vorauszahlung zählen?](steuerliche-einordnung.md#vorauszahlungen)
-
-Die Verbindung zu FinanzDesk läuft auf dem Rechner. Das bedeutet nicht,
-dass ein angeschlossenes Programm ebenfalls rein lokal arbeitet. Ein
-Cloud-Dienst kann über seinen Client die dort gelesenen Daten verarbeiten.
-Prüfe deshalb Anbieter und Freigabe. Schalte den Zugriff anschließend
-wieder aus; damit werden bereits gelesene Daten nicht zurückgeholt.
-
-**Lesen oder bearbeiten?** Eine Lesefreigabe genügt, um sichtbare Inhalte
-gemeinsam zu besprechen. Verwende Bearbeiten nur, wenn der Client
-tatsächlich unterstützte Felder vorbereiten soll. Prüfe vorgeschlagene
-Änderungen vor dem Speichern. Eine Kategorie oder ein Textvorschlag
-ist keine eigenständige steuerliche Prüfung. Schließe die Freigabe
-nach Gebrauch, insbesondere auf einem gemeinsam genutzten Rechner.
-
-## Lokale Dokumentenerkennung
-
-Die optionale KI für Belege ist unabhängig von der Assistenz-Schnittstelle.
-Derartige Erkennungsvorschläge werden im Programm angezeigt und sollten
-mit Dokument und Zahlung abgeglichen werden. Ein automatisch ausgewählter
-Wert ersetzt keine manuelle Kontrolle.
-
-Vergleiche auch bei guter Erkennung Rechnungsempfänger, Währung und
-Steuerart. Das Ergebnis einer Texterkennung ist keine Kopie des Originals.
-Bewahre das ursprüngliche Dokument auf, auch wenn die Erkennung alle
-Felder plausibel ausgefüllt hat.
+[Zum Abschnitt „Assistenz-Schnittstelle“](../handbuch/bedienung/assistenz-und-darstellung.md#assistenz).
 
 <a id="darstellung"></a>
 
-## Hell-, Dunkelmodus und Designprofile
-
-Unter **Einstellungen → Darstellung** wählst du Hell, Dunkel oder die
-Windows-Vorgabe. In den Designprofilen kannst du die Farben live
-ausprobieren und ein Profil unter einem eigenen Namen speichern.
-Darstellungsoptionen gelten auf diesem Windows-Konto. Sie verändern keine
-Buchungswerte, Projektdaten oder Rechnungs-PDFs.
-
-Speichere erst, wenn Text, Hinweise und Bedienelemente in der Live-Vorschau
-gut zu erkennen sind. Ein anderes Windows-Konto benötigt sein eigenes
-Profil. Die Darstellung ändert keine fachliche Bedeutung: Ein farblich
-hervorgehobener Prüfhinweis bleibt offen, bis du ihn tatsächlich bearbeitest.
-
-[Zum Handbuch](user-guide.md) · [Zum Changelog](../CHANGELOG.md)
+[Zum Abschnitt „Hell-, Dunkelmodus und Designprofile“](../handbuch/bedienung/assistenz-und-darstellung.md#darstellung).

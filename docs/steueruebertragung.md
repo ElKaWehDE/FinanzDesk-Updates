@@ -1,70 +1,31 @@
 # Bedienung · Steuervorschau und Steuerübertragung
 
-FinanzDesk bereitet Daten vor. Es reicht keine Erklärung ein. Vergewissere dich vor jeder Übernahme, dass Person, Betrieb, Erklärung und Steuerjahr stimmen.
+Dieses Kapitel ist umgezogen. [Zum aktuellen Kapitel](../handbuch/bedienung/steueruebertragung.md).
 
 <a id="steuerblick"></a>
 
-## Aktuellen Stand und Hochrechnung vergleichen
-
-Öffne den **Steuerblick** und prüfe Jahr, Veranlagungsart und erfasste Vorauszahlungen. **Aktueller Stand** rechnet mit den vorhandenen Daten. Die **Hochrechnung** schätzt das Jahresergebnis aus dem bisherigen Verlauf; bereits gezahlte Vorauszahlungen werden nicht hochgerechnet.
-
-Beispiel: Bei 3.100 € geschätzter Einkommensteuer und 1.800 € zugeordneten ESt-Vorauszahlungen zeigt FinanzDesk einen geschätzten Rest von 1.300 €. Soli und Umsatzsteuer bleiben separat. Kontrolliere bei überraschenden Ergebnissen zuerst fehlende Buchungen, einmalige Einnahmen und die Zuordnung gemeinsamer Zahlungen.
-
-**Steuerliche Einordnung:** [Was sagt der geschätzte Rest aus?](steuerliche-einordnung.md#steuerblick).
+[Zum Abschnitt „Aktuellen Stand und Hochrechnung vergleichen“](../handbuch/bedienung/steueruebertragung.md#steuerblick).
 
 <a id="vorauszahlungen"></a>
 
-## Eine gebuchte Vorauszahlung fachlich zuordnen
-
-1. Öffne **Steuerzahlungen fachlich prüfen → Behördenzahlungen und Vorsorge**. Wähle die bestehende Zahlung; erzeuge keine zweite Buchung.
-2. Vergleiche Zahlungsart, Bezugsjahr, Personen und Nachweis mit der betreffenden Festsetzung. Betrifft der Vorgang zwei Personen, wähle beide in derselben Prüfung.
-3. Trage unter **Einkommensteuer-Vorauszahlung: Beträge für den Steuerblick** ESt und gegebenenfalls Soli getrennt ein. Zusammen müssen sie dem bestätigten Zahlbetrag entsprechen. Ohne Soli bleibt das zweite Feld leer. Bei einer Nachzahlung bleiben beide Felder leer.
-4. Kontrolliere den Steuerblick. Eine bestätigte fachliche Aufteilung hat Vorrang vor **Zuordnung für die Schätzung** derselben Zahlung und wird nur einmal berücksichtigt. Der Soli steht getrennt unter der Tabelle. Eine gemeinsame Vorauszahlung wird nicht auf zwei Einzelveranlagungen verteilt.
-
-Bei der Prüfung einer regelmäßig wiederkehrenden Behördenzahlung am Jahreswechsel kannst du im dafür vorgesehenen Abschnitt die **Belegte Fälligkeit** festhalten. Übernimm den tatsächlichen Fälligkeitstag aus dem Nachweis, gegebenenfalls mit Fristverlängerung. Gemeint ist weder das Datum der Bankbewegung noch das Zahlungsziel einer beliebigen Rechnung.
-
-**Steuerliche Einordnung:** [Vorauszahlung, Nachzahlung und Steuerjahr unterscheiden](steuerliche-einordnung.md#vorauszahlungen) · [Wann Zahlung und Fälligkeit in den Zehn-Tages-Zeitraum fallen müssen](steuerliche-einordnung.md#datum-und-waehrung).
+[Zum Abschnitt „Eine gebuchte Vorauszahlung fachlich zuordnen“](../handbuch/bedienung/steueruebertragung.md#vorauszahlungen).
 
 <a id="uebernahme"></a>
 
-## Werte nach ELSTER oder WISO übertragen
-
-Öffne **Steuerübertragung**, wähle Jahr, Erklärung und passende Anlagen. Trenne **übernahmebereite Werte**, **Vergleichswerte** und **offene Prüfungen**. In der Vorbereitung für 2026 führen Prüfhinweise zur Buchung, USt-Periode oder zum Jahresnachweis. Über **Zurück zur Steuerübertragung 2026** kehrst du zur Auswahl zurück. Die Belegprüfung und die Abdeckung der Kontoauszüge haben eigene Zugänge.
-
-Gleiche im Zielprogramm bereits übernommene oder vorausgefüllte Beträge ab. Übernimm geprüfte Werte von Hand und markiere nur tatsächlich übernommene Positionen. Fehlt ein bestätigtes Zielfeld für das gewählte Jahr, verwende nicht ersatzweise die Zeile des Vorjahres. Abgabe und Abschlussprüfung erfolgen im Zielprogramm.
-
-**Steuerliche Einordnung:** [Welche Erklärung oder Anlage braucht welchen Wert?](steuerliche-einordnung.md#uebernahme).
+[Zum Abschnitt „Werte nach ELSTER oder WISO übertragen“](../handbuch/bedienung/steueruebertragung.md#uebernahme).
 
 <a id="gewinnermittlung"></a>
 
-## Betriebsauswertung und Anlage EÜR abgleichen
-
-Wähle den betreffenden Buchhaltungsbereich und das Jahr. Prüfe private Anteile, offene Ausgaben und Abschreibungen, bevor du den Gewinn übernimmst. Bei einem länger genutzten Gerät erfasst du die Zahlung einmal und vergleichst den Ansatz für das jeweilige Jahr mit den Unterlagen zum Anlagegut. Ein nach Zahlungen gefiltertes Journal ist keine Bilanz.
-
-**Steuerliche Einordnung:** [Gewinnermittlung, Sofortabzug und Abschreibung](steuerliche-einordnung.md#gewinnermittlung).
+[Zum Abschnitt „Betriebsauswertung und Anlage EÜR abgleichen“](../handbuch/bedienung/steueruebertragung.md#gewinnermittlung).
 
 <a id="veranlagung"></a>
 
-## Die Jahresansicht für eine oder zwei Personen wählen
-
-Wähle die Veranlagungsart der Einkommensteuer für das betreffende Jahr. Kontrolliere bei zwei Personen, welche Einkünfte und Vorauszahlungen zur Ansicht gehören. Die Auswahl ändert keine Belegempfänger oder Betriebsbuchungen und verteilt eine gemeinsame Zahlung nicht hälftig.
-
-**Steuerliche Einordnung:** [Wann ist eine Zusammenveranlagung möglich?](steuerliche-einordnung.md#veranlagung).
+[Zum Abschnitt „Die Jahresansicht für eine oder zwei Personen wählen“](../handbuch/bedienung/steueruebertragung.md#veranlagung).
 
 <a id="umsatzsteuer"></a>
 
-## Umsatzsteuer-Perioden aufrufen
-
-Öffne die **Umsatzsteuer-Perioden** für Jahr und Bereich. Wähle eine Buchung, prüfe Monatspositionen und Nachweise und beachte **Erneut prüfen**. Eine bestätigte Position und die Markierung **Als übertragen** sind zwei verschiedene Schritte.
-
-[Bedienung: zur USt-Periodenprüfung](umsatzsteuer-bedienung.md#steuerzeitpunkt) · [Steuerliche Einordnung: welcher Zeitraum zählt?](umsatzsteuer.md#steuerzeitpunkt)
+[Zum Abschnitt „Umsatzsteuer-Perioden aufrufen“](../handbuch/bedienung/steueruebertragung.md#umsatzsteuer).
 
 <a id="geteilte-kosten-und-arbeitszimmer"></a>
 
-## Wohnflächen und gemeinsame Kosten festhalten
-
-Hinterlege unter **Wohnen** Gesamtfläche und Raumfläche. Halte Nutzungszeiträume und die tatsächliche Kostentragung je Person getrennt fest. 15 m² von 100 m² ergeben einen Flächenanteil von 15 %; verteile diesen nicht ungeprüft auf zwei Personen. Gleiche am Ende Buchungen, Jahresnachweise und Pauschalen ab, damit derselbe Aufwand nicht doppelt auftaucht.
-
-**Steuerliche Einordnung:** [Arbeitszimmer oder Tagespauschale?](steuerliche-einordnung.md#geteilte-kosten-und-arbeitszimmer).
-
-[Zum Handbuch](user-guide.md) · [Zum Changelog](../CHANGELOG.md)
+[Zum Abschnitt „Wohnflächen und gemeinsame Kosten festhalten“](../handbuch/bedienung/steueruebertragung.md#geteilte-kosten-und-arbeitszimmer).

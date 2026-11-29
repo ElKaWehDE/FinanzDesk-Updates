@@ -1,52 +1,19 @@
 # Bedienung · Bankabgleich
 
-## Einen Kontoauszug einlesen
-
-Importiere die Datei beim richtigen Konto und prüfe Vorschau, Zeitraum und
-Summen. Ein eingelesener Kontoauszug ist noch keine Buchung. Ein gekürzter
-Export zeigt einzelne Umsätze, belegt aber nicht zwingend einen lückenlosen
-Zeitraum. Bei überlappenden Exporten prüfst du die Hinweise zu Dubletten;
-zwei tatsächlich getrennte, gleich hohe Abbuchungen sind nicht automatisch
-dieselbe Zahlung.
-
-Vergleiche bei einem vollständigen Export Anfangs- und Endsaldo sowie die
-Summe der Bewegungen. Verwende Bankreferenzen, Betrag, Datum und Text
-zusammen; identische Beträge am gleichen Tag können echte Einzelzahlungen
-sein. Hebe den Originalexport getrennt vom Journal auf, wenn er als
-Zahlungsnachweis dient.
+Dieses Kapitel ist umgezogen. [Zum aktuellen Kapitel](../handbuch/bedienung/bankabgleich.md).
 
 <a id="zuordnen"></a>
 
-## Eine oder mehrere Zahlungen zuordnen
-
-**Buchung vorhanden:** Verknüpfe den Umsatz mit ihr. **Buchung fehlt:** Lege aus dem Umsatz einen Entwurf an und prüfe ihn vor dem Speichern. **Mehrere Rechnungen:** Verteile die Zahlung auf die vorhandenen Buchungen. Bei einer Überweisung von 150 € für zwei Rechnungen über 100 € und 50 € muss danach kein Rest bleiben. Der Bankumsatz bleibt einmal erhalten.
-
-Bei Teilzahlungen verknüpfst du die tatsächlichen Eingänge nacheinander; bis zur vollständigen Zahlung bleibt ein Rest. Bei einer Erstattung suchst du die Ausgangsbuchung anhand von Beleg, Händler und Betrag. Ein fehlender Beleg ist kein Grund, eine sichere Zahlung noch einmal zu erfassen.
-
-**Steuerliche Einordnung:** [Zahlung, Rechnung und Erstattung auseinanderhalten](steuerliche-einordnung.md#zuordnen).
+[Zum Abschnitt „Eine oder mehrere Zahlungen zuordnen“](../handbuch/bedienung/bankabgleich.md#zuordnen).
 
 <a id="umbuchungen"></a>
 
-## Eigenüberträge und Bargeld nachvollziehen
-
-Verfolge die Bewegung zwischen den eigenen Konten, etwa vom Bankkonto auf ein eigenes Zahlungsdienstkonto. Eine Abhebung und ein späterer Barkauf sind ebenfalls verschiedene Vorgänge. Verknüpfe für den Kauf den Kassenbeleg; leite aus der Abhebung keine einzelnen Kosten ab.
-
-**Steuerliche Einordnung:** [Eigenüberträge und Plattformabrechnungen einordnen](steuerliche-einordnung.md#umbuchungen).
+[Zum Abschnitt „Eigenüberträge und Bargeld nachvollziehen“](../handbuch/bedienung/bankabgleich.md#umbuchungen).
 
 <a id="plattformauszahlungen"></a>
 
-## Plattformauszahlung mit der Abrechnung abgleichen
-
-Beispiel: Die Abrechnung zeigt Honorar 500 €, Gebühr 40 €, Auszahlung 460 €. Gleiche die 460 € mit dem Bankumsatz ab; buche sie nicht zusätzlich zum Honorar als weiteren Erlös. Prüfe Originalwährung und Verfügbarkeit des Guthabens. Fehlt die Abrechnung, dokumentiere die belegte Auszahlung und lass die unbekannte Aufteilung offen. Eine Differenz zum Referenzkurs ist kein Gebührennachweis.
-
-**Steuerliche Einordnung:** [Eigenüberträge und Plattformabrechnungen einordnen](steuerliche-einordnung.md#umbuchungen).
+[Zum Abschnitt „Plattformauszahlung mit der Abrechnung abgleichen“](../handbuch/bedienung/bankabgleich.md#plattformauszahlungen).
 
 <a id="serien-und-regeln"></a>
 
-## Serienzahlungen kontrollieren
-
-Regeln für bekannte Partner schlagen eine Einordnung vor. Prüfe bei jedem tatsächlichen Umsatz Betrag, Verwendungszweck, Jahr und gegebenenfalls Erstattungen. Eine erwartete Zahlung ist noch kein Geldfluss. Wiederverwendbare Nachweise lassen sich über die [Assistenz](assistenz-und-darstellung.md#assistenz) mit mehreren bestehenden Buchungen verbinden.
-
-**Steuerliche Einordnung:** [Zahlung, Rechnung und Erstattung auseinanderhalten](steuerliche-einordnung.md#zuordnen).
-
-[Zum Handbuch](user-guide.md) · [Zum Changelog](../CHANGELOG.md)
+[Zum Abschnitt „Serienzahlungen kontrollieren“](../handbuch/bedienung/bankabgleich.md#serien-und-regeln).
