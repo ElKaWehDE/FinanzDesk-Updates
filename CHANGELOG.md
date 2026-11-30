@@ -4,10 +4,20 @@ Hier stehen die veröffentlichten Änderungen und Funktionsstände von FinanzDes
 Lokale Testversionen und Änderungen an der Dokumentation verändern den
 signierten Updatekanal nicht.
 
+## 0.62.1
+
+- **Buchungsjournal:** Aufgeteilte Originalbuchungen stehen einmal in der
+  normalen Tabelle. Sie werden bei Filtern, Sortierung, Seiten und offenen
+  Hinweisen mitgezählt. Unter „Buchhaltungsbereich“ zeigt „Geteilt“ sie gezielt an.
+  Die Einzelanteile bleiben im Reiter „Interne
+  Verteilung“; Buchungsdaten und Bankzuordnungen ändern sich nicht.
+- Der Filter „Prüfhinweise“ heißt jetzt „Offene Hinweise“. Der Prüfstatus
+  bleibt ein eigener Filter.
+
 ## 0.62.0
 
 Funktionsstand der Journal-Überarbeitung. Erstmals unter 0.61.4 ausgeliefert;
-für diesen Funktionsstand erscheint kein separates Installationspaket.
+regulärer Updatekanal für 0.62 ist 0.62.1.
 
 - **Buchungsjournal:** Neun Standardspalten, Öffnen-Symbol ganz links,
   synchronisierte horizontale Scrollleisten und sichtbare aktive Filter.

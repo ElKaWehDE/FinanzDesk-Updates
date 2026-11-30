@@ -10,9 +10,11 @@ Das **Buchungsjournal** zeigt die erfassten Vorgänge, nicht jeden Kontoauszug
 und nicht jeden Rechnungsentwurf. Suche zuerst nach Datum, Name oder
 Belegnummer. Existiert die Buchung bereits, ergänze dort den Nachweis oder
 ordne den Bankumsatz zu. Lege keine zweite Buchung nur für die Datei oder
-dieselbe Kartenzahlung an. In der Ansicht **Geteilte Originalvorgänge** bleibt
-die ursprüngliche Zahlung nachvollziehbar, auch wenn ihre Anteile in
-verschiedenen Buchhaltungsbereichen stehen.
+dieselbe Kartenzahlung an. Unter **Originalbuchungen** steht auch eine
+aufgeteilte Zahlung einmal in derselben Tabelle. Die Zeile trägt den Hinweis
+**Geteilt**; direkt darunter stehen die beteiligten Bereiche jeweils in
+einer eigenen Zeile. Die einzelnen Anteile stehen in den Buchungsdetails und
+im Reiter **Interne Verteilung**, nicht als zusätzliche Originalbuchungen.
 
 Wähle im **Buchungsjournal** Einnahme oder Ausgabe, den Bereich und die private, betriebliche oder gemischte Nutzung. Ergänze Beschreibung und Kategorie so, dass du den Vorgang wiederfindest. Jahr-, Bereichs- und Statusfilter ändern nur die Ansicht.
 
@@ -25,8 +27,10 @@ Bei einer gemischten Telefonrechnung über 40 € bleibt die Zahlung 40 €. Dok
 ## Das Buchungsjournal bedienen
 
 Über das Öffnen-Symbol ganz links gelangst du zur vollständigen Buchung. Die
-Kontrollkästchen wählen dagegen Zeilen für gemeinsame Aktionen aus. **Spalten
-auswählen** steht direkt neben der Seitenangabe. Standardmäßig erscheinen ID,
+Kontrollkästchen wählen dagegen Zeilen für gemeinsame Aktionen aus.
+Aufgeteilte Buchungen bearbeitest du über das Öffnen-Symbol im eigenen
+Formular. Gemeinsame Belege erscheinen dort und in der Journalzeile jeweils
+nur einmal. **Spalten auswählen** steht direkt neben der Seitenangabe. Standardmäßig erscheinen ID,
 Buchhaltungsbereich, Belegdatum, Typ, Kunde/Partner, Kategorie, Prüfstatus, Beleg
 und Brutto EUR. Wenn du eigene Spalten gewählt hast, kannst du dort den
 Standard wiederherstellen.
@@ -40,6 +44,12 @@ Trefferbereich bleibt davon unterscheidbar: „51–100“ beschreibt die Positi
 „50 je Seite“ die Einstellung. Die Änderung beginnt auf der ersten Seite
 und behält Filter und Sortierung bei.
 
+Mit **Buchhaltungsbereich → Geteilt** siehst du nur Originalbuchungen mit
+interner Verteilung. Wählst du stattdessen einen bestimmten Bereich,
+erscheinen auch geteilte Originalbuchungen, an denen er beteiligt ist.
+Im Reiter **Interne Verteilung** filterst du nach dem Bereich des jeweiligen
+Anteils; dort gibt es die Auswahl „Geteilt“ nicht.
+
 <a id="pruefhinweise-im-journal"></a>
 
 ### Gelbe Hinweise verstehen und filtern
@@ -52,9 +62,9 @@ Hinweise nur auf anderen Seiten der gefilterten Treffer stehen. Solche
 Spalten blendet FinanzDesk auch dann ein, wenn sie sonst ausgeblendet sind.
 Schwebst du mit der Maus über einem markierten Spaltenkopf, erscheinen
 die konkreten Seitenzahlen der Hinweise in der gefilterten und sortierten Liste.
-Mit **Prüfhinweise → Nur gelbe Buchungen** filterst du die gesamte Treffermenge
-vor der Seiteneinteilung. Geteilte Originalvorgänge kennzeichnen Hinweise aus
-ihren Verteilungszeilen in der separat dargestellten Liste.
+Mit **Offene Hinweise → Nur gelbe Buchungen** filterst du die gesamte Treffermenge
+vor der Seiteneinteilung. Bei aufgeteilten Buchungen zeigt dieselbe
+Journalzeile auch offene Hinweise aus den internen Anteilen an.
 
 Prüfe die tatsächliche Nutzung selbst. FinanzDesk schlägt keine
 Geschäftsanteile vor. Den betrieblichen oder privaten Prozentsatz kannst du im
