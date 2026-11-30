@@ -1,10 +1,13 @@
 # Changelog
 
-Hier stehen die Änderungen der öffentlich verfügbaren FinanzDesk-Versionen.
+Hier stehen die veröffentlichten Änderungen und Funktionsstände von FinanzDesk.
 Lokale Testversionen und Änderungen an der Dokumentation verändern den
 signierten Updatekanal nicht.
 
-## 0.61.4
+## 0.62.0
+
+Funktionsstand der Journal-Überarbeitung. Erstmals unter 0.61.4 ausgeliefert;
+für diesen Funktionsstand erscheint kein separates Installationspaket.
 
 - **Buchungsjournal:** Neun Standardspalten, Öffnen-Symbol ganz links,
   synchronisierte horizontale Scrollleisten und sichtbare aktive Filter.
@@ -20,6 +23,11 @@ signierten Updatekanal nicht.
   Betriebliche und private Anteile werden ohne Vorschläge selbst festgelegt.
 - Ergänzte Tooltips und Handbuchabschnitte. Das Logo bleibt auch im
   Hellmodus in der dunklen Seitenleiste gut erkennbar. Kein neues Datenbankschema.
+
+## 0.61.4
+
+- Die damals veröffentlichte Journal-Überarbeitung bleibt unverändert
+  verfügbar. Ihre Funktionsänderungen sind unter 0.62.0 beschrieben.
 
 ## 0.61.3
 
