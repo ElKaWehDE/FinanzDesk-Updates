@@ -36,8 +36,9 @@ regulärer Updatekanal für 0.62 ist 0.62.1.
 
 ## 0.61.4
 
-- Die damals veröffentlichte Journal-Überarbeitung bleibt unverändert
-  verfügbar. Ihre Funktionsänderungen sind unter 0.62.0 beschrieben.
+- Die Journal-Überarbeitung wurde zuerst unter dieser Nummer ausgeliefert.
+  Das alte Installationspaket wurde entfernt; seine Änderungen sind unter
+  0.62.0 dokumentiert und in 0.62.1 enthalten.
 
 ## 0.61.3
 
