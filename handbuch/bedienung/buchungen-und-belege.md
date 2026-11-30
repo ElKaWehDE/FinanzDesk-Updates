@@ -20,6 +20,62 @@ Bei einer gemischten Telefonrechnung über 40 € bleibt die Zahlung 40 €. Dok
 
 **Steuerliche Einordnung:** [Betrieblichen Anteil begründen](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#buchungen-einordnen).
 
+<a id="journal-bedienen"></a>
+
+## Das Buchungsjournal bedienen
+
+Über das Öffnen-Symbol ganz links gelangst du zur vollständigen Buchung. Die
+Kontrollkästchen wählen dagegen Zeilen für gemeinsame Aktionen aus. **Spalten
+auswählen** steht direkt neben der Seitenangabe. Standardmäßig erscheinen ID,
+Buchhaltungsbereich, Belegdatum, Typ, Kunde/Partner, Kategorie, Prüfstatus, Beleg
+und Brutto EUR. Wenn du eigene Spalten gewählt hast, kannst du dort den
+Standard wiederherstellen.
+
+Über die obere oder untere Scrollleiste gelangst du zu weiteren Spalten.
+Mit **Umschalt + Mausrad** kannst du ebenfalls seitlich scrollen. Das
+Öffnen-Symbol bleibt dabei sichtbar. Veränderungen am Filter werden sofort
+angewandt; aktive Felder sind akzentuiert. Neben dem Trefferbereich unten
+kannst du die Zahl der **Buchungen je Seite** ändern (1 bis 500). Der
+Trefferbereich bleibt davon unterscheidbar: „51–100“ beschreibt die Position,
+„50 je Seite“ die Einstellung. Die Änderung beginnt auf der ersten Seite
+und behält Filter und Sortierung bei.
+
+<a id="pruefhinweise-im-journal"></a>
+
+### Gelbe Hinweise verstehen und filtern
+
+Gelb markiert das konkrete Feld, zum Beispiel den Status einer unbezahlten
+Rechnung oder einen fehlenden Bruttobetrag. Auch Zeile und Spalte erhalten
+eine schwächere Hintergrundfarbe. Kräftigeres Spaltengelb weist auf einen
+Hinweis auf der aktuellen Seite hin. Eine noch blassere Spalte zeigt, dass
+Hinweise nur auf anderen Seiten der gefilterten Treffer stehen. Solche
+Spalten blendet FinanzDesk auch dann ein, wenn sie sonst ausgeblendet sind.
+Schwebst du mit der Maus über einem markierten Spaltenkopf, erscheinen
+die konkreten Seitenzahlen der Hinweise in der gefilterten und sortierten Liste.
+Mit **Prüfhinweise → Nur gelbe Buchungen** filterst du die gesamte Treffermenge
+vor der Seiteneinteilung. Geteilte Originalvorgänge kennzeichnen Hinweise aus
+ihren Verteilungszeilen in der separat dargestellten Liste.
+
+Prüfe die tatsächliche Nutzung selbst. FinanzDesk schlägt keine
+Geschäftsanteile vor. Den betrieblichen oder privaten Prozentsatz kannst du im
+Journal ändern; der jeweils andere Anteil wird auf die Ergänzung zu 100 %
+gesetzt. Im privaten Buchhaltungsbereich bleibt der betriebliche Anteil 0 %.
+
+**Steuerliche Einordnung:** [Welche Auswirkung hat ein gelber Hinweis?](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#pruefhinweise-im-journal)
+
+<a id="sammelbearbeitung"></a>
+
+### Mehrere Buchungen gemeinsam ändern
+
+Markiere Buchungen derselben Seite und wähle **Auswahl bearbeiten**. Wähle
+ein Feld und den neuen Wert. Unterschiedliche Ausgangswerte werden nicht
+automatisch durch einen der Werte ersetzt. Bei optionalen Angaben musst du
+das Leeren ausdrücklich auswählen. Bestätigte Bankdaten, Belegdaten
+ausgestellter Rechnungen und Verteilungszeilen sind geschützt. Personenrollen,
+Nachweise, Vorsteuerentscheidungen und Buchungsnotizen werden einzeln gepflegt.
+Schlägt eine Änderung bei einer Buchung fehl, werden keine Änderungen aus dem
+Vorgang übernommen.
+
 <a id="buchungsnotiz"></a>
 
 ## Eine Buchungsnotiz ergänzen
@@ -63,6 +119,12 @@ privaten, steuerlich nicht relevanten Vorgang musst du keine Steuerbeträge
 aus einem fehlenden Beleg ableiten.
 
 Öffne den **Dateieingang**. Ordne das Dokument einem vorhandenen Vorgang zu oder erstelle bei tatsächlich fehlender Buchung einen Entwurf. Vergleiche erkannte Belegnummer, Datum, Währung und Betrag mit dem Original. Ein passender Betrag allein schließt eine Verwechslung nicht aus.
+
+Im **Buchungsjournal** stehen in der Belegspalte alle direkt verknüpften
+Dateien. Klicke den Dateinamen zum Öffnen oder nutze dessen Rechtsklick-Menü.
+Mit **+** fügst du eine weitere Datei hinzu. Einen bereits im Projekt
+vorhandenen Nachweis kannst du über das Rechtsklick-Menü der Belegspalte
+oder im Buchungsformular verknüpfen.
 
 Gehört ein Nachweis zu mehreren Zahlungen, verwende die vorhandene Datei; ein Beispiel sind elf Abschläge zu demselben Vertrag. Die [bestätigte Sammelbearbeitung](assistenz-und-darstellung.md#assistenz) zeigt die betroffenen Buchungen vor dem Speichern.
 

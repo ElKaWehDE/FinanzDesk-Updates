@@ -52,6 +52,22 @@ Der Kontoauszug belegt Betrag und Geldfluss. Die Rechnung nennt die Leistung und
 
 **Bedienung in FinanzDesk:** [Offene Prüfung nachhalten](../bedienung/buchungen-und-belege.md#pruefliste).
 
+<a id="pruefhinweise-im-journal"></a>
+
+### Was sagt eine gelbe Markierung über die Steuer aus?
+
+Eine gelbe Markierung zeigt einen konkreten Sachverhalt in deiner Erfassung:
+Zum Beispiel ist eine Rechnung noch nicht bezahlt, der EUR-Betrag fehlt
+oder der Nutzungsanteil ist noch nicht bestätigt. Das ist keine abschließende
+Aussage über den steuerlichen Abzug. Eine offene Rechnung kann beispielsweise
+noch keinen Zahlungszeitpunkt für die gewöhnliche EÜR haben, aber die
+[Umsatzsteuer](umsatzsteuer.md#steuerzeitpunkt) kann einen anderen Zeitraum
+betreffen. Entscheide die steuerliche Behandlung anhand des Belegs und der
+tatsächlichen Umstände. Den [betrieblichen Anteil](#buchungen-einordnen)
+nicht aus einem Zahlungspartner oder aus der Farbe ableiten.
+
+**Bedienung in FinanzDesk:** [Gelbe Prüfhinweise finden](../bedienung/buchungen-und-belege.md#pruefhinweise-im-journal).
+
 <a id="zuordnen"></a>
 
 ## Teilzahlungen, Sammelzahlungen und Erstattungen

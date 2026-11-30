@@ -4,6 +4,23 @@ Hier stehen die Änderungen der öffentlich verfügbaren FinanzDesk-Versionen.
 Lokale Testversionen und Änderungen an der Dokumentation verändern den
 signierten Updatekanal nicht.
 
+## 0.61.4
+
+- **Buchungsjournal:** Neun Standardspalten, Öffnen-Symbol ganz links,
+  synchronisierte horizontale Scrollleisten und sichtbare aktive Filter.
+  Die Zeilenzahl je Seite lässt sich von 1 bis 500 einstellen.
+- Prüfhinweise markieren Zelle, Zeile und Spalte. Eine hellere Spalte
+  signalisiert Prüfhinweise nur auf anderen Seiten; die Seitenzahlen stehen
+  im Tooltip des Spaltenkopfs. Betroffene Spalten
+  werden eingeblendet. „Nur gelbe Buchungen“ filtert vor der Seiteneinteilung.
+- Belegspalten zeigen alle verknüpften Dateien einschließlich einer
+  Möglichkeit, weitere Dateien hinzuzufügen.
+- Die Sammelbearbeitung bietet mehr Felder, schützt bestehende Bankdaten
+  und ausgestellte Rechnungen und übernimmt Änderungen nur gemeinsam.
+  Betriebliche und private Anteile werden ohne Vorschläge selbst festgelegt.
+- Ergänzte Tooltips und Handbuchabschnitte. Das Logo bleibt auch im
+  Hellmodus in der dunklen Seitenleiste gut erkennbar. Kein neues Datenbankschema.
+
 ## 0.61.3
 
 - Buchungsjournal, Dateieingang, Bankabgleich, Rechnungen, offene Prüfungen,
