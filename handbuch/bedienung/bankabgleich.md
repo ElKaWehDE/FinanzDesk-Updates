@@ -30,8 +30,10 @@ Abrechnung und dokumentiere den Grund der Aufteilung.
 
 Eine **Sammelzahlung** verteilt die Kontobewegung auf vorhandene Vorgänge.
 Bei **geteilten Kosten** verteilst du dagegen einen gemeinsamen
-Originalvorgang auf Bereiche oder Personen. Siehe die Anleitung zu
-[Wohnflächen und gemeinsamen Kosten](steueruebertragung.md#geteilte-kosten-und-arbeitszimmer).
+Originalvorgang auf Bereiche oder Personen. Öffne am noch unzugeordneten
+Umsatz **Weitere Aktionen (⋯) → Auf Bereiche und Personen verteilen …**.
+Der Umsatz wird in die neue Buchung übernommen und der Aufteilungsblock ist
+bereits geöffnet. Siehe [Buchungsaufteilung und Kostenzurechnung](buchungen-und-belege.md#schnellaufteilung).
 
 **Buchung vorhanden:** Verknüpfe den Umsatz mit ihr. **Buchung fehlt:** Lege aus dem Umsatz einen Entwurf an und prüfe ihn vor dem Speichern. **Mehrere Rechnungen:** Verteile die Zahlung auf die vorhandenen Buchungen. Bei einer Überweisung von 150 € für zwei Rechnungen über 100 € und 50 € muss danach kein Rest bleiben. Der Bankumsatz bleibt einmal erhalten.
 

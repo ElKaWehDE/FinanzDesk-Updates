@@ -144,6 +144,46 @@ Prüfe für das betreffende Jahr, ob die gesetzlichen Voraussetzungen für die W
 
 **Bedienung in FinanzDesk:** [Veranlagungsart für das Jahr wählen](../bedienung/steueruebertragung.md#veranlagung).
 
+<a id="gemischte-geteilte-ausgaben"></a>
+
+## Gemischte Ausgaben für mehrere Betriebe
+
+Der betriebliche Anteil beschreibt, welcher Teil der gesamten Ausgabe
+betrieblich veranlasst ist. Die anschließende Verteilung beschreibt, wem
+dieser Teil zuzurechnen ist. Ein geeignetes Kriterium ist etwa die
+nachvollziehbare Nutzung bei laufenden Telefonkosten. Die Gleichverteilung
+in FinanzDesk ist keine steuerliche Regel. Bei getrennten Personen muss
+auch jedem Betrieb eigener Aufwand zurechenbar sein; eine Zahlung vom
+Gemeinschaftskonto reicht allein nicht für eine hälftige Zuordnung.
+[§ 4 EStG](https://www.gesetze-im-internet.de/estg/__4.html) ·
+[BFH zur Kostenzurechnung beim Gemeinschaftskonto](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE201610074/).
+
+Bei 119,00 € brutto (100,00 € netto und 19,00 € Beleg-USt) und 80 %
+betrieblicher Nutzung ergeben sich bei zwei gleich beteiligten Betrieben je
+47,60 € brutto betrieblich; 23,80 € bleiben privat. In die **EÜR** geht
+der Eurobetrag je Betrieb ein, nicht die Quote. Die Quote wird nicht
+erneut auf den errechneten Anteil angewandt. Bei einer gewöhnlichen
+laufenden Ausgabe sind es je Betrieb 40,00 € Sachaufwand und 7,60 €
+Vorsteuer, falls der Abzug vollständig zulässig ist. Ist kein Teil
+abziehbar, beträgt der Sachaufwand 47,60 €, sofern dieser Aufwand dem
+Betrieb steuerlich zuzurechnen ist. Für Anlagegüter gelten gesonderte
+Regeln zur Zuordnung und zu Anschaffungskosten.
+[ELSTER-Anleitung zur EÜR 2026](https://www.elster.de/eportal/helpGlobal?themaGlobal=help_euer_ufa_77_2026) ·
+[§ 9b EStG](https://www.gesetze-im-internet.de/estg/__9b.html).
+
+Prüfe **Leistungsempfänger, Rechnung, Berechtigung und Zeitraum** separat.
+Mehrere Betriebe derselben Person sind für die Umsatzsteuer nicht mehrere
+Unternehmer. FinanzDesk übernimmt eine aktuelle, bestätigte inländische
+Vorsteuerentscheidung als **EÜR-Vorschlag** für eine vollständig in einem
+Jahr bezahlte laufende EUR-Ausgabe. Bereits bestätigte oder übertragene
+EÜR-Zuordnungen werden nicht überschrieben; vergleiche sie bei einer
+nachträglichen Entscheidung. Anlagen, Fremdwährungen und Zahlungen über
+mehrere Jahre bleiben gesondert zu prüfen.
+[§ 2 UStG](https://www.gesetze-im-internet.de/ustg_1980/__2.html) ·
+[§ 15 UStG](https://www.gesetze-im-internet.de/ustg_1980/__15.html).
+
+**Bedienung in FinanzDesk:** [Schnellaufteilung ausfüllen](../bedienung/buchungen-und-belege.md#schnellaufteilung).
+
 <a id="geteilte-kosten-und-arbeitszimmer"></a>
 
 ## Arbeitszimmerkosten oder Tagespauschale?

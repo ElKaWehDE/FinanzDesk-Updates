@@ -13,14 +13,54 @@ ordne den Bankumsatz zu. Lege keine zweite Buchung nur für die Datei oder
 dieselbe Kartenzahlung an. Unter **Originalbuchungen** steht auch eine
 aufgeteilte Zahlung einmal in derselben Tabelle. Die Zeile trägt den Hinweis
 **Geteilt**; direkt darunter stehen die beteiligten Bereiche jeweils in
-einer eigenen Zeile. Die einzelnen Anteile stehen in den Buchungsdetails und
-im Reiter **Interne Verteilung**, nicht als zusätzliche Originalbuchungen.
+einer eigenen Zeile, jeweils mit ihrem Prozentsatz am Gesamtvorgang. Zur
+Bearbeitung klickst du mit der rechten Maustaste in diese Zelle und wählst
+**Aufteilung bearbeiten …**. Denselben Block findest du beim Öffnen der
+Buchung. Der Reiter **Interne Verteilung** zeigt die Auswertungszeilen,
+nicht zusätzliche Originalbuchungen.
 
 Wähle im **Buchungsjournal** Einnahme oder Ausgabe, den Bereich und die private, betriebliche oder gemischte Nutzung. Ergänze Beschreibung und Kategorie so, dass du den Vorgang wiederfindest. Jahr-, Bereichs- und Statusfilter ändern nur die Ansicht.
 
 Bei einer gemischten Telefonrechnung über 40 € bleibt die Zahlung 40 €. Dokumentiere etwa einen belegten betrieblichen Anteil von 50 %; erst die Auswertung trennt die Anteile. Bei der Aufteilung eines gemeinsamen Belegs müssen Bereichsanteile zusammen den Originalbeleg ergeben; Personenanteile innerhalb eines Bereichs ergeben zusammen 100 %. Der Vorsteuerabzug wird separat geprüft.
 
 **Steuerliche Einordnung:** [Betrieblichen Anteil begründen](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#buchungen-einordnen).
+
+<a id="schnellaufteilung"></a>
+
+## Eine gemischte Ausgabe schnell aufteilen
+
+Nutze **Aufteilung** in einer neuen oder geöffneten Buchung oder den
+Rechtsklick auf **Buchhaltungsbereich** im Journal. Beim Rechtsklick werden
+Belegdatum, Nummer und Betrag nur angezeigt. Für einen noch offenen
+Kontoumsatz führt **Auf Bereiche und Personen verteilen …** aus dem
+Bankabgleich zur neuen Buchung. Wähle unter **Aufteilen nach** die
+**Schnellaufteilung**. Zwei Angaben genügen für die Verteilung:
+
+1. **Beteiligte Betriebe:** Wähle alle Buchhaltungsbereiche, denen die
+   betrieblichen Kosten tatsächlich zuzurechnen sind.
+2. **Betrieblicher Anteil der gesamten Ausgabe:** Gib die Quote für den
+   ganzen Beleg ein, nicht eine Quote pro Betrieb.
+
+Bei 80 % und den Betrieben A und B zeigt die Vorschau **40 % A · 40 % B ·
+20 % privat**. Bei einer Rechnung über 119,00 € sind das 47,60 €, 47,60 €
+und 23,80 €. Die Aufteilung erhält Netto, Beleg-USt und Brutto bis auf
+den Cent; ein unteilbarer Restcent wird einem Anteil zugerechnet. Für
+einen privaten Rest muss genau ein aktiver privater Bereich eingerichtet
+sein. Bei mehreren oder keinem privaten Bereich nutze die Detailaufteilung.
+Eine rein private oder rein betriebliche Ausgabe für nur einen Bereich
+erfasst du wie gewohnt direkt in diesem Bereich.
+
+**Individuelle Prozentanteile** und **Feste Beträge je Bereich** bleiben
+für ungleiche Anteile, getrennt ausgewiesene Belegpositionen und
+Einnahmen verfügbar. Bestehende Detailaufteilungen werden beim Öffnen
+nicht umgestellt. Bei 80 % insgesamt und einer betrieblichen Verteilung von
+60/40 gibst du in der Detailaufteilung **48 % A, 32 % B und 20 % privat** ein:
+Die Eingabe bezieht sich auf den ganzen Vorgang. Beleg und Kontoumsatz
+werden nicht vervielfacht. Wenn eine bestehende Zahlungs- oder geprüfte
+Steuerzuordnung bei der Änderung nicht sicher übernommen werden kann,
+stoppt FinanzDesk den Vorgang mit einem Hinweis.
+
+**Steuerliche Einordnung:** [Betriebliche Quote, Kostenzurechnung und Vorsteuer unterscheiden](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#gemischte-geteilte-ausgaben).
 
 <a id="journal-bedienen"></a>
 
@@ -44,11 +84,17 @@ Trefferbereich bleibt davon unterscheidbar: „51–100“ beschreibt die Positi
 „50 je Seite“ die Einstellung. Die Änderung beginnt auf der ersten Seite
 und behält Filter und Sortierung bei.
 
-Mit **Buchhaltungsbereich → Geteilt** siehst du nur Originalbuchungen mit
-interner Verteilung. Wählst du stattdessen einen bestimmten Bereich,
-erscheinen auch geteilte Originalbuchungen, an denen er beteiligt ist.
+Mit **Buchhaltungsbereich → Geteilt – alle** siehst du alle
+Originalbuchungen mit interner Verteilung. Eine **geteilte Kombination**
+zeigt nur Buchungen mit genau diesen Bereichen. „Betrieb A + Betrieb B“
+enthält also keine Buchung, an der zusätzlich der Privathaushalt beteiligt
+ist. Wählst du stattdessen einen einzelnen Bereich, erscheinen auch alle
+geteilten Originalbuchungen, an denen er beteiligt ist.
+FinanzDesk bietet nur benutzte Kombinationen aus aktiven Bereichen an.
+Bei mehr als zwölf stehen die häufigsten direkt in der Liste; über
+**Weitere geteilte Kombinationen** kannst du nach den restlichen suchen.
 Im Reiter **Interne Verteilung** filterst du nach dem Bereich des jeweiligen
-Anteils; dort gibt es die Auswahl „Geteilt“ nicht.
+Anteils; dort gibt es keine Kombinationsfilter.
 
 <a id="pruefhinweise-im-journal"></a>
 

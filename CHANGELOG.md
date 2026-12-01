@@ -4,6 +4,23 @@ Hier stehen die veröffentlichten Änderungen und Funktionsstände von FinanzDes
 Lokale Testversionen und Änderungen an der Dokumentation verändern den
 signierten Updatekanal nicht.
 
+## 0.63.0
+
+- **Schnellaufteilung für Ausgaben:** Beteiligte Betriebe auswählen und den
+  betrieblichen Anteil der gesamten Ausgabe eingeben. Die Vorschau zeigt
+  die gleichen Betriebsanteile und den privaten Rest. Bestehende
+  Detailaufteilungen und die einmalige Bankzuordnung bleiben erhalten.
+- **Aufteilung im Buchungsjournal:** Die Bereichszelle zeigt die einzelnen
+  Prozentsätze. Über ihr Kontextmenü kann man die Aufteilung ohne Bearbeitung
+  der Originaldaten ändern. Derselbe Block ist Teil der Buchungsmaske.
+- **Filter für geteilte Buchungen:** Zusätzlich zu „Geteilt – alle“ lassen
+  sich genau die tatsächlich verwendeten Bereichskombinationen auswählen.
+- Das Drei-Punkte-Menü im Bankabgleich bleibt auch am Tabellenende sichtbar.
+- Aktuelle bestätigte Vorsteuerentscheidungen verbessern den EÜR-Vorschlag
+  bei vollständig in einem Jahr bezahlten laufenden EUR-Ausgaben mit
+  inländischer Beleg-USt. Bereits bestätigte EÜR-Werte bleiben unverändert.
+- Handbuch und Tooltips erklären Eingabe, Kostenzurechnung und Vorsteuer.
+
 ## 0.62.1
 
 - **Buchungsjournal:** Aufgeteilte Originalbuchungen stehen einmal in der
