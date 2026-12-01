@@ -80,6 +80,25 @@ nicht aus einem Zahlungspartner oder aus der Farbe ableiten.
 
 **Bedienung in FinanzDesk:** [Gelbe Prüfhinweise finden](../bedienung/buchungen-und-belege.md#pruefhinweise-im-journal).
 
+<a id="anlagegut"></a>
+
+## Laufender Aufwand oder Anlagegut?
+
+Bei länger nutzbaren Anschaffungen ist der Gegenstand entscheidend, nicht
+allein die Rechnungssumme. Prüfe bei einer Sammelrechnung den Einzelpreis
+und die selbständige Nutzbarkeit. Für abnutzbare bewegliche Anlagegüter
+sieht [§ 6 Abs. 2 EStG](https://www.gesetze-im-internet.de/estg/__6.html)
+unter weiteren Voraussetzungen den Sofortabzug bis 800 € je Wirtschaftsgut
+vor. Für die Grenze zählt der Einzelwert abzüglich enthaltener Umsatzsteuer.
+Das sagt noch nicht, ob die Steuer als Vorsteuer abziehbar ist und mit
+welchem Wert das Wirtschaftsgut anzusetzen ist. Für bestimmte
+Computerhardware und Software kommt nach dem [BMF-Schreiben zur Nutzungsdauer](https://esth.bundesfinanzministerium.de/esth/2022/C-Anhaenge/Anhang-01/V/anhang-1-V.html)
+eine einjährige Nutzungsdauer in Betracht; das ist nicht dasselbe wie die
+GWG-Regel. Ein Abo ist nicht allein wegen Anbieter oder Preis ein
+Anlagegut. Beim Abgang bleiben Verkaufserlös oder Entnahmewert von der
+noch zu berücksichtigenden AfA und dem Restbuchwert getrennt.
+[Anlagehinweis bearbeiten](../bedienung/steueruebertragung.md#moegliche-anlagegueter-pruefen) · [Anlagenabgang erfassen](../bedienung/steueruebertragung.md#anlagenabgang).
+
 <a id="zuordnen"></a>
 
 ## Teilzahlungen, Sammelzahlungen und Erstattungen
@@ -151,9 +170,9 @@ Die Schätzung ist eine Planungshilfe, kein Bescheid. Vergleiche erwartete Einko
 
 ## Bezugsjahr, ESt und Soli aus dem Bescheid ableiten
 
-Der Kontoauszug belegt den abgeflossenen Betrag; Bescheid und konkret bezeichnete Rate belegen Steuerart, Jahr und betroffene Personen. Enthält eine bestätigte Zahlung von 1.050 € laut Aufstellung 1.000 € ESt und 50 € Soli, mindern nur 1.000 € die voraussichtliche Einkommensteuer. Setze keine geschätzte Soli-Quote an. Eine Nachzahlung für ein Vorjahr und ein festgesetzter, aber noch nicht bezahlter Abschlag sind keine entrichteten Vorauszahlungen für das laufende Jahr. Bei ungeklärter Aufteilung nachfragen; eine Zahlung vom Gemeinschaftskonto nicht automatisch halbieren. Das [USt-Vorauszahlungssoll](umsatzsteuer.md#steuerzeitpunkt) ist eine andere Größe. [§ 36 EStG](https://www.gesetze-im-internet.de/estg/__36.html) · [§ 37 EStG](https://www.gesetze-im-internet.de/estg/__37.html).
+Der Zahlungsnachweis belegt den abgeflossenen Betrag; Bescheid und konkret bezeichnete Rate belegen Steuerart, Jahr und betroffene Personen. Enthält eine bestätigte Zahlung von 1.050 € laut Aufstellung 1.000 € ESt und 50 € Soli, mindern nur 1.000 € die voraussichtliche Einkommensteuer. Setze keine geschätzte Soli-Quote an. Eine Nachzahlung für ein Vorjahr und ein festgesetzter, aber noch nicht bezahlter Abschlag sind keine entrichteten Vorauszahlungen für das laufende Jahr. Bei ungeklärter Aufteilung nachfragen; eine Zahlung vom Gemeinschaftskonto nicht automatisch halbieren. Das [USt-Vorauszahlungssoll](umsatzsteuer.md#vorauszahlungssoll) ist eine andere Größe. [§ 36 EStG](https://www.gesetze-im-internet.de/estg/__36.html) · [§ 37 EStG](https://www.gesetze-im-internet.de/estg/__37.html).
 
-**Bedienung in FinanzDesk:** [Bestehende Zahlung dem Steuerblick zuordnen](../bedienung/steueruebertragung.md#vorauszahlungen).
+**Bedienung in FinanzDesk:** [Bestehende Zahlung unter Behördenzahlungen und Vorsorge zuordnen](../bedienung/steueruebertragung.md#vorauszahlungen).
 
 <a id="uebernahme"></a>
 

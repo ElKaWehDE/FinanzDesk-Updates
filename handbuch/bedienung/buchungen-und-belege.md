@@ -6,6 +6,30 @@ Beginne mit der Zahlung oder dem Originalbeleg. Prüfe zuerst, ob der Vorgang be
 
 ## Eine Zahlung einmal erfassen
 
+**Neue Buchung** und **Buchung bearbeiten** verwenden dieselbe Eingabemaske.
+Unter **Zuordnung und Aufteilung** wählst du einen Buchhaltungsbereich und,
+falls erforderlich, den betrieblichen Anteil. FinanzDesk leitet daraus die
+Verwendung und den privaten Rest ab. Sobald du mehrere Bereiche aufteilst,
+gelten die Anteile aus dieser Aufteilung. Unter **Personenrollen** kannst du
+im selben Schritt Rechnungsempfänger, zahlende oder empfangende Person und
+betroffene Person angeben. Diese Rollen ändern keine Quoten.
+
+<a id="offene-felder-in-der-buchungsmaske"></a>
+
+### Offene Felder prüfen
+
+Gelbe Felder weisen auf fehlende, widersprüchliche oder automatisch
+übernommene Daten hin. Über dem Feld zeigt der Mauszeiger den Grund.
+Mit dem Statusknopf neben der Abschnittsüberschrift öffnest du die Liste
+aller Gründe, auch wenn der Abschnitt eingeklappt ist. Dort kannst du zu
+einem Feld springen oder einen automatisch übernommenen Wert bestätigen.
+Unbestätigte Vorschläge bleiben beim Speichern zur Prüfung offen.
+
+**Zur Prüfung vormerken** ist für einen zusätzlichen manuellen Grund.
+Diese Vormerkung ist unabhängig von offenen Feldern und von der Buchungsnotiz.
+Bei einem festen USt-Typ folgt der Satz dem gewählten Typ. Ein abweichender
+Altwert bleibt sichtbar, bis du die Korrektur ausdrücklich übernimmst.
+
 Das **Buchungsjournal** zeigt die erfassten Vorgänge, nicht jeden Kontoauszug
 und nicht jeden Rechnungsentwurf. Suche zuerst nach Datum, Name oder
 Belegnummer. Existiert die Buchung bereits, ergänze dort den Nachweis oder
@@ -56,9 +80,15 @@ Einnahmen verfügbar. Bestehende Detailaufteilungen werden beim Öffnen
 nicht umgestellt. Bei 80 % insgesamt und einer betrieblichen Verteilung von
 60/40 gibst du in der Detailaufteilung **48 % A, 32 % B und 20 % privat** ein:
 Die Eingabe bezieht sich auf den ganzen Vorgang. Beleg und Kontoumsatz
-werden nicht vervielfacht. Wenn eine bestehende Zahlungs- oder geprüfte
-Steuerzuordnung bei der Änderung nicht sicher übernommen werden kann,
-stoppt FinanzDesk den Vorgang mit einem Hinweis.
+werden nicht vervielfacht. Eine Abweichung im Bankabgleich ist ein
+Prüfhinweis und überschreibt die Buchungszahlung nicht. Eine bestätigte
+Steuerzuordnung, die durch die neue Aufteilung fachlich nicht mehr
+unverändert gelten kann, muss dagegen separat geprüft werden.
+
+Bei einer älteren Buchung kann **Historische Aufteilung als Nachweis
+übernehmen** erscheinen. Vergleiche die damaligen Anteile mit Originalbeleg
+und gezahltem Gesamtbetrag. Der alte Stand dient als Nachweis, nicht als
+weitere Buchung oder als neue Steuerfreigabe.
 
 **Steuerliche Einordnung:** [Betriebliche Quote, Kostenzurechnung und Vorsteuer unterscheiden](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#gemischte-geteilte-ausgaben).
 
@@ -159,7 +189,49 @@ Die optionale Notiz steht unter der Beschreibung. Notiere etwa „Telefon: beruf
 
 Übernimm Belegdatum und ursprüngliche Währung aus dem Dokument. Erfasse das Zahlungsdatum anhand des Zahlungsnachweises. Das Leistungsdatum oder den Leistungszeitraum prüfst du auf dem Beleg: Bei eigenen Rechnungen gibst du ihn im [Rechnungsentwurf](rechnungen.md#entwurf) an; bei bestehenden Buchungen kannst du ihn in der [USt-Periodenprüfung](umsatzsteuer.md#steuerzeitpunkt) als Teil des Nachweises festhalten. Bei einer Rechnung über 400 USD und einem Bankeingang von 362 € bewahrst du beide Beträge in ihrer jeweiligen Währung. Ein angezeigter Referenzkurs ist eine Vergleichsgröße; ändere den belegten Bankbetrag nicht. Bei mehreren Rechnungen hinter einer Auszahlung zuerst die Anteile abgleichen.
 
+Bei einer bezahlten oder teilbezahlten betrieblichen oder steuerlich
+relevanten Buchung brauchst du das tatsächliche Zahlungsdatum. Eine noch
+unbezahlte Rechnung bekommt kein fiktives Datum. Rein private, steuerlich
+irrelevante Buchungen dürfen auch nach der Zahlung undatiert bleiben.
+Bei Raten öffnest du die Buchung und wählst **Zahlungen einzeln erfassen
+oder korrigieren**. Erfasse jede Zahlung in einer eigenen Zeile und gib
+den Zahlungsnachweis an. Der [Bankabgleich](bankabgleich.md#zuordnen) kann
+Angaben übernehmen, ist aber keine Voraussetzung für diese Auswertungen.
+
 **Steuerliche Einordnung:** [Welches Datum und welcher Betrag zählen?](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#datum-und-waehrung).
+
+<a id="fremdwaehrungsabgleich"></a>
+
+### EUR-Zahlbetrag und EZB-Vergleich
+
+Übernimm den tatsächlich gezahlten oder erhaltenen Bruttobetrag aus dem
+Zahlungsnachweis. FinanzDesk vergleicht bei bezahlten Fremdwährungsbuchungen
+diesen EUR-Wert mit dem aus der Belegwährung umgerechneten Referenzwert.
+Es gilt der EZB-Kurs zum Zahlungsdatum oder, wenn an diesem Tag
+kein Kurs veröffentlicht wurde, der letzte zuvor verfügbare. Gibt es
+kein Zahlungsdatum, verwendet FinanzDesk nicht ersatzweise das Belegdatum.
+Bei mehr als 4 % Abweichung erscheint ein Hinweis am EUR-Bruttobetrag.
+Die Abweichung kann man nach Vergleich mit Zahlung und Beleg bestätigen;
+der Buchungsbetrag bleibt unverändert. Eine Differenz allein belegt
+keine Gebühr und kein Programmfehler. Der Vergleich ist nicht das Verfahren
+zur [steuerlichen Umrechnung](../steuerliche-einordnung/umsatzsteuer.md#fremdwaehrung).
+
+<a id="erstattung-einer-ausgabe-zuordnen"></a>
+
+## Erstattung einer Ausgabe zuordnen
+
+Öffne den bereits als Buchung erfassten EUR-Geldeingang. Wähle **Erstattung
+einer Ausgabe zuordnen …**, suche die ursprüngliche Ausgabenbuchung und gib
+den erstatteten Teilbetrag ein. Bei mehreren Ausgaben kannst du weitere
+Zuordnungen ergänzen. Das Dashboard zählt die Zahlung einmal und mindert
+die zugeordneten Kosten. Ein nicht zugeordneter Rest bleibt als Erstattung
+sichtbar, senkt aber keine bestimmten Ausgaben.
+
+Ein Bankimport ist nicht erforderlich. Wenn sich der gespeicherte
+Zahlungsbetrag, das Datum oder der Belegbetrag einer zugeordneten Ausgabe
+nachträglich ändert, zeigt FinanzDesk einen Hinweis. Die Buchungen bleiben
+erhalten. Steuerbeträge und Steuerperioden ändern sich durch die Zuordnung
+nicht automatisch. [Steuerliche Einordnung](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#zuordnen).
 
 <a id="belege"></a>
 

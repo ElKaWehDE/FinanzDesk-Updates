@@ -220,6 +220,35 @@ Eine **vereinnahmte Anzahlung** für eine hinreichend bestimmte Leistung löst a
 
 **Bedienung in FinanzDesk:** [Ausgangsrechnungen über den Jahreswechsel prüfen](../bedienung/steueruebertragung.md#jahreswechsel-ausgangsrechnungen).
 
+<a id="berichtigung"></a>
+
+## Berichtigung einer Rechnung oder ihres Entgelts
+
+Unterscheide einen Formfehler vom tatsächlich geänderten Entgelt.
+Ein falscher Rechnungstext ändert für sich genommen keine Zahlung.
+Bei einer Änderung der umsatzsteuerlichen Bemessungsgrundlage prüfst
+du die Berichtigung auf beiden betroffenen Seiten und in der
+maßgeblichen Periode. Maßgeblich ist grundsätzlich die Periode, in der
+die Änderung eingetreten ist, nicht pauschal der Monat der
+ursprünglichen Rechnung. Bei unzutreffendem Steuerausweis oder
+Rückabwicklung gelten die jeweiligen Sonderregeln.
+
+[§ 17 UStG: Änderung der Bemessungsgrundlage](https://www.gesetze-im-internet.de/ustg_1980/__17.html) · [§ 14c UStG: unrichtiger oder unberechtigter Steuerausweis](https://www.gesetze-im-internet.de/ustg_1980/__14c.html) · [Bedienung: Korrektur und Storno](../bedienung/rechnungen.md#rechnung-nach-ausgabe).
+
+<a id="vorauszahlungssoll"></a>
+
+## Vorauszahlungssoll ist nicht die Summe der Abbuchungen
+
+Für den USt-Jahresabgleich zählt der Betrag aus den Voranmeldungen
+oder Festsetzungen. Ob er an das Finanzamt bezahlt, erstattet oder
+verrechnet wurde, ist eine zweite Frage. Beispiel: 1.200 € Jahressteuer
+und 1.000 € Vorauszahlungssoll ergeben 200 € verbleibende Jahressteuer
+im Abgleich. Wenn erst 800 € der Vorauszahlungen bezahlt wurden, darfst
+du deshalb nicht 800 € als Vorauszahlungssoll eintragen; offene
+Vorauszahlungen sind getrennt nachzuhalten.
+
+[§ 18 Abs. 3 und 4 UStG: Jahreserklärung und Unterschiedsbetrag](https://www.gesetze-im-internet.de/ustg_1980/__18.html) · [Bedienung: Jahresabgleich](../bedienung/umsatzsteuer.md#jahresabgleich).
+
 <a id="fremdwaehrung"></a>
 
 ## Fremdwährung für die Umsatzsteuer umrechnen

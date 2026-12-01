@@ -4,6 +4,58 @@ Hier stehen die veröffentlichten Änderungen und Funktionsstände von FinanzDes
 Lokale Testversionen und Änderungen an der Dokumentation verändern den
 signierten Updatekanal nicht.
 
+## 0.68.1
+
+- Die Kontexthilfe deckt zusätzliche Ansichten und steuerlich relevante
+  Felder ab. Bedienung und steuerliche Einordnung sind getrennt verlinkt.
+- Das Handbuch erläutert unter anderem Wiederherstellung, Dokumentenerkennung,
+  Bankimport, Fremdwährungsabgleich, Rechnungskorrekturen und USt-Jahresabgleich.
+- Ältere Handbuchlinks bleiben erhalten. Die folgende Übersicht dokumentiert
+  die in diesem Update enthaltenen Entwicklungsstände seit 0.65.1.
+
+## 0.68.0 (Entwicklungsstand)
+
+- Neue und bestehende Buchungen teilen dieselbe Maske für Bereich, Nutzung,
+  Aufteilung und Personenrollen. Der private Anteil wird abgeleitet.
+- Fehlende, widersprüchliche und vorgeschlagene Angaben erscheinen direkt
+  am Feld. Abschnittsstatus öffnen eine Liste der Gründe; eine manuelle
+  Vormerkung bleibt davon getrennt.
+- Der EZB-Vergleich verwendet das Zahlungsdatum, ohne den Buchungsbetrag zu
+  ändern. Ein fester USt-Typ gibt seinen Satz vor.
+- Der Dialog für ungespeicherte Änderungen bleibt auch bei schmalen Fenstern lesbar.
+- Schema 29 ergänzt Prüfhinweise und manuelle Vormerkungen, ohne bestehende
+  Buchungen umzuschreiben.
+
+## 0.67.0 (Entwicklungsstand)
+
+- Bankabweichungen liefern bei gemeinsamen Vorauszahlungen, Erstattungen und
+  der Buchungsaufteilung Hinweise; sie ändern keine gespeicherte Zahlung.
+- Erstattungen können ohne Bankimport mit ursprünglichen Ausgaben verbunden
+  werden. Der Geldfluss zählt die Zahlung einmal.
+- Mögliche Behörden- und Versicherungsfälle sowie Anlagegüter werden zur
+  Prüfung vorgeschlagen, nicht automatisch fachlich zugeordnet.
+- Die Rechnungsvorschau ist freiwillig; Pflichtangaben und E-Rechnungen
+  werden weiterhin vor dem Versand geprüft. Excel wird im Hintergrund aktualisiert.
+- Schema 28 ergänzt Erstattungszuordnungen. Alle Rechner mit gemeinsam
+  bearbeiteten Projekten müssen für die weitere Bearbeitung aktualisiert sein.
+
+## 0.66.0 (Entwicklungsstand)
+
+- Einzeln erfasste Zahlungen bleiben mit ihren tatsächlichen Daten und Beträgen
+  an der Buchung. EÜR, Steuerübertragung und Geldfluss brauchen keinen
+  Bankimport; der Bankabgleich bleibt eine optionale Erfassungs- und Prüfhilfe.
+- Bezahlte oder teilbezahlte betriebliche und steuerlich relevante Buchungen
+  brauchen ein Zahlungsdatum. Unbezahlte Belege bekommen kein Ersatzdatum.
+- Das additive Schema 27 übernimmt bisherige Zahlungsdetails in die Buchung,
+  ohne Originalbeträge oder Bestätigungen neu zu schreiben.
+
+## 0.65.2 (Entwicklungsstand)
+
+- Ein gemeinsamer Ladebalken zeigt Wartezeiten bei Navigation, Formularen
+  und Serveraktionen an. Projektöffnung, Rechnungsspeicherung und
+  Rechnungsvorschau benennen den laufenden Vorgang. Kurze lokale Aktionen
+  blitzen nicht auf; die Vorschau meldet sich erst nach Laden des PDFs fertig.
+
 ## 0.65.1
 
 Dieses Update enthält auch die zuvor nur lokal geprüften Änderungen aus

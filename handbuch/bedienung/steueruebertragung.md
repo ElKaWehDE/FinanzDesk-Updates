@@ -8,7 +8,15 @@ FinanzDesk bereitet Daten vor. Es reicht keine Erklärung ein. Vergewissere dich
 
 Öffne den **Steuerblick** und prüfe Jahr, Veranlagungsart und erfasste Vorauszahlungen. **Aktueller Stand** rechnet mit den vorhandenen Daten. Die **Hochrechnung** schätzt das Jahresergebnis aus dem bisherigen Verlauf; bereits gezahlte Vorauszahlungen werden nicht hochgerechnet.
 
-Für die ESt-Schätzung zählt bei verknüpften Bankgutschriften der **Buchungstag der Gutschrift**, nicht eine abweichende Wertstellung. Eine geprüfte Zuordnung nach der **Zehntagesregel** kann den Eingang dem anderen Steuerjahr zuordnen, sobald er tatsächlich eingegangen ist. Bei Plattformabrechnungen zählen die geprüften Einnahmen und Gebühren zu ihren jeweiligen Erfassungsdaten, nicht zusätzlich die Auszahlung auf das Bankkonto. Ungeprüfte Plattformabrechnungen werden nicht als Gewinn geschätzt. Die Geldflussanzeige in der Übersicht wird dadurch nicht verändert.
+Für die ESt-Schätzung zählen die an der Buchung erfassten Zahlungen. Eine
+aus einem Auszug übernommene Gutschrift kann den Buchungstag statt einer
+abweichenden Wertstellung belegen. Ein laufender Bankabgleich ist dafür
+nicht erforderlich. Eine geprüfte Zuordnung nach der **Zehntagesregel**
+kann den Eingang dem anderen Steuerjahr zuordnen, sobald er tatsächlich
+eingegangen ist. Bei Plattformabrechnungen zählen die geprüften Einnahmen
+und Gebühren zu ihren jeweiligen Erfassungsdaten, nicht zusätzlich die
+Auszahlung auf das Bankkonto. Ungeprüfte Plattformabrechnungen werden
+nicht als Gewinn geschätzt. Das ändert die Geldflussanzeige nicht.
 
 In der **USt-Schätzung** werden taggenau bekannte Leistungen und Zahlungseingänge erst ab dem betreffenden Tag berücksichtigt, auch wenn ihre Monatsposition bereits bestätigt wurde. Ist nur der Leistungsmonat bekannt, bleibt die Anzeige monatlich geschätzt. Das ändert keine bestätigte Steuerperiode und ist keine Aussage darüber, wann die Umsatzsteuer rechtlich entsteht oder zu zahlen ist.
 
@@ -16,11 +24,24 @@ Beispiel: Bei 3.100 € geschätzter Einkommensteuer und 1.800 € zugeordneten 
 
 **Steuerliche Einordnung:** [Was sagt der geschätzte Rest aus?](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#steuerblick).
 
+<a id="moegliche-anlagegueter-pruefen"></a>
+
+## Mögliche Anlagegüter prüfen
+
+In der EÜR-Aufbereitung zeigt **Mögliche Anlagegüter** Hinweise, zum Beispiel
+auf gekaufte Hardware oder Büromöbel. Ein Hinweis allein ändert keine
+Steuerposition. Wähle **Als Anlagegut einordnen …** erst nach Prüfung des
+Gegenstands. Die Anlagedaten und die gewählte Behandlung bleiben anschließend
+zur Prüfung offen. Eine schon bestätigte oder übertragene Steuerposition
+wird nicht durch den Hinweis ersetzt. [Steuerliche Einordnung](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#anlagegut).
+
 <a id="vorauszahlungen"></a>
 
 ## Eine gebuchte Vorauszahlung fachlich zuordnen
 
 1. Öffne **Steuerzahlungen fachlich prüfen → Behördenzahlungen und Vorsorge**. Wähle die bestehende Zahlung; erzeuge keine zweite Buchung.
+   Die automatische Erkennung ist ein Hinweis. Maßgeblich sind Bescheid
+   und gespeicherter Zahlungssachverhalt, nicht ein abweichender Kontoumsatz.
 2. Vergleiche Zahlungsart, Bezugsjahr, Personen und Nachweis mit der betreffenden Festsetzung. Betrifft der Vorgang zwei Personen, wähle beide in derselben Prüfung.
 3. Trage unter **Einkommensteuer-Vorauszahlung: Beträge für den Steuerblick** ESt und gegebenenfalls Soli getrennt ein. Zusammen müssen sie dem bestätigten Zahlbetrag entsprechen. Ohne Soli bleibt das zweite Feld leer. Bei einer Nachzahlung bleiben beide Felder leer.
 4. Kontrolliere den Steuerblick. Eine bestätigte fachliche Aufteilung hat Vorrang vor **Zuordnung für die Schätzung** derselben Zahlung und wird nur einmal berücksichtigt. Der Soli steht getrennt unter der Tabelle. Eine gemeinsame Vorauszahlung wird nicht auf zwei Einzelveranlagungen verteilt.
@@ -28,6 +49,19 @@ Beispiel: Bei 3.100 € geschätzter Einkommensteuer und 1.800 € zugeordneten 
 Bei der Prüfung einer regelmäßig wiederkehrenden Behördenzahlung am Jahreswechsel kannst du im dafür vorgesehenen Abschnitt die **Belegte Fälligkeit** festhalten. Übernimm den tatsächlichen Fälligkeitstag aus dem Nachweis, gegebenenfalls mit Fristverlängerung. Gemeint ist weder das Datum der Bankbewegung noch das Zahlungsziel einer beliebigen Rechnung.
 
 **Steuerliche Einordnung:** [Vorauszahlung, Nachzahlung und Steuerjahr unterscheiden](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#vorauszahlungen) · [Wann Zahlung und Fälligkeit in den Zehn-Tages-Zeitraum fallen müssen](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#datum-und-waehrung).
+
+<a id="schaetzung-vorauszahlungen"></a>
+
+### Vorläufige Zuordnung nur für die Schätzung
+
+Bei noch nicht abschließend zugeordneten Zahlungen kannst du im
+Steuerblick den Hinweis der offenen Steuerzahlungen öffnen und eine
+**Zuordnung für die Schätzung** speichern. Verwende sie nur, wenn der
+Zahlungssachverhalt plausibel ist. Sie ändert weder die Buchung noch die
+fachliche Zuordnung. Sobald du dieselbe Zahlung unter **Behördenzahlungen
+und Vorsorge** bestätigt hast, setzt FinanzDesk dort die fachliche
+Einordnung an, statt beide Angaben zu addieren. Siehe
+[ESt und Soli fachlich zuordnen](#vorauszahlungen).
 
 <a id="uebernahme"></a>
 
@@ -53,6 +87,18 @@ Gleiche im Zielprogramm bereits übernommene oder vorausgefüllte Beträge ab. �
 
 **Steuerliche Einordnung:** [Welche Erklärung oder Anlage braucht welchen Wert?](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#uebernahme).
 
+<a id="abgabe-und-bescheid"></a>
+
+### Eine externe Abgabe oder einen Bescheid dokumentieren
+
+Für Einkommensteuer und EÜR kannst du bei der manuellen Übergabe die
+tatsächliche Abgabe unter **Abgabe und Bescheid dokumentieren** festhalten.
+Wähle Kanal, Vorgang und Datum laut Unterlage und notiere Protokoll oder
+Fundstelle. Dokumentiere den Bescheid nach der Abgabe. FinanzDesk
+hält einen Stand der Vorlage zum Vorgang fest, übermittelt aber nichts.
+Abweichungen zwischen Vorlage, Protokoll und Bescheid sind gesondert
+zu prüfen; ein gespeicherter Vermerk korrigiert die Abgabe nicht.
+
 <a id="gewinnermittlung"></a>
 
 ## Betriebsauswertung und Anlage EÜR abgleichen
@@ -60,6 +106,18 @@ Gleiche im Zielprogramm bereits übernommene oder vorausgefüllte Beträge ab. �
 Wähle den betreffenden Buchhaltungsbereich und das Jahr. Prüfe private Anteile, offene Ausgaben und Abschreibungen, bevor du den Gewinn übernimmst. Bei einem länger genutzten Gerät erfasst du die Zahlung einmal und vergleichst den Ansatz für das jeweilige Jahr mit den Unterlagen zum Anlagegut. Ein nach Zahlungen gefiltertes Journal ist keine Bilanz.
 
 **Steuerliche Einordnung:** [Gewinnermittlung, Sofortabzug und Abschreibung](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#gewinnermittlung).
+
+<a id="anlagenabgang"></a>
+
+### Verkauf, Entnahme oder anderen Anlagenabgang prüfen
+
+Öffne in der EÜR-Vorbereitung den **Anlagenabgang** für das bestehende
+Anlagegut. Halte Abgangsdatum, Grund, geprüfte AfA im Abgangsjahr und
+Restbuchwert mit der Fundstelle fest. Verknüpfe beim Verkauf die
+vorhandene EÜR-Erlösposition. Bei einer Entnahme legst du den belegten
+Entnahmewert fest, statt eine nicht erfolgte Kontozahlung zu erfassen.
+Ohne nachvollziehbare Wertermittlung lass die steuerliche Position offen.
+[Anlagegut, Sofortabzug und Abgang steuerlich einordnen](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#anlagegut).
 
 <a id="veranlagung"></a>
 

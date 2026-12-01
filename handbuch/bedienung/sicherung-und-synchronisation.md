@@ -44,7 +44,15 @@ Teil des Komplettbackups und muss gegebenenfalls getrennt gesichert werden.
 Ein Projektbackup ist zudem kein Ersatz für das Aufbewahren der
 Originalbelege im jeweils erforderlichen Format.
 
+<a id="wiederherstellung"></a>
+
 ## Wiederherstellung testen
+
+Über **Projekte → Projekt aus Komplettbackup rekonstruieren** wählst du
+zuerst das Sicherungsverzeichnis und den Stand. Die Prüfung zeigt an, ob
+das Backup vollständig ist. Erst das anschließende Wiederherstellen
+schreibt ein neues Projekt. Die separate Rücksicherung eines
+Datenbankstands rekonstruiert dagegen keine fehlenden Belegdateien.
 
 1. Wähle einen vorhandenen Stand aus und lass ihn vor der Wiederherstellung prüfen.
 2. Stelle in einen separaten Ordner wieder her. Öffne dabei nicht versehentlich
@@ -61,6 +69,8 @@ Datenbank gilt nicht für den wiederhergestellten Stand.
 Nutze den Testordner nicht gleichzeitig als weiteres produktives Projekt.
 Bei einem echten Ausfall vergleiche die letzte intakte Sicherung mit dem
 verbliebenen Stand, bevor du einen produktiven Ordner ersetzt.
+
+<a id="geraete"></a>
 
 ## Mit mehreren Rechnern arbeiten
 
@@ -85,6 +95,20 @@ du eine Fassung auswählst. Die Konfliktlösung entscheidet darüber,
 welcher Datenstand weiterverwendet wird. Sie ersetzt weder eine
 Belegprüfung noch die Entscheidung über die steuerliche Zuordnung.
 
+<a id="excel-ausgabe"></a>
+
+## Excel-Ausgabe im Hintergrund
+
+Die Arbeitsmappe ist eine Kopie zur Auswertung. FinanzDesk speichert in der
+Projektdatenbank und aktualisiert Excel unabhängig davon im Hintergrund.
+Der Status steht in den Projekteinstellungen unter **Excel-Datei**.
+Änderungen in Excel fließen nicht zurück. Ist die Datei noch in Excel
+geöffnet, bleibt der letzte Stand erhalten und FinanzDesk legt eine
+`.pending.xlsx`-Datei an. Schließe Excel und wähle anschließend
+**Excel jetzt aktualisieren**.
+
+<a id="diagnose"></a>
+
 ## Technische Diagnose und Datenbankwechsel
 
 **Integrität jetzt prüfen** kontrolliert die Datenbank, Verknüpfungen,
@@ -99,6 +123,17 @@ zeitlich getrennt von Änderungen an Buchungen. Wenn eine andere
 Installation das Projektschema nicht öffnen kann, aktualisiere das
 Programm auf diesem Rechner. Bei einem Fehler die vorhandenen Daten
 und Sicherungen unangetastet lassen und den Prüfbericht prüfen.
+
+<a id="projekt-loeschen"></a>
+
+## Ein Projekt endgültig löschen
+
+**Projekt endgültig löschen** entfernt den gewählten Projektordner und
+seine Inhalte. Prüfe den Zielpfad und teste vor diesem Schritt eine
+[unabhängige Komplettsicherung](#wiederherstellung). Ist der Ordner mit
+anderen Geräten synchronisiert, kann die Löschung auch dort ankommen.
+Möchtest du nur ein anderes Projekt verwenden, kehre zur Projektliste
+zurück und öffne das andere Projekt.
 
 ## FinanzDesk deinstallieren
 

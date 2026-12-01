@@ -1,5 +1,7 @@
 # Bedienung · Bankabgleich
 
+<a id="kontoauszug"></a>
+
 ## Einen Kontoauszug einlesen
 
 Importiere die Datei beim richtigen Konto und prüfe Vorschau, Zeitraum und
@@ -30,6 +32,12 @@ Zahlungsnachweis dient.
 
 ## Eine oder mehrere Zahlungen zuordnen
 
+Der Bankabgleich ist freiwillig: Er hilft, fehlende oder doppelte Buchungen
+zu erkennen und Zahlungsdaten zu übernehmen. Berichte und Steuerübergabe
+verwenden die erfassten Zahlungsdaten der Buchung; dafür ist kein
+Kontoauszug-Import erforderlich. Zahlungen kannst du auch [direkt an der
+Buchung erfassen](buchungen-und-belege.md#datum-und-waehrung).
+
 Wenn ein Bankumsatz mehrere Rechnungen bezahlt, öffne **Sammelzahlung
 zuordnen**. Suche die vorhandenen Rechnungen oder Buchungen, wähle sie aus
 und verteile den EUR-Zahlbetrag. Beispiel: Eine Gutschrift über 350 € deckt
@@ -54,11 +62,45 @@ Bei Teilzahlungen verknüpfst du die tatsächlichen Eingänge nacheinander; bis 
 
 <a id="umbuchungen"></a>
 
-## Eigenüberträge und Bargeld nachvollziehen
+### Wenn der Auszug von der Buchung abweicht
+
+Der Bankabgleich ist freiwillig. Ein abweichender Kontoumsatz kann einen
+Prüfhinweis auslösen. Er ersetzt weder die erfasste Zahlung einer
+Vorauszahlung noch Datum oder Betrag bei der Änderung einer Aufteilung.
+Eine bereits bestätigte Erstattung bleibt mit dem gespeicherten Datum und
+Betrag sichtbar. Du kannst einen sicher belegten Geldeingang auch
+[direkt mit seinen Ausgaben verknüpfen](buchungen-und-belege.md#erstattung-einer-ausgabe-zuordnen).
+
+<a id="geldbewegungen"></a>
+
+## Eigenüberträge, Bargeld und Gutschriften prüfen
+
+Unter **Geldbewegungen und Erstattungen prüfen** wählst du die Art des
+Vorgangs und, wenn vorhanden, die beteiligten Kontoumsätze. Für eine
+unbare Gutschrift gibst du Datum und Betrag laut Nachweis an, nicht das
+Datum oder den Betrag eines ähnlichen Umsatzes. Verteile nur den
+nachvollziehbar erstatteten Teil auf die zugehörigen Kosten. Trage eine
+Gebühr nur ein, wenn sie separat belegt ist. Vor der Bestätigung zeigt
+die Vorschau, was zugeordnet wird. Im Verlauf kann eine zu prüfende
+Zuordnung begründet wieder geöffnet werden; der Auszug bleibt erhalten.
 
 Verfolge die Bewegung zwischen den eigenen Konten, etwa vom Bankkonto auf ein eigenes Zahlungsdienstkonto. Eine Abhebung und ein späterer Barkauf sind ebenfalls verschiedene Vorgänge. Verknüpfe für den Kauf den Kassenbeleg; leite aus der Abhebung keine einzelnen Kosten ab.
 
 **Steuerliche Einordnung:** [Eigenüberträge und Plattformabrechnungen einordnen](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#umbuchungen).
+
+<a id="sammelerfassung"></a>
+
+## Sichere Bankumsätze gesammelt erfassen
+
+In der **Geprüften Sammelerfassung** bearbeitest du belegte neue
+EUR-Vorgänge aus dem Auszug. Sieh dir Zuordnung, Richtung und Betrag
+je Zeile an und wähle nur die sicheren Fälle. Prüfe insbesondere, ob
+bereits eine Buchung existiert. Mit **Beleg fehlt** merkst du den
+Klärungsbedarf vor, ohne dafür eine neue Buchung anzulegen. Wiederkehrende
+Beträge, Zahlungspartner oder ein privates Konto reichen allein nicht
+für die Einordnung.
+
+[Steuerliche Einordnung einer Buchung](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#buchungen-einordnen).
 
 <a id="plattformauszahlungen"></a>
 

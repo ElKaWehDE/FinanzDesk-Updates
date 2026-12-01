@@ -49,4 +49,30 @@ Anschaffungswert noch den für die Erklärung maßgeblichen Gewinn.
 
 **Steuerliche Einordnung:** [Erlös, Gutschrift und steuerlichen Gewinn unterscheiden](../steuerliche-einordnung/private-steuerthemen.md#vermoegensanlagen).
 
+<a id="familienangaben-pruefen"></a>
+
+## Kinder, Vorsorge und Kosten für die Erklärung abgleichen
+
+Öffne in der **Steuerübertragung** bei der Einkommensteuer **Kinder und
+ansetzbare Kosten prüfen**. Prüfe Kind und Zeitraum, ordne Jahresnachweis
+und bereits geprüfte Einzelpositionen zu und vergleiche die Beträge mit
+dem Zielformular. Bei Betreuung ist beispielsweise nur der belegte
+Betreuungsanteil vom Essensgeld zu trennen. Erfasse ihn nicht erneut,
+wenn er bereits im nachgewiesenen Jahresbetrag steckt.
+
+[Steuerliche Einordnung für Kinder, Betreuung und Leistungen](../steuerliche-einordnung/private-steuerthemen.md#familie) · [Privater Jahresabgleich](#jahresnachweise).
+
+<a id="schenkungen-pruefen"></a>
+
+## Schenkung separat prüfen
+
+Öffne am betroffenen Vorgang die **Schenkungsanzeige prüfen**. Halte
+beteiligte Personen, Verhältnis, Datum, Nachweis und gegebenenfalls
+frühere Zuwendungen fest. Dieser Schritt prüft den Sachverhalt; er
+versendet weder eine Anzeige noch eine Erklärung und ändert den
+Zahlbetrag nicht. Ändert sich der Sachverhalt, prüfe die Grundlage
+erneut.
+
+[Steuerliche Einordnung und mögliche Anzeigepflicht](../steuerliche-einordnung/private-steuerthemen.md#schenkungen).
+
 [Zum Handbuch](../README.md) · [Zum Changelog](../../CHANGELOG.md)

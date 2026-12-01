@@ -61,6 +61,8 @@ tatsächlich unterstützte Felder vorbereiten soll. Prüfe vorgeschlagene
 ist keine eigenständige steuerliche Prüfung. Schließe die Freigabe
 nach Gebrauch, insbesondere auf einem gemeinsam genutzten Rechner.
 
+<a id="dokumentenerkennung"></a>
+
 ### Lokale Dokumentenerkennung
 
 Die optionale KI für Belege ist unabhängig von der Assistenz-Schnittstelle.

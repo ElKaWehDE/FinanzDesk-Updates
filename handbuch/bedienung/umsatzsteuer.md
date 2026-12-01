@@ -82,6 +82,25 @@ Ein späterer Storno- oder Korrekturbeleg entfernt eine bereits bestätigte posi
 
 **Steuerliche Einordnung:** [Ist für die Umsatzsteuer Leistung oder Zahlung maßgeblich?](../steuerliche-einordnung/umsatzsteuer.md#steuerzeitpunkt).
 
+<a id="jahresabgleich"></a>
+
+## Jahressteuer, Vorauszahlungssoll und Ausgleich abgleichen
+
+Öffne in der USt-Jahresansicht den **Jahresabgleich**. Wähle als
+Grundlage entweder die Summe aus geprüften Positionen oder den belegten
+Jahresbetrag aus der Erklärung beziehungsweise der Festsetzung. Erfasse
+das Vorauszahlungssoll aus den Voranmeldungen oder als belegte Summe.
+Bei einer geänderten Jahresfestsetzung dokumentiere den bisherigen
+festgesetzten Betrag gesondert.
+
+Ordne tatsächlich geleistete Zahlungen oder empfangene Erstattungen
+erst im Bereich für den Ausgleich zu. Eine Verrechnung ohne Kontoumsatz
+dokumentierst du als solche. Positive Beträge bedeuten in diesem
+Abgleich eine Zahlung ans Finanzamt, negative eine Erstattung oder ein
+Guthaben. Die Zuordnung ersetzt keine Zahlung und ändert nicht ihr EÜR-Jahr.
+
+[Steuerliche Einordnung: Vorauszahlungssoll und Geldfluss](../steuerliche-einordnung/umsatzsteuer.md#vorauszahlungssoll).
+
 <a id="fremdwaehrung"></a>
 
 ## Den steuerlichen Wechselkurs belegen

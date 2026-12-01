@@ -8,7 +8,23 @@ Ein Entwurf, eine ausgestellte Rechnung und ein Zahlungseingang sind in FinanzDe
 
 1. Öffne **Rechnungen → Neue Rechnung erstellen** und wähle den ausstellenden Bereich. Übernimm Empfänger, Anschrift und vereinbarte Leistung aus dem Auftrag.
 2. Ergänze Positionen, Währung, Rechnungsdatum, Leistungszeitpunkt und Zahlungsziel. Setze den USt-Fall erst fest, wenn er geklärt ist.
-3. Kontrolliere Rechnungsnummer, Anschriften, Summen und Hinweise in der Vorschau. Die Vorschau versendet nichts. Ordne den Bankumsatz erst zu, wenn die Zahlung tatsächlich eingeht.
+3. Kontrolliere Rechnungsnummer, Anschriften, Summen und Hinweise. Du kannst dazu die Vorschau öffnen; sie ist freiwillig und versendet nichts. FinanzDesk prüft die Pflichtangaben und bei einer E-Rechnung auch die strukturierte Versanddatei, selbst wenn du die Vorschau nicht öffnest. Die Zahlung erfasst du erst beim tatsächlichen Eingang, mit oder ohne Bankabgleich.
+
+<a id="vorschau"></a>
+
+### Vorschau und Versanddatei unterscheiden
+
+Öffne die Vorschau aus dem Entwurf oder der Rechnungsansicht. Sie ist
+freiwillig. Platzhalter in der Vorschau sind keine versandfähigen
+Rechnungsangaben. Vergleiche Leistungsangaben, alle Seiten und Anlagen.
+**Weiter bearbeiten** führt zurück in den Entwurf; eine Ausgabe erfolgt
+erst über den entsprechenden Versand- oder Bereitstellungsschritt.
+
+Wenn das Speichern oder die Vorschau länger dauert, benennt FinanzDesk den
+laufenden Vorgang. Der grüne Ladebalken für die Vorschau bleibt über den
+Seitenwechsel hinaus sichtbar, bis der eingebettete PDF-Bereich geladen ist.
+Wurde ein Speichervorgang unterbrochen, prüfe zuerst, ob der Entwurf bereits
+gespeichert wurde, statt ihn sofort erneut anzulegen.
 
 Das Feld **Fällig am** enthält das konkrete Zahlungsziel. Beim Anlegen
 schlägt FinanzDesk ein Datum anhand des Rechnungsdatums und des
@@ -46,6 +62,8 @@ Bei einer Stornorechnung kehrt FinanzDesk die Beträge der Originalrechnung
 einschließlich etwaiger Nachlässe um. Bei Leistungszeiträumen darf das
 Enddatum nicht vor dem Beginn liegen. Ein einzelnes Datum genügt für eine
 einmalige Leistung.
+
+<a id="e-rechnungspruefung"></a>
 
 ### Strukturierte Rechnungen lokal prüfen
 
@@ -88,7 +106,11 @@ Empfänger und Anhang im Entwurf. Allein das Speichern der Einstellung
 versendet keine Nachricht, und das Absenderkonto ändert nicht die
 Ausstellerangaben auf der Rechnung.
 
-Ist eine ausgestellte Rechnung zu korrigieren, verwende den Korrektur- oder Stornoablauf mit Bezug zum Original. Beispiel: Zu ursprünglich 300 € kommen 50 € hinzu. Bewahre die zusammengehörigen Dokumente auf und ordne die weitere Zahlung über 50 € zu, sobald sie belegt ist. Erfasse nicht zusätzlich einen zweiten vollständigen Erlös über 350 €.
+<a id="rechnung-nach-ausgabe"></a>
+
+### Ausgestellte Rechnung korrigieren oder stornieren
+
+Ist eine ausgestellte Rechnung zu korrigieren, verwende den Korrektur- oder Stornoablauf mit Bezug zum Original. Beispiel: Zu ursprünglich 300 € kommen 50 € hinzu. Bewahre die zusammengehörigen Dokumente auf und ordne die weitere Zahlung über 50 € zu, sobald sie belegt ist. Erfasse nicht zusätzlich einen zweiten vollständigen Erlös über 350 €. Eine Dokumentkorrektur ist noch keine Rückzahlung. Prüfe die tatsächliche Bewegung, die Gewinnermittlung und die [gegebenenfalls erforderliche USt-Berichtigung](../steuerliche-einordnung/umsatzsteuer.md#berichtigung) getrennt.
 
 <a id="bankrueckzahlung"></a>
 

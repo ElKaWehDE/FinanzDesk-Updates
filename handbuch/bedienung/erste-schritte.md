@@ -47,6 +47,14 @@ sind unabhängig voneinander. Der Einrichtungsassistent führt durch drei Schrit
 3. **Prüfen:** Kontrolliere die Struktur und lege sie bewusst an. Ein gespeicherter
    Entwurf ist noch keine angelegte Projektstruktur.
 
+Nach **Öffnen** erscheint bei einer längeren Wartezeit oben ein grüner
+Ladebalken mit dem Text **Projekt wird geöffnet …**. Er bleibt sichtbar,
+solange FinanzDesk auf die Ansicht wartet. Er zeigt keinen Prozentwert für
+das Öffnen oder die Synchronisation an. Wenn die Aktion noch läuft, brauchst
+du **Öffnen** nicht erneut zu drücken. Sehr kurze Aktionen lassen den Balken
+nicht aufblitzen. Die gleiche Rückmeldung gibt es bei anderen Aktionen mit
+Wartezeit, etwa beim Erstellen einer Rechnungsvorschau.
+
 Beispiel: Zwei Personen mit getrennten freiberuflichen Tätigkeiten können beide
 Tätigkeiten und den Privathaushalt in einem Projekt führen. Ein gemeinsames
 Zahlungskonto macht daraus nicht automatisch einen gemeinsamen Betrieb.
@@ -95,6 +103,20 @@ Aktualisierung schreibt aus dem Projekt nach Excel. Eine Änderung in Excel
 ändert weder Buchungen noch Prüfstatus in FinanzDesk. Wenn du eigene
 Berechnungen außerhalb von FinanzDesk behalten willst, arbeite mit einer
 separaten Kopie der Excel-Datei.
+
+<a id="einstellungen"></a>
+
+## Welche Einstellungen gelten wo?
+
+| Bereich | Was hier gespeichert wird |
+| --- | --- |
+| Darstellung, Assistenz, Updates, E-Mail und Dokumentenerkennung | Einstellungen dieses Windows-Kontos. Auf einem zweiten PC separat prüfen. |
+| Offizielle E-Rechnungsprüfung | Status der auf diesem Rechner installierten Prüfwerkzeuge und Regelpakete. |
+| Projektstruktur und Arbeitsverzeichnis | Personen, Bereiche und Speicherort des geöffneten Projekts. Das Verschieben oder Löschen eines Ordners ist keine bloße Änderung der Ansicht. |
+| Dieses Gerät, Lokale Arbeitsdatenbank, Integrität und Migrationen | Stand dieses Geräts, Synchronisation und technische Prüfungen. Die Prüfung kontrolliert keine Steuerwerte. |
+| Excel-Datei und Sicherungen | Excel ist eine Ausgabe. Eine echte Wiederherstellung benötigt eine geeignete Sicherung; die unabhängige Sicherung muss auf dem jeweiligen PC eingerichtet sein. |
+
+[Darstellung und Assistenz](assistenz-und-darstellung.md#darstellung) · [Lokale Dokumentenerkennung](assistenz-und-darstellung.md#dokumentenerkennung) · [E-Mail](rechnungen.md#versand-und-archiv) · [E-Rechnungsprüfung](rechnungen.md#e-rechnungspruefung) · [Datenbank und Geräte](sicherung-und-synchronisation.md#geraete) · [Backups](sicherung-und-synchronisation.md#komplettbackup)
 
 <a id="steuerkennzeichen"></a>
 

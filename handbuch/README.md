@@ -21,7 +21,7 @@ Ein Beispiel: Eine Rechnung über 119 € weist 19 € Umsatzsteuer aus. [Wo Bel
 | Projekt sichern und auf mehreren Rechnern nutzen | [Sicherung und Synchronisation](bedienung/sicherung-und-synchronisation.md) |
 | Zugriff freigeben, Belegerkennung nutzen, Darstellung ändern | [Assistenz und Darstellung](bedienung/assistenz-und-darstellung.md) |
 
-**Einstellungen im Überblick:** [Updates und Programmstand](bedienung/erste-schritte.md#updates) · [Projekt und Excel](bedienung/erste-schritte.md#projektstruktur) · [Backups und Mehrgerätebetrieb](bedienung/sicherung-und-synchronisation.md#komplettbackup) · [Assistenz und Dokumentenerkennung](bedienung/assistenz-und-darstellung.md#assistenz) · [Designprofile](bedienung/assistenz-und-darstellung.md#darstellung) · [E-Rechnungsprüfung](bedienung/rechnungen.md#entwurf) · [Absender und Versand](bedienung/rechnungen.md#versand-und-archiv)
+**Einstellungen im Überblick:** [Lokal oder projektbezogen?](bedienung/erste-schritte.md#einstellungen) · [Updates](bedienung/erste-schritte.md#updates) · [Excel](bedienung/sicherung-und-synchronisation.md#excel-ausgabe) · [Wiederherstellung](bedienung/sicherung-und-synchronisation.md#wiederherstellung) · [Mehrgerätebetrieb](bedienung/sicherung-und-synchronisation.md#geraete) · [Assistenz](bedienung/assistenz-und-darstellung.md#assistenz) · [Dokumentenerkennung](bedienung/assistenz-und-darstellung.md#dokumentenerkennung) · [Designprofile](bedienung/assistenz-und-darstellung.md#darstellung) · [E-Rechnungsprüfung](bedienung/rechnungen.md#e-rechnungspruefung) · [Absender und Versand](bedienung/rechnungen.md#versand-und-archiv)
 
 **Typische Arbeitsabläufe:** [Datei und Buchung zuordnen](bedienung/buchungen-und-belege.md#belege) · [Offene Prüfungen bearbeiten](bedienung/buchungen-und-belege.md#pruefliste) · [Sammelzahlungen prüfen](bedienung/bankabgleich.md#zuordnen) · [Steuerwerte übernehmen](bedienung/steueruebertragung.md#uebernahme) · [Familienangaben und Vermögensanlagen pflegen](bedienung/private-steuerthemen.md#jahresnachweise)
 
@@ -39,7 +39,7 @@ Ein Beispiel: Eine Rechnung über 119 € weist 19 € Umsatzsteuer aus. [Wo Bel
 
 ### Hilfe direkt am Feld
 
-Öffne die Hilfe am Fragezeichen. Bei einem steuerlichen Eingabefeld führen die Links getrennt zur Bedienung und zur steuerlichen Einordnung. Für rein technische Themen wie die Darstellung genügt die Bedienungsanleitung. Die Links lassen sich mit dem Mauszeiger oder per Tab erreichen; Escape schließt die Hilfe. Beide Teile des Handbuchs verweisen am jeweiligen Thema aufeinander.
+Öffne die Hilfe am Fragezeichen. Bei einem steuerlichen Eingabefeld führen die Links getrennt zur Bedienung und zur steuerlichen Einordnung. Für rein technische Themen wie die Darstellung genügt die Bedienungsanleitung. Die Links lassen sich mit dem Mauszeiger oder per Tab erreichen; Escape schließt die Hilfe. Sie öffnen das öffentliche Handbuch im Browser und benötigen Internet. Für die Buchung selbst sind die Links nicht erforderlich. Beide Teile des Handbuchs verweisen am jeweiligen Thema aufeinander.
 
 Wenn du neu anfängst: [Projekt einrichten](bedienung/erste-schritte.md#projektstruktur), [eine Buchung erfassen](bedienung/buchungen-und-belege.md#buchungen-einordnen), [offene Fragen prüfen](bedienung/buchungen-und-belege.md#pruefliste) und [das Projekt sichern](bedienung/sicherung-und-synchronisation.md#komplettbackup). Bei ungespeicherten Formularänderungen kannst du beim Schließen speichern, verwerfen oder weiterarbeiten. Schlägt das Speichern fehl, bleibt das Fenster offen.
 
