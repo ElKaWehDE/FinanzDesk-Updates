@@ -15,6 +15,8 @@ Im privaten Jahresabgleich vergleichst du Geldflüsse, Nachweise und bereits erk
 
 **Steuerliche Einordnung:** [Welche Werte zählen bei Vorsorge, Familie, Schenkung und Depot?](../steuerliche-einordnung/private-steuerthemen.md#jahresnachweise).
 
+<a id="langfristige-angaben"></a>
+
 ### Langfristige Angaben und Familienverhältnisse
 
 Unter **Weitere Bereiche** kannst du Angaben zu Wohnen, Versicherungen,
@@ -24,11 +26,15 @@ Jahren nachvollziehbar bleiben. Bei einer Police können Vertragsinhaber
 und versicherte Personen auseinanderfallen. Wähle die Rollen getrennt und
 verknüpfe eine vorhandene Buchung nur, wenn sie wirklich dazugehört.
 Du kannst weiterhin ausschließlich über das Journal buchen.
+Im Kalender sind für Beginn und Ende auch Daten bis zu einem Jahr im
+Voraus wählbar. Bei unbefristeten Angaben bleibt das Enddatum leer.
 
 Unter **Projekte → Familienverhältnisse** hältst du die beteiligten
 Personen und die Gültigkeit der Beziehung fest. Das ersetzt weder die
 Auswahl der Veranlagungsart noch einen Nachweis, der für eine bestimmte
 Leistung, Betreuung oder Schenkung erforderlich sein kann.
+
+<a id="vermoegensanlagen"></a>
 
 ### Vermögensanlagen und Abrechnungen
 
@@ -40,5 +46,7 @@ Bankkontrolle** kannst du passende Kontobewegungen vergleichen. Ein
 Brokertransfer und die Abrechnung der Anlage beschreiben unterschiedliche
 Vorgänge. Eine Bankgutschrift nach einem Verkauf allein belegt weder den
 Anschaffungswert noch den für die Erklärung maßgeblichen Gewinn.
+
+**Steuerliche Einordnung:** [Erlös, Gutschrift und steuerlichen Gewinn unterscheiden](../steuerliche-einordnung/private-steuerthemen.md#vermoegensanlagen).
 
 [Zum Handbuch](../README.md) · [Zum Changelog](../../CHANGELOG.md)

@@ -55,6 +55,34 @@ Die Person, für die ein Beleg ausgestellt ist, und der Bereich, dem die
 Buchung zugeordnet wird, sind zwei unterschiedliche Angaben. Mehr dazu in
 [Buchungen und Belege](buchungen-und-belege.md#partner-und-rollen).
 
+<a id="geldfluss-in-der-uebersicht"></a>
+
+## Geldfluss in der Übersicht
+
+Jahr und Buchhaltungsbereich begrenzen die Geldfluss-Kacheln und die
+Zahlungsdiagramme. Der **Geldfluss** zeigt erfasste Zu- und Abflüsse in EUR
+nach Zahlungsdatum. Offene Rechnungen, bloße Erwartungen und der tatsächliche
+Kontostand sind etwas anderes. In eigenen Diagrammen kannst du stattdessen
+alle Buchungen nach **Belegdatum** auswählen.
+
+**Erstattungen** stehen getrennt von übrigen Eingängen. Beispiel: Ein Einkauf
+kostet 100 €, der Händler zahlt 20 € zurück. Nach bestätigter Zuordnung zur
+ursprünglichen Ausgabe zeigt die Übersicht 100 € Ausgaben, 20 € Erstattung
+und 80 € Ausgaben nach zugeordneten Erstattungen. Ohne diese Verbindung
+erscheint die erkannte Erstattung separat; die Ausgaben werden nicht auf
+Verdacht gekürzt. In einem späteren Jahr zählt die Gutschrift im Jahr des
+Zuflusses und berechnet das frühere Jahr nicht rückwirkend neu. Eine **unbare
+Gutschrift** ist kein Zahlungseingang.
+
+Das **vorläufige Betriebsergebnis** ist vom Geldfluss getrennt und enthält
+keinen Privathaushalt. Es ersetzt weder die EÜR-Prüfung noch den Steuerblick.
+Der Steuerblick, der Bankstatus und einige Aufgaben gelten ausdrücklich
+projektweit. Buchungen und Steuerwerte werden durch die Übersicht nicht
+geändert.
+
+**Weiterlesen:** [Erstattung im Bankabgleich zuordnen](bankabgleich.md#zuordnen) ·
+[Steuerliche Einordnung von Erstattungen](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#zuordnen).
+
 ### Speicherort und Excel-Ausgabe
 
 Unter **Einstellungen → Projektordner** siehst du den tatsächlich geöffneten

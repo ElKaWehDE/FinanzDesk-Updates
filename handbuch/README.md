@@ -11,6 +11,7 @@ Ein Beispiel: Eine Rechnung über 119 € weist 19 € Umsatzsteuer aus. [Wo Bel
 | Aufgabe | Anleitung |
 | --- | --- |
 | Programm installieren, Projekt anlegen, Personen und Bereiche einrichten | [Erste Schritte](bedienung/erste-schritte.md) |
+| Geldfluss, Erstattungen und Betriebsergebnis auseinanderhalten | [Geldfluss in der Übersicht](bedienung/erste-schritte.md#geldfluss-in-der-uebersicht) |
 | Zahlungen anlegen, aufteilen, mit Belegen verknüpfen und prüfen | [Buchungen und Belege](bedienung/buchungen-und-belege.md) |
 | Kontoauszüge importieren, Sammelzahlungen und Erstattungen zuordnen | [Bankabgleich](bedienung/bankabgleich.md) |
 | Rechnungen erstellen, ausgeben, korrigieren und archivieren | [Ausgangsrechnungen](bedienung/rechnungen.md) |

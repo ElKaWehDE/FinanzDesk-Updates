@@ -75,6 +75,11 @@ Buchhaltungsbereich, Belegdatum, Typ, Kunde/Partner, Kategorie, Prüfstatus, Bel
 und Brutto EUR. Wenn du eigene Spalten gewählt hast, kannst du dort den
 Standard wiederherstellen.
 
+Das Kontextmenü einer Zeile öffnest du per Rechtsklick oder, wenn der
+Fokus in der Zeile ist, mit **Umschalt + F10**. In der Spalte
+**Buchhaltungsbereich** kannst du darüber die Aufteilung bearbeiten.
+Mit **Esc** kehrst du zur vorherigen Stelle zurück.
+
 Über die obere oder untere Scrollleiste gelangst du zu weiteren Spalten.
 Mit **Umschalt + Mausrad** kannst du ebenfalls seitlich scrollen. Das
 Öffnen-Symbol bleibt dabei sichtbar. Veränderungen am Filter werden sofort
@@ -178,6 +183,9 @@ aus einem fehlenden Beleg ableiten.
 
 Im **Buchungsjournal** stehen in der Belegspalte alle direkt verknüpften
 Dateien. Klicke den Dateinamen zum Öffnen oder nutze dessen Rechtsklick-Menü.
+Die Journalsuche findet die Buchung auch über den Namen einer direkt
+verknüpften Datei. Bei geteilten Originalen erscheint jede gemeinsame
+Datei nur einmal.
 Mit **+** fügst du eine weitere Datei hinzu. Einen bereits im Projekt
 vorhandenen Nachweis kannst du über das Rechtsklick-Menü der Belegspalte
 oder im Buchungsformular verknüpfen.

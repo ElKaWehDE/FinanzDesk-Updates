@@ -41,6 +41,8 @@ Grundlagen: [§ 10 EStG](https://www.gesetze-im-internet.de/estg/__10.html),
 [§ 31 EStG](https://www.gesetze-im-internet.de/estg/__31.html),
 [§ 32b EStG](https://www.gesetze-im-internet.de/estg/__32b.html).
 
+<a id="vermoegensanlagen"></a>
+
 ### Schenkungen und Vermögensanlagen
 
 Bei einem Verkauf unterscheiden sich drei Werte: der Erlös vor Abzügen,
@@ -50,7 +52,7 @@ Steuereinbehalte enthalten; der Gewinn hängt zusätzlich von den
 Anschaffungskosten und vom konkreten Steuerfall ab. Bewahre die
 Abrechnung und die Kostenbasis auf und vergleiche die einbehaltenen
 Beträge mit der Jahressteuerbescheinigung. Siehe auch
-[Erfassung in FinanzDesk](../bedienung/private-steuerthemen.md#jahresnachweise).
+[Erfassung in FinanzDesk](../bedienung/private-steuerthemen.md#vermoegensanlagen).
 
 Eine private Schenkung ist nicht allein wegen der Gutschrift ein
 betriebliches Honorar. Für die Schenkungsteuer können jedoch das Verhältnis

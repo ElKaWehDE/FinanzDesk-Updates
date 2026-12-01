@@ -4,6 +4,69 @@ Hier stehen die veröffentlichten Änderungen und Funktionsstände von FinanzDes
 Lokale Testversionen und Änderungen an der Dokumentation verändern den
 signierten Updatekanal nicht.
 
+## 0.65.1
+
+Dieses Update enthält auch die zuvor nur lokal geprüften Änderungen aus
+0.64.0 und 0.65.0. Projekte werden vor dem Wechsel auf Schema 26 geprüft und
+gesichert. Aktualisiere alle Rechner, die dasselbe Projekt bearbeiten.
+
+- **Rechnungen:** Eingabemaske, PDF und E-Rechnung berechnen Positions- und
+  Gesamtbeträge einheitlich. Stornos berücksichtigen auch Nachlässe korrekt;
+  ausgestellte Rechnungen behalten ihre Beträge. Die Vorschau zeigt das
+  tatsächliche Fälligkeitsdatum. Unstimmige Leistungszeiträume werden gemeldet.
+  Eine belegte vollständige EUR-Rückzahlung kann einem Storno zugeordnet
+  werden; ursprünglicher Zahlungseingang und geprüfte Vorjahresperiode bleiben erhalten.
+- **E-Rechnungen:** Neues KoSIT-Regelpaket und sichere erneute Validierung.
+  ZUGFeRD enthält eingebettete Schriften und das RGB-Farbprofil; beigefügte
+  PDFs bleiben als Originaldateien im Anhang. Bei schon eingerichteter
+  E-Rechnungsprüfung das Regelpaket in den Einstellungen aktualisieren.
+- **Steuerblick und Steuerübertragung:** Bestätigte Plattformerlöse und
+  -gebühren werden zum maßgeblichen Datum berücksichtigt, ohne die Bankauszahlung
+  ein zweites Mal anzusetzen. Gutschrift, Valuta und gesetzlich abweichende
+  Steuerperiode bleiben getrennt. Geänderte Anlagenpositionen verlieren weder
+  ihre ursprüngliche Übertragungsreferenz noch die gewählte Behandlung.
+- **Bankabgleich:** Gleich hohe Kartenumsätze mit unterschiedlichen Referenzen
+  bleiben getrennt. Ungültige Wertstellungen und mehrdeutige Spalten werden
+  erkannt; Importmeldungen sind auf Deutsch. Eine während der lokalen
+  Beleganalyse ausgetauschte Datei wird nicht mit den alten Vorschlägen versehen.
+- **Sicherung und Synchronisation:** Unvollständige Backups werden erkannt.
+  Verknüpfungen zu bestehenden Datensätzen bleiben nach einer Wiederherstellung
+  erhalten. Alte Assistenzfreigaben gelten danach nicht mehr. Die
+  Deinstallation schützt lokale Projektkopien und Konfliktsicherungen.
+- **Oberfläche:** Aufteilung und Filter passen sich schmalen Fenstern besser an.
+  Das Journal verbessert die Bedienung mit Tastatur und Screenreader.
+  Tooltips und Handbuch erklären die geänderten Abläufe.
+
+## 0.65.0 (erstmals im Update 0.65.1 enthalten)
+
+- **Ausgangsrechnungen über den Jahreswechsel:** Die USt-Periode für reguläre
+  inländische EUR-Umsätze und das EÜR-Jahr werden getrennt angezeigt. Bei Soll
+  zählt die ausgeführte Leistung, bei bestätigter Istversteuerung der Zufluss.
+  Anzahlungen werden vom späteren USt-Restbetrag abgegrenzt.
+- Leistungsangaben, die Besteuerungsart nach Kalenderjahr sowie bereits extern
+  erklärte Positionen können mit Nachweis geprüft werden. Abweichungen werden
+  vor der Übernahme sichtbar; die Originalbuchungen bleiben unverändert.
+- Bei Überweisungen gilt für die steuerliche Einnahmenzuordnung die tatsächliche
+  Gutschrift statt einer abweichenden Valuta. Die Zehntagesregel bleibt ein
+  ausdrücklich belegter Sonderfall.
+- **Rechnungen:** Die PDF-Vorschau enthält die benötigten Schriftdateien auch
+  in der Windows-Installation. Leistungsdatum oder -zeitraum stehen direkt
+  vor den zusätzlichen Details in „Art der Leistung“.
+- **Kompatibilität:** Erstmals gespeicherte Steuerzeitpunkt-Angaben brauchen
+  Projektschema 25. Für dasselbe Projekt alle Bearbeitungsgeräte aktualisieren.
+
+## 0.64.0 (erstmals im Update 0.65.1 enthalten)
+
+- **Übersicht:** Geldfluss, Ausgaben nach verknüpften Erstattungen und
+  vorläufiges Betriebsergebnis werden getrennt angezeigt. Der Privathaushalt
+  zählt nicht zum Betriebsergebnis.
+- Erstattungen erscheinen separat in Kacheln und Zahlungsdiagrammen. Die
+  Zahlungsübersicht kennzeichnet widersprüchliche Zuordnungen oder Lücken
+  bei den Zahlungsnachweisen. Die steuerliche Behandlung bleibt getrennt.
+- Geteilte Originalvorgänge werden im Arbeitsvorrat und der Buchungsansicht
+  der Übersicht nicht mehrfach gezählt. Kalenderwochen folgen der ISO-Woche;
+  Diagramme unterscheiden Zahlungsdatum und Belegdatum.
+
 ## 0.63.0
 
 - **Schnellaufteilung für Ausgaben:** Beteiligte Betriebe auswählen und den

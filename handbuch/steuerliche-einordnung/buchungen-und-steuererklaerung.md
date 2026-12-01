@@ -32,9 +32,21 @@ Bei einer Karte oder einem Zahlungsdienst kann im Auszug ein anderer Name stehen
 
 Bei gewöhnlicher EÜR zählt grundsätzlich der tatsächliche Zu- oder Abfluss. Ein einmaliges Honorar mit Dezember-Leistung und erstmaliger Verfügung über das Geld am 14. Januar gehört grundsätzlich ins neue Jahr. Die Rechnung vom Dezember bleibt unverändert. Bei regelmäßig wiederkehrenden Zahlungen kann die Zehn-Tages-Regel greifen: Die wirtschaftliche Zugehörigkeit muss zum anderen Jahr passen, und **sowohl tatsächliche Zahlung als auch Fälligkeit** müssen in den kurzen Zeitraum um den Jahreswechsel fallen. Prüfe die tatsächliche Fälligkeit einschließlich etwaiger Fristverlängerung. Ein Rechnungsdatum oder eine Zahlung allein genügt nicht. [§ 11 EStG](https://www.gesetze-im-internet.de/estg/__11.html) · [BFH: Zahlung und Fälligkeit](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202210085).
 
+Bei einer **USt-Vorauszahlung** ist eine bewilligte Dauerfristverlängerung etwas anderes als eine bloße Fristverschiebung wegen Wochenende oder Feiertag: Nach dem BFH bleibt für diese EÜR-Prüfung bei letzterer grundsätzlich der gesetzliche Fälligkeitstag maßgeblich; die tatsächliche Zahlung muss dennoch im kurzen Zeitraum erfolgt sein. Eine wegen Dauerfristverlängerung erst im Februar fällige Dezember-Vorauszahlung passt dagegen nicht in das Januarfenster, auch wenn sie vorzeitig bezahlt wurde. [BFH zum Wochenende und Feiertag](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE201810179/) · [BFH zur Dauerfristverlängerung](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202210196/).
+
 Eine Zahlung in Fremdwährung kann bereits zugeflossen sein, auch wenn kein EUR-Bankumsatz vorliegt. Bewahre Rechnungsbetrag, Währung und Zahlungsnachweis auf. Einbehaltene Gebühren nur aus der Abrechnung ableiten, nicht aus einer Kursdifferenz. Für die [Umrechnung bei der Umsatzsteuer](umsatzsteuer.md#fremdwaehrung) kann ein anderer Kurs gelten.
 
 **Bedienung in FinanzDesk:** [Daten und Währung eintragen](../bedienung/buchungen-und-belege.md#datum-und-waehrung).
+
+<a id="jahreswechsel-zufluss"></a>
+
+### EÜR-Zufluss am Jahreswechsel und bereits erklärte Beträge
+
+Bei einer einmaligen Ausgangsleistung im Dezember mit erstmalig verfügbarer Zahlung im Januar gehört der Zufluss gewöhnlich zur EÜR des neuen Jahres, auch wenn die Zahlung in den ersten zehn Januartagen erfolgt. Das gilt unabhängig davon, ob die [Umsatzsteuer der Leistung](umsatzsteuer.md#ausgangsumsatz-jahreswechsel) bereits im alten Jahr entstanden ist. Bei mehreren belegten Teilzahlungen zählt jeder Teilbetrag im jeweiligen Zuflussjahr. Prüfe bei Bank- und Plattformzahlungen die tatsächliche wirtschaftliche Verfügungsmacht: Eine rückdatierte Wertstellung oder eine gesperrte Plattformgutschrift beweist sie nicht. Bei einem bereits frei verfügbaren Guthaben auf einem Zahlungskonto ist der spätere Transfer auf das eigene Bankkonto kein zweiter Zufluss. [§ 11 EStG](https://www.gesetze-im-internet.de/estg/__11.html) · [BMF-Hinweise zum Zufluss](https://esth.bundesfinanzministerium.de/esth/2025/A-Einkommensteuergesetz/II-Einkommen-2-24b/6-Vereinnahmung-und-Verausgabung-11-11b/Paragraf-11/inhalt.html) · [BFH zur Zehn-Tages-Regel](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202210085/).
+
+Wenn ein Betrag bereits in einem anderen Jahr erklärt wurde, wird er nicht dadurch diesem Jahr fachlich zugeordnet. Halte den damaligen Stand anhand der Unterlagen fest und vergleiche ihn mit dem belegten Zuflussjahr. Übernimm den Betrag nicht einfach ein zweites Mal und lasse ihn auch nicht bloß weg, um eine Warnung zu schließen. Kläre, ob eine Berichtigung erforderlich und verfahrensrechtlich möglich ist; bei möglicher Steuerverkürzung ist insbesondere [§ 153 AO](https://www.gesetze-im-internet.de/ao_1977/__153.html) zu prüfen. Der Vermerk in FinanzDesk berichtigt oder übermittelt keine Erklärung.
+
+**Bedienung in FinanzDesk:** [Ausgangsrechnung, Steuerzeitpunkt und externe Erklärung vergleichen](../bedienung/steueruebertragung.md#jahreswechsel-ausgangsrechnungen).
 
 <a id="belege"></a>
 
@@ -73,6 +85,29 @@ nicht aus einem Zahlungspartner oder aus der Farbe ableiten.
 ## Teilzahlungen, Sammelzahlungen und Erstattungen
 
 Ein Bankumsatz ist keine zusätzliche Leistung. Bei einer Zahlung für zwei Rechnungen ordne jedem Vorgang seinen belegten Anteil zu. Eine Teilerstattung einer Ausgabe gehört zum Ausgangsvorgang; ob sie den Aufwand oder die Vorsteuer mindert, richtet sich nach ihrem Grund. Wird z. B. das Entgelt für eine ursprünglich steuerpflichtige Leistung nachträglich gemindert, ist eine Berichtigung der Umsatzsteuer und gegebenenfalls des Vorsteuerabzugs zu prüfen. Eine erwartete Serienzahlung ist noch kein belegter Zufluss. [§ 17 UStG](https://www.gesetze-im-internet.de/ustg_1980/__17.html) · [§ 11 EStG](https://www.gesetze-im-internet.de/estg/__11.html).
+
+**Bedienung in FinanzDesk:** [Erstattungen und Ausgaben im Dashboard lesen](../bedienung/erste-schritte.md#geldfluss-in-der-uebersicht). Die dort gezeigte Kostensumme nach verknüpften Erstattungen ist keine automatische Korrektur der Steuererklärung.
+
+<a id="bankrueckzahlung"></a>
+
+### Rückzahlung zu einer bereits bezahlten Ausgangsrechnung
+
+Bei der EÜR bleiben ursprünglicher Zufluss und tatsächliche Rückzahlung
+getrennte Geldflüsse. Ein später erstelltes Stornodokument ist noch kein
+Abfluss. Ist die Rückzahlung belegt, mindert sie bei diesem einfachen
+Fall die Einnahmen des Abflussjahrs. Beispiel: 119 € Eingang im Dezember,
+vollständige Rückzahlung im Januar. Die Dezemberzahlung bleibt in der
+EÜR des Vorjahrs; die Rückzahlung wirkt im neuen Jahr. Die EÜR-Vorlage
+zeigt bei einer regelbesteuerten Rechnung die negative Bemessungsgrundlage
+und Umsatzsteuer getrennt.
+
+Ob und wann die Umsatzsteuer zu berichtigen ist, folgt eigenen Regeln.
+Prüfe insbesondere, wann die Änderung der Bemessungsgrundlage eingetreten
+ist. Ein neues Dokument allein ändert eine zuvor erklärte Steuerperiode
+nicht automatisch. [§ 11 EStG](https://www.gesetze-im-internet.de/estg/__11.html) ·
+[§ 17 UStG](https://www.gesetze-im-internet.de/ustg_1980/__17.html).
+
+**Bedienung in FinanzDesk:** [Rückzahlung dem bezahlten Storno zuordnen](../bedienung/rechnungen.md#bankrueckzahlung).
 
 **Bedienung in FinanzDesk:** [Kontoumsatz mit Buchungen verknüpfen](../bedienung/bankabgleich.md#zuordnen).
 

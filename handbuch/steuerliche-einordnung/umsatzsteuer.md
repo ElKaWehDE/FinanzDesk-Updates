@@ -22,6 +22,21 @@ statt den Vorschlag in eine Voranmeldung zu kopieren. Ob ein Befreiungstatbestan
 
 **Bedienung in FinanzDesk:** [USt-Typ und Steuerperiode auswählen](../bedienung/umsatzsteuer.md#ust-faelle).
 
+<a id="rechnungsbetraege"></a>
+
+### Steuerbeträge in einer Ausgangsrechnung
+
+Ausgangsrechnungen müssen Entgelt und Steuer nachvollziehbar darstellen.
+Der passende Satz richtet sich nach der Leistung und ihrem Zeitpunkt,
+nicht nach einem Wunschbetrag. Für strukturierte Rechnungen müssen
+Positionssumme, Steuerbeträge je Steuerkategorie und Gesamtbetrag rechnerisch
+zueinander passen. Die Rechenprüfung ersetzt nicht die Prüfung, ob der
+ausgewählte Steuersatz der Leistung entspricht. [§ 12 UStG](https://www.gesetze-im-internet.de/ustg_1980/__12.html) ·
+[§ 14 Abs. 4 UStG](https://www.gesetze-im-internet.de/ustg_1980/__14.html) ·
+[Rechenregeln EN 16931 in Peppol BIS Billing](https://docs.peppol.eu/poacc/billing/3.0/bis/).
+
+**Bedienung in FinanzDesk:** [Positionsbeträge und Umsatzsteuer kontrollieren](../bedienung/rechnungen.md#rechnungsbetraege).
+
 <a id="beleg-ust-und-vorsteuer"></a>
 
 ## Beleg-USt und geprüfte Vorsteuer
@@ -190,6 +205,20 @@ Grundlagen: [§ 13 UStG](https://www.gesetze-im-internet.de/ustg_1980/__13.html)
 [§ 20 UStG](https://www.gesetze-im-internet.de/ustg_1980/__20.html).
 
 **Bedienung in FinanzDesk:** [Monatsposition bestätigen](../bedienung/umsatzsteuer.md#steuerzeitpunkt).
+
+<a id="ausgangsumsatz-jahreswechsel"></a>
+
+### Ausgangsumsatz, Anzahlung und Methodenwechsel
+
+Bei einer gewöhnlichen steuerpflichtigen Inlandsleistung zählt bei **Soll** grundsätzlich die ausgeführte Leistung, auch wenn sie erst später abgerechnet oder noch nicht bezahlt wird. Bei genehmigter **Ist**-Versteuerung zählt jeder vereinnahmte Teilbetrag. Bei einer Überweisung ist die tatsächliche Gutschrift maßgeblich; eine rückdatierte Wertstellung allein verlegt den Eingang nicht zurück. Der belegte Leistungsmonat genügt als Rechnungsangabe; eine Rechnung im Januar beweist aber keine Leistung im Januar. Bei Quartalsmeldung wird ein Dezemberereignis dem vierten Quartal zugeordnet. [§ 13 Abs. 1 Nr. 1 UStG](https://www.gesetze-im-internet.de/ustg_1980/__13.html) · [§ 18 UStG](https://www.gesetze-im-internet.de/ustg_1980/__18.html) · [§ 31 Abs. 4 UStDV](https://www.gesetze-im-internet.de/ustdv_1980/__31.html) · [BFH zum Gutschriftszeitpunkt](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202310207/).
+
+Eine **vereinnahmte Anzahlung** für eine hinreichend bestimmte Leistung löst auch bei Sollversteuerung schon bei Eingang Umsatzsteuer aus. Bei der späteren Leistung zählt nur der noch nicht berücksichtigte Rest. Beispiel bei 19 %: Von 119,00 € brutto gehen 35,70 € im Dezember ein, die Leistung wird im Februar erbracht und der Rest fließt im April. Zur Umsatzsteuer gehören 30,00 € netto und 5,70 € USt in den Dezember, 70,00 € netto und 13,30 € USt in den Februar; die [EÜR folgt grundsätzlich den Zahlungen](buchungen-und-steuererklaerung.md#jahreswechsel-zufluss). Ist der Abschlag in einer Endrechnung bereits abgezogen, ziehe ihn in der Prüfung nicht erneut vom ausgewiesenen Rest ab. Eine erwartete Anzahlung oder ein unzugeordneter Betrag reicht nicht aus. [§ 14 Abs. 5 UStG](https://www.gesetze-im-internet.de/ustg_1980/__14.html) · [UStAE 13.5 zur Anzahlung](https://ao.bundesfinanzministerium.de/usth/2024/A-Umsatzsteuergesetz/IV-Steuer-und-Vorsteuer/Paragraf-13/inhalt.html) · [BFH zur Bestimmtheit](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202520081/).
+
+**Raten und Teilleistungen sind verschieden.** Mehrere Zahlungen oder Rechnungspositionen machen aus einer einmaligen Leistung keine Teilleistungen. Bei echten Teilleistungen müssen wirtschaftlich teilbare, gesondert vergütete Leistungen vorliegen; die Leistungsausführung bzw. ein zugehöriger Abschlag ist je Teil zu prüfen. Sind tatsächlich mehrere eigenständige Leistungen abgerechnet, prüfe ebenfalls die jeweiligen Leistungszeitpunkte. Für Entgeltänderungen, Stornos, Fremdwährungen, [Vorsteuer](#vorsteuer) und [Reverse Charge](#reverse-charge) gelten eigene Regeln. [BFH zu Raten und Teilleistungen](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/STRE202210089/) · [§ 17 UStG zu Entgeltänderungen](https://www.gesetze-im-internet.de/ustg_1980/__17.html).
+
+**Ein Methodenwechsel ändert nicht rückwirkend die bereits ausgeführte Leistung:** Eine noch offene Leistung aus einem Ist-Jahr bleibt bei späterer Vereinnahmung Ist; eine im Soll-Jahr ausgeführte Leistung wird beim späteren Geldzufluss nicht ein zweites Mal besteuert. Eine damals eventuell unterbliebene Erklärung ist separat zu klären. Maßgeblich ist die für den USt-Unternehmer bzw. den von der Gestattung betroffenen Betrieb geltende Methode, nicht automatisch die aktuelle Programmeinstellung. [§ 2 UStG](https://www.gesetze-im-internet.de/ustg_1980/__2.html) · [§ 20 UStG](https://www.gesetze-im-internet.de/ustg_1980/__20.html) · [UStAE 13.6 Abs. 3 zum Wechsel](https://ao.bundesfinanzministerium.de/usth/2024/A-Umsatzsteuergesetz/IV-Steuer-und-Vorsteuer/Paragraf-13/inhalt.html).
+
+**Bedienung in FinanzDesk:** [Ausgangsrechnungen über den Jahreswechsel prüfen](../bedienung/steueruebertragung.md#jahreswechsel-ausgangsrechnungen).
 
 <a id="fremdwaehrung"></a>
 

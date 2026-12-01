@@ -28,6 +28,8 @@ Im Journal bedeutet **Vorsteuer 0,00 € · USt-Periode offen**, dass eine Nulle
 
 Prüfe die für das Jahr geltenden Angaben zum Betrieb, bevor du eine Ausgangsrechnung erstellst. Kontrolliere in der Vorschau, dass Steuerausweis und Befreiungshinweis zum geklärten Fall passen. Eine fehlende USt-IdNr. oder eine weitere Tätigkeit in einem anderen FinanzDesk-Bereich ändert den Status nicht von selbst.
 
+Die aktuellen Stammdaten sind kein Nachweis für frühere Zeiträume. Ohne dokumentierte Abzugsentscheidung schlägt FinanzDesk für eine als Kleinunternehmer geführte Tätigkeit aus Beleg-USt keine abziehbare Vorsteuer vor. Prüfe den tatsächlich geltenden Status und den Abzug für den betreffenden Zeitraum. Erfasse einen historischen Sonderfall nur nach Prüfung des Nachweises. Bestätigte ältere Entscheidungen werden durch den geänderten Vorschlag nicht überschrieben; Originalbeleg und Zahlung bleiben erhalten.
+
 **Steuerliche Einordnung:** [Welcher Umsatz ist für die Grenzen maßgeblich?](../steuerliche-einordnung/umsatzsteuer.md#kleinunternehmer).
 
 <a id="leistungsort"></a>
@@ -76,6 +78,8 @@ Vergleiche Empfänger, Steuerbetrag, Währung und Verwendung mit der Rechnung. �
 
 Öffne **Umsatzsteuer-Perioden**, wähle Jahr und Bereich und öffne die Buchung. Prüfe Monat, Position, Netto- und Steuerbetrag und den datierten Nachweis. Bei vorgeschlagenen Ist-Perioden bestätigst du die jeweiligen Zahlungseingänge je Monat. In **Bestätigungen** kannst du Monat und Stand wieder nachlesen. **Als übertragen markieren** erst verwenden, wenn der Wert tatsächlich übernommen wurde; bei **Erneut prüfen** die geänderte Grundlage kontrollieren.
 
+Ein späterer Storno- oder Korrekturbeleg entfernt eine bereits bestätigte positive Originalposition nicht, solange sich ihre Grundlage nicht geändert hat. FinanzDesk leitet daraus weder eine Rückzahlung noch eine neue USt-Periode ab. Beleg, tatsächlichen Rückfluss und steuerliche Berichtigung im zutreffenden Zeitraum getrennt prüfen. [§ 17 UStG](https://www.gesetze-im-internet.de/ustg_1980/__17.html).
+
 **Steuerliche Einordnung:** [Ist für die Umsatzsteuer Leistung oder Zahlung maßgeblich?](../steuerliche-einordnung/umsatzsteuer.md#steuerzeitpunkt).
 
 <a id="fremdwaehrung"></a>
@@ -83,6 +87,8 @@ Vergleiche Empfänger, Steuerbetrag, Währung und Verwendung mit der Rechnung. �
 ## Den steuerlichen Wechselkurs belegen
 
 Lass Originalbetrag und tatsächlichen EUR-Kontobetrag unverändert. Bei einer Auslandsdienstleistung in Fremdwährung erfasst du in der Periodenprüfung Quelle, Kursmonat oder Kurstag und steuerlichen Wechselkurs. FinanzDesk fragt nach dem Betrag in Fremdwährung für **1 EUR**. Beispiel: Bei einem fiktiven Kurs von 1,25 USD je EUR entsprechen 125 USD genau 100 EUR. Trage nicht den Kehrwert 0,80 oder den EUR-Gesamtbetrag als Kurs ein.
+
+Auch bei einer gewöhnlichen inländischen Rechnung in Fremdwährung kann der belegte EUR-Zahlungsbetrag vom USt-Wert abweichen. FinanzDesk schlägt den Kontobetrag in diesem Fall nicht als USt-Bemessungsgrundlage oder Vorsteuerbetrag vor. Erfasse den für die jeweilige Periode geprüften EUR-Wert unter **Umsatzsteuer-Perioden** und dokumentiere die Umrechnung im Nachweis. Das ändert Originallaut, EUR-Zahlungsbetrag oder EÜR-Zufluss nicht. Kein Eingang in der Rechnungswährung muss erfunden werden, wenn nur die EUR-Gutschrift belegt ist. Bei Raten bestätige den in Rechnungswährung getilgten Teil aus dem Zahlungsnachweis; dies ist keine zusätzliche Zahlung.
 
 **Steuerliche Einordnung:** [Welcher Kurs gilt für die Umsatzsteuer?](../steuerliche-einordnung/umsatzsteuer.md#fremdwaehrung).
 

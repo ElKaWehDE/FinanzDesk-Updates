@@ -52,6 +52,12 @@ Originalbelege im jeweils erforderlichen Format.
 3. Vergleiche einige Buchungen, Auswertungen und Belege mit dem gesicherten Stand.
    Prüfe, ob die Dateien wirklich geöffnet werden können.
 
+Ein Komplettbackup muss sowohl die Projektdatenbank als auch die
+Projektkennung aus demselben Stand enthalten. Beschädigte Stände werden
+nicht zur Wiederherstellung angeboten. Nach einer Wiederherstellung öffnest
+du ausstehende Assistenzvorschläge neu: Eine Freigabe aus der vorherigen
+Datenbank gilt nicht für den wiederhergestellten Stand.
+
 Nutze den Testordner nicht gleichzeitig als weiteres produktives Projekt.
 Bei einem echten Ausfall vergleiche die letzte intakte Sicherung mit dem
 verbliebenen Stand, bevor du einen produktiven Ordner ersetzt.
@@ -93,5 +99,15 @@ zeitlich getrennt von Änderungen an Buchungen. Wenn eine andere
 Installation das Projektschema nicht öffnen kann, aktualisiere das
 Programm auf diesem Rechner. Bei einem Fehler die vorhandenen Daten
 und Sicherungen unangetastet lassen und den Prüfbericht prüfen.
+
+## FinanzDesk deinstallieren
+
+Deinstalliere die reguläre Installation über **Windows → Einstellungen →
+Apps → Installierte Apps**. Die Programmdateien und ihre Windows-Einträge
+werden entfernt. Wenn du zusätzlich die lokalen Einstellungen und Modelle
+entfernst, bleiben Projektordner, lokale Projektkopien und Konfliktsicherungen
+erhalten. Sichere und synchronisiere ausstehende Änderungen vor der
+Deinstallation. Eine Testkopie im separaten Ordner entfernt keine
+Windows-Einträge oder lokalen Einstellungen der regulären Installation.
 
 [Zum Handbuch](../README.md) · [Zum Changelog](../../CHANGELOG.md)

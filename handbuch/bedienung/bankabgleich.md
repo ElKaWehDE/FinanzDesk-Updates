@@ -9,6 +9,17 @@ Zeitraum. Bei überlappenden Exporten prüfst du die Hinweise zu Dubletten;
 zwei tatsächlich getrennte, gleich hohe Abbuchungen sind nicht automatisch
 dieselbe Zahlung.
 
+Ist eine Vorschau abgelaufen oder wechselst du das Konto, wähle die
+CSV-Datei erneut. Bei einer Datei über 16 MiB exportierst du in der Bank
+einen kürzeren Zeitraum.
+
+Beim Comdirect-Import ersetzt eine gebuchte Bewegung eine frühere Vormerkung
+nur bei eindeutiger Übereinstimmung von Betrag, Vorgangsart und Banktext.
+Andere Beleg- oder Zahlungsreferenzen bleiben getrennt. Melden sich bei
+einem Export doppelte Spalten, Daten ohne Spaltenüberschrift oder eine
+ungültige Wertstellung, exportiere den Auszug möglichst erneut direkt bei
+der Bank. FinanzDesk übernimmt den fehlerhaften Auszug nicht teilweise.
+
 Vergleiche bei einem vollständigen Export Anfangs- und Endsaldo sowie die
 Summe der Bewegungen. Verwende Bankreferenzen, Betrag, Datum und Text
 zusammen; identische Beträge am gleichen Tag können echte Einzelzahlungen

@@ -8,6 +8,10 @@ FinanzDesk bereitet Daten vor. Es reicht keine Erklärung ein. Vergewissere dich
 
 Öffne den **Steuerblick** und prüfe Jahr, Veranlagungsart und erfasste Vorauszahlungen. **Aktueller Stand** rechnet mit den vorhandenen Daten. Die **Hochrechnung** schätzt das Jahresergebnis aus dem bisherigen Verlauf; bereits gezahlte Vorauszahlungen werden nicht hochgerechnet.
 
+Für die ESt-Schätzung zählt bei verknüpften Bankgutschriften der **Buchungstag der Gutschrift**, nicht eine abweichende Wertstellung. Eine geprüfte Zuordnung nach der **Zehntagesregel** kann den Eingang dem anderen Steuerjahr zuordnen, sobald er tatsächlich eingegangen ist. Bei Plattformabrechnungen zählen die geprüften Einnahmen und Gebühren zu ihren jeweiligen Erfassungsdaten, nicht zusätzlich die Auszahlung auf das Bankkonto. Ungeprüfte Plattformabrechnungen werden nicht als Gewinn geschätzt. Die Geldflussanzeige in der Übersicht wird dadurch nicht verändert.
+
+In der **USt-Schätzung** werden taggenau bekannte Leistungen und Zahlungseingänge erst ab dem betreffenden Tag berücksichtigt, auch wenn ihre Monatsposition bereits bestätigt wurde. Ist nur der Leistungsmonat bekannt, bleibt die Anzeige monatlich geschätzt. Das ändert keine bestätigte Steuerperiode und ist keine Aussage darüber, wann die Umsatzsteuer rechtlich entsteht oder zu zahlen ist.
+
 Beispiel: Bei 3.100 € geschätzter Einkommensteuer und 1.800 € zugeordneten ESt-Vorauszahlungen zeigt FinanzDesk einen geschätzten Rest von 1.300 €. Soli und Umsatzsteuer bleiben separat. Kontrolliere bei überraschenden Ergebnissen zuerst fehlende Buchungen, einmalige Einnahmen und die Zuordnung gemeinsamer Zahlungen.
 
 **Steuerliche Einordnung:** [Was sagt der geschätzte Rest aus?](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#steuerblick).
@@ -71,7 +75,22 @@ Wähle die Veranlagungsart der Einkommensteuer für das betreffende Jahr. Kontro
 
 Öffne die **Umsatzsteuer-Perioden** für Jahr und Bereich. Wähle eine Buchung, prüfe Monatspositionen und Nachweise und beachte **Erneut prüfen**. Eine bestätigte Position und die Markierung **Als übertragen** sind zwei verschiedene Schritte.
 
-[Bedienung: zur USt-Periodenprüfung](umsatzsteuer.md#steuerzeitpunkt) · [Steuerliche Einordnung: welcher Zeitraum zählt?](../steuerliche-einordnung/umsatzsteuer.md#steuerzeitpunkt)
+[Bedienung: zur USt-Periodenprüfung](umsatzsteuer.md#steuerzeitpunkt) · [Steuerliche Einordnung: welcher Zeitraum zählt?](../steuerliche-einordnung/umsatzsteuer.md#steuerzeitpunkt) · [Ausgangsrechnungen über den Jahreswechsel](#jahreswechsel-ausgangsrechnungen)
+
+<a id="jahreswechsel-ausgangsrechnungen"></a>
+
+## Ausgangsrechnungen über den Jahreswechsel prüfen
+
+Die Datums- und Betragsvorschläge in diesem Ablauf betreffen gewöhnliche steuerpflichtige Inlandsumsätze in EUR. Sie entscheiden nicht über die Steuerpflicht einer Rechnung oder die Berechtigung zum Steuerausweis.
+
+1. Öffne in der **Steuerübertragung** die **Umsatzsteuer-Perioden** für den zuständigen Betrieb und das betreffende Jahr. Wähle die Buchung unter **Steuerzeitpunkt prüfen**. Bei einer verknüpften Ausgangsrechnung steht der Leistungszeitpunkt getrennt vom Rechnungsdatum. Fehlt er, nutze **Belegte Leistungsangabe erfassen** und nenne den Nachweis. Das Rechnungsdatum allein ist nur ein Vorschlag. Prüfe unter **Berechnete USt-Perioden** Methode, Zeitraum und Betrag, bevor du **Periode bestätigen** wählst.
+2. Vergleiche bei Teilzahlungen jede Zahlung mit ihrer Zuordnung. Bei einer Anzahlung prüfst du, welche Leistung bezahlt wurde und ob der Anzahlungsbetrag in der Endrechnung bereits abgezogen wurde. Bei mehreren Leistungen, einer Korrektur oder Fremdwährung prüfst du die USt-Position mit den Belegen, statt eine Einzelperiode aus dem Gesamtdatum zu übernehmen. Sind auf der Rechnung mehrere unterschiedliche Leistungsmonate belegt, ordnet FinanzDesk die Ausgangsrechnung nicht pauschal einem Monat zu. Ein Hinweis erscheint auch im Vorjahr, wenn dort ein Leistungsdatum liegt; er ändert keine bereits bestätigte Position.
+3. Kontrolliere den ausgewiesenen **EÜR**-Zufluss unabhängig davon. Die Rechnung und die zugeordneten Zahlungen bleiben im Journal einmal erfasst. Zum Beispiel kann eine Dezemberleistung in die Umsatzsteuer des alten Jahres gehören, die Januarzahlung aber in die EÜR des neuen Jahres. Kontrolliere bei einer rückdatierten Valuta das Datum der tatsächlichen Gutschrift. Nutze **EÜR: Zehntagesregel prüfen** nur, wenn der regelmäßig wiederkehrende Einzelbetrag, die Fälligkeit und die wirtschaftliche Zugehörigkeit belegt sind.
+4. Bei einem Wechsel von Ist- zu Sollversteuerung oder umgekehrt hinterlegst du die für die jeweiligen Jahre geltende Methode unter **Besteuerungsart nach Kalenderjahr** beim zuständigen USt-Unternehmer. Vergleiche noch offene Rechnungen über den Wechsel hinweg, bevor du Werte im Zielprogramm übernimmst. Eine Programmeinstellung ist keine Genehmigung des Finanzamts.
+
+Unter **Bereits extern erklärte Beträge** hältst du bei der betroffenen Buchung fest, in welcher Erklärung und Periode welcher Teilbetrag tatsächlich erfasst war. Bei einer gewöhnlichen steuerpflichtigen Ausgangsrechnung steht für die EÜR hier die Summe der tatsächlich erklärten Erlös- und vereinnahmten USt-Beträge dieser Buchung; bei der USt gibst du Netto und Steuer getrennt an. Die USt-Voranmeldung und die USt-Jahreserklärung sind getrennte Nachweise: Eine korrekte Voranmeldung schließt den Umsatz nicht aus der Jahresrechnung aus. Bei einer Abweichung vergleiche die bisher gemeldete und die fachlich ermittelte Periode. Erzeuge keine zweite Buchung und markiere nichts als neu übernommen, nur um den Hinweis zu schließen. Eine Korrektur oder Abgabe erfolgt außerhalb von FinanzDesk.
+
+**Steuerliche Einordnung:** [Ausgangsumsatz, Anzahlung und Methodenwechsel](../steuerliche-einordnung/umsatzsteuer.md#ausgangsumsatz-jahreswechsel) · [EÜR-Zufluss und bereits erklärte Beträge](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#jahreswechsel-zufluss).
 
 <a id="geteilte-kosten-und-arbeitszimmer"></a>
 
@@ -87,6 +106,8 @@ im passenden Steuerjahr.
 
 Hinterlege unter **Wohnen** Gesamtfläche und Raumfläche. Halte Nutzungszeiträume und die tatsächliche Kostentragung je Person getrennt fest. 15 m² von 100 m² ergeben einen Flächenanteil von 15 %; verteile diesen nicht ungeprüft auf zwei Personen. Gleiche am Ende Buchungen, Jahresnachweise und Pauschalen ab, damit derselbe Aufwand nicht doppelt auftaucht.
 
-**Steuerliche Einordnung:** [Arbeitszimmer oder Tagespauschale?](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#geteilte-kosten-und-arbeitszimmer).
+An die EÜR übergebene Arbeitszimmer-Ersatzpositionen werden je Person und Kalenderjahr geprüft: bei der Jahrespauschale höchstens 105 € je berücksichtigungsfähigem Monat, bei der Tagespauschale höchstens 6 € je dokumentiertem Tag und insgesamt höchstens 1.260 €. Das gilt auch, wenn der Betrag vorhandene Buchungszuordnungen ersetzt. Die Jahrespauschale darf für dieselbe Person im Jahr nicht mit tatsächlichen Raumkosten kombiniert werden. Für andere Zeiträume kann eine Tagespauschale infrage kommen; vergleiche auch Kosten, die nicht Teil einer Ersatzposition sind. Keine der Prüfungen ändert Buchung oder Zahlbetrag.
+
+**Steuerliche Einordnung:** [Arbeitszimmer oder Tagespauschale?](../steuerliche-einordnung/buchungen-und-steuererklaerung.md#geteilte-kosten-und-arbeitszimmer) · [BMF: Arbeitszimmer, Pauschalen und ihre Abgrenzung](https://amtliche-handbuecher.bundesfinanzministerium.de/lsth/2026/B-Anhaenge/Anhang-19/I/inhalt.html).
 
 [Zum Handbuch](../README.md) · [Zum Changelog](../../CHANGELOG.md)
